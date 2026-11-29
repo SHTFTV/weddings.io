@@ -68,7 +68,7 @@ ${entries.join('\n')}
 
 const staticEntries = staticRoutes.map((r) => urlEntry(r.loc, today, r.changefreq, r.priority));
 const topicEntries = topicRoutes.map((r) => urlEntry(r.loc, today, r.changefreq, r.priority));
-const postEntries = sorted.map((p) => urlEntry(`/blog/${p.slug}/`, p.date, 'monthly', '0.8'));
+const postEntries = sorted.map((p) => urlEntry(`/blog/${p.slug}/`, p.dateModified || p.date, 'monthly', '0.8'));
 
 // Flat sitemap kept for backwards compatibility (validators, existing submissions).
 const sitemap = wrapUrlset([...staticEntries, ...topicEntries, ...postEntries]);
