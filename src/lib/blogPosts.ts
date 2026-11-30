@@ -20,6 +20,8 @@ export type BlogPost = {
   dateLabel: string;
   category: string;
   image: string;
+  imageWidth?: number;
+  imageHeight?: number;
   ogImage?: string;
   imageAlt?: string;
   imageCredit?: string;

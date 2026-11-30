@@ -1,0 +1,30 @@
+{
+  "sourcePage": "https://www.pexels.com/photo/table-set-up-on-wedding-11743222/",
+  "sourceDownload": "https://images.pexels.com/photos/11743222/pexels-photo-11743222.jpeg?cs=srgb&dl=pexels-alinatolle-11743222.jpg&fm=jpg",
+  "photographer": "Alina T",
+  "title": "Table Set-Up on Wedding",
+  "license": "Pexels License",
+  "licenseUrl": "https://www.pexels.com/license/",
+  "permittedUse": "Free website/editorial commercial use and modification; no endorsement, no unaltered resale or competing photo library",
+  "sourcePageVerification": "Primary page inspected with web reader Nov30; direct page403 but exact linked original download HTTP200, native decoded and visually inspected.",
+  "sourceSha256": "2263e79f7e674dabcdde6797b3202c5dbbb96e36e8c2e3380e27b1102ec4c853",
+  "derivative": {
+    "nativeDimensions": [
+      3120,
+      2081
+    ],
+    "cropBox": [
+      0,
+      163,
+      3120,
+      1918
+    ],
+    "derivativeDimensions": [
+      1600,
+      900
+    ],
+    "transform": "Deterministic crop/downsample only; exact photographic scene preserved, own-brand label added; no generative edit",
+    "sha256": "da03e714ec22954ed7af1a6ff809880096af2fefdfbea0ad28583071052e0f6d"
+  },
+  "captionBoundary": "Illustrative real photograph, not our customer/site or claimed Canadian location; Wedding source actually Chicago."
+}
