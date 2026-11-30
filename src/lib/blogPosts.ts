@@ -17,6 +17,7 @@ export type BlogPost = {
   title: string;
   subtitle: string;
   date: string;
+  dateModified?: string;
   dateLabel: string;
   category: string;
   image: string;
