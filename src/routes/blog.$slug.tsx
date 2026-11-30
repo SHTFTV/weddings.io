@@ -279,7 +279,7 @@ export const Route = createFileRoute("/blog/$slug")({
                     ],
                     publisher: { "@id": "https://weddings.io/#organization" },
                     datePublished: post.date,
-                    dateModified: post.date,
+                    dateModified: post.slug === "wedding-budget-basics-for-canadian-couples" ? "2026-11-30" : post.date,
                     mainEntityOfPage: { "@type": "WebPage", "@id": url },
                     url,
                     inLanguage: "en",
