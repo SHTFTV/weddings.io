@@ -1,0 +1,45 @@
+{
+  "ownerInstruction": "put up a few more",
+  "mode": "Three additional owner-authorized manual publications; existing Supabase ownership and paused legacy writer unchanged",
+  "preparedAt": "2026-12-01T03:28:04.088139+00:00",
+  "baseCommit": "5211a55b3a7adaf3539fb991e2af6bc4518be3f9",
+  "articles": [
+    {
+      "slug": "bc-marriage-licence-ceremony-registration-paperwork-handoff",
+      "title": "BC marriage licence, ceremony and registration: your paperwork handoff",
+      "publishedAt": "2026-12-01T03:34:33.293179Z",
+      "editorialDayPacific": "2026-11-30"
+    },
+    {
+      "slug": "accessible-wedding-participation-brief",
+      "title": "An Accessible Wedding Starts With a Participation Brief",
+      "publishedAt": "2026-12-01T03:34:33.293179Z",
+      "editorialDayPacific": "2026-11-30"
+    },
+    {
+      "slug": "wedding-vendor-inquiries-clear-replies-private-details",
+      "title": "Wedding Vendor Inquiries: Clear Replies, Fewer Private Details",
+      "publishedAt": "2026-12-01T03:34:33.293179Z",
+      "editorialDayPacific": "2026-11-30"
+    }
+  ],
+  "status": "owner-authorized-source-release",
+  "releaseRecordedAt": "2026-12-01T03:34:33.293179Z",
+  "qualityChecks": {
+    "existingScheduledRowsPreserved": 23,
+    "existingFeedDatesPreserved": 118,
+    "bodyWords": [
+      2223,
+      2168,
+      2181
+    ],
+    "FAQsEach": 6,
+    "licensedBrandedPhotoDimensions": [
+      1600,
+      900
+    ],
+    "prebuild": "passed",
+    "viteBuild": "passed24.30s",
+    "productionVerification": "Recorded separately after deployment; this pre-release source receipt does not claim a live result."
+  }
+}

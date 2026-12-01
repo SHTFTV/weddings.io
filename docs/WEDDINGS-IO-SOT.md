@@ -1576,3 +1576,8 @@ Full details at /territory-commitment.
 
 *WEDDINGS-IO-SOT-V2.md · Version 2 · July 11, 2026*
 *Weddings.io Technologies · Est. May 13, 2015*
+
+
+## November 30, 2026 — Three owner-requested manual articles
+
+Owner requested a few more posts after the existing budget-article update. Three distinct additions cover B.C. marriage paperwork, accessible participation and vendor inquiry handling. Each has more than 2,000 substantive body words, six native FAQs, primary-source citations and a different licensed, credited 1600×900 photograph with Weddings.io branding. Actual manual first-publication timestamps are retained in `publishedAt`; earlier articles retain their existing RSS dates. Existing Supabase publisher ownership and paused legacy publishing workflow are unchanged. Exact source and verification status: `publishing/manual-receipts/2026-11-30-additional-three.json`.

@@ -18,6 +18,8 @@ export type BlogPost = {
   subtitle: string;
   date: string;
   dateModified?: string;
+  /** Actual first-publication instant for manually released articles; date remains the editorial calendar day. */
+  publishedAt?: string;
   dateLabel: string;
   category: string;
   image: string;

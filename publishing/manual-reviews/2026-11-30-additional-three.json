@@ -1,0 +1,139 @@
+{
+  "ownerRequest": "put up a few more",
+  "articles": [
+    "bc-marriage-licence-ceremony-registration-paperwork-handoff",
+    "accessible-wedding-participation-brief",
+    "wedding-vendor-inquiries-clear-replies-private-details"
+  ],
+  "media": [
+    {
+      "topic": "bc-marriage-paperwork",
+      "filename": "bc-marriage-paperwork-1600x900.jpg",
+      "publicPath": "/images/editorial/bc-marriage-paperwork-1600x900.jpg",
+      "sourcePhotoUrl": "https://www.pexels.com/photo/a-groom-signing-a-marriage-contract-5235410/",
+      "downloadUrl": "https://images.pexels.com/photos/5235410/pexels-photo-5235410.jpeg?auto=compress&cs=tinysrgb&w=2400",
+      "photographer": "Arif Syuhada",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "licenseVerified": "2026-11-30 Pacific; official terms allow website use and modification; no implied endorsement.",
+      "publishedOriginalDimensions": [
+        5184,
+        3456
+      ],
+      "decodedDownloadedSourceDimensions": [
+        2400,
+        1600
+      ],
+      "cropBoxTopLeft": [
+        0,
+        125,
+        2400,
+        1350
+      ],
+      "outputDimensions": [
+        1600,
+        900
+      ],
+      "sourceSha256": "16818aaf677c296c87257ac8ba71f61a27277ff7b4212f4d391d41c1e5f9c628",
+      "sha256": "faa124b25c30b11f72e0f96391c2c0c529239411eb41b901898ee01a7622cc48",
+      "imageAlt": "Hands signing a wedding document beside a microphone.",
+      "imageCaption": "Illustrative wedding-signing photograph by Arif Syuhada / Pexels. The document and ceremony are not identified as British Columbia forms or services.",
+      "transform": "Deterministic AppKit crop/downsample plus native Cormorant Garamond Weddings.io gold #c9a96e typography on dark rail. No generative/semantic scene edit; no upscale.",
+      "brandNativeCapHeight": 70,
+      "expectedCapHeightAt343px": 15.00625,
+      "assetVisualReview": "Original and final photographs individually viewed; signing hands, seating and conversation subjects retained. Root production desktop/phone hero/card/social QA remains pending."
+    },
+    {
+      "topic": "accessible-wedding-participation-brief",
+      "filename": "accessible-wedding-participation-brief-1600x900.jpg",
+      "publicPath": "/images/editorial/accessible-wedding-participation-brief-1600x900.jpg",
+      "sourcePhotoUrl": "https://www.pexels.com/photo/wedding-venue-chairs-with-name-tags-17206060/",
+      "downloadUrl": "https://images.pexels.com/photos/17206060/pexels-photo-17206060.jpeg?auto=compress&cs=tinysrgb&w=2400",
+      "photographer": "Matheus Bertelli",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "licenseVerified": "2026-11-30 Pacific; official terms allow website use and modification; no implied endorsement.",
+      "publishedOriginalDimensions": [
+        6253,
+        4169
+      ],
+      "decodedDownloadedSourceDimensions": [
+        2400,
+        1600
+      ],
+      "cropBoxTopLeft": [
+        0,
+        125,
+        2400,
+        1350
+      ],
+      "outputDimensions": [
+        1600,
+        900
+      ],
+      "sourceSha256": "de78e083d4a4fee1f313027bd321bfe4e6869abc2b7971151d90235462cd5780",
+      "sha256": "60d18452b17e0cd0cf3a9fa6772dcefd021498c8af0a45e9465fb46469eed401",
+      "imageAlt": "Rows of wooden ceremony chairs with name cards in an outdoor setting.",
+      "imageCaption": "Illustrative ceremony-seating photograph by Matheus Bertelli / Pexels. No particular accommodation or venue accessibility certification is represented.",
+      "transform": "Deterministic AppKit crop/downsample plus native Cormorant Garamond Weddings.io gold #c9a96e typography on dark rail. No generative/semantic scene edit; no upscale.",
+      "brandNativeCapHeight": 70,
+      "expectedCapHeightAt343px": 15.00625,
+      "assetVisualReview": "Original and final photographs individually viewed; signing hands, seating and conversation subjects retained. Root production desktop/phone hero/card/social QA remains pending."
+    },
+    {
+      "topic": "wedding-vendor-inquiries",
+      "filename": "wedding-vendor-inquiries-1600x900.jpg",
+      "publicPath": "/images/editorial/wedding-vendor-inquiries-1600x900.jpg",
+      "sourcePhotoUrl": "https://www.pexels.com/photo/photo-of-couple-talking-while-holding-laptop-and-ipad-4065158/",
+      "downloadUrl": "https://images.pexels.com/photos/4065158/pexels-photo-4065158.jpeg?auto=compress&cs=tinysrgb&w=2400",
+      "photographer": "cottonbro studio",
+      "license": "Pexels License",
+      "licenseUrl": "https://www.pexels.com/license/",
+      "licenseVerified": "2026-11-30 Pacific; official terms allow website use and modification; no implied endorsement.",
+      "publishedOriginalDimensions": [
+        2744,
+        4108
+      ],
+      "decodedDownloadedSourceDimensions": [
+        2400,
+        3593
+      ],
+      "cropBoxTopLeft": [
+        0,
+        400,
+        2400,
+        1350
+      ],
+      "outputDimensions": [
+        1600,
+        900
+      ],
+      "sourceSha256": "38bef7a110c88014842081147342b9d8f68935482ac8ef309b210bb5fe0063bb",
+      "sha256": "b74835ac8664a1e1d6ba703213a0f8fe7527ec82b1f56466023667244c63a67d",
+      "imageAlt": "Two adults discussing a laptop and tablet while seated indoors.",
+      "imageCaption": "Illustrative planning-conversation photograph by cottonbro studio / Pexels; not a documented Weddings.io consultation or identified wedding-client meeting.",
+      "transform": "Deterministic AppKit crop/downsample plus native Cormorant Garamond Weddings.io gold #c9a96e typography on dark rail. No generative/semantic scene edit; no upscale.",
+      "brandNativeCapHeight": 70,
+      "expectedCapHeightAt343px": 15.00625,
+      "assetVisualReview": "Original and final photographs individually viewed; signing hands, seating and conversation subjects retained. Root production desktop/phone hero/card/social QA remains pending."
+    }
+  ],
+  "checks": {
+    "existingScheduledRowsPreserved": 23,
+    "existingFeedDatesPreserved": 118,
+    "bodyWords": [
+      2223,
+      2168,
+      2181
+    ],
+    "FAQsEach": 6,
+    "licensedBrandedPhotoDimensions": [
+      1600,
+      900
+    ],
+    "prebuild": "passed",
+    "viteBuild": "passed24.30s",
+    "productionVerification": "Recorded separately after deployment; this pre-release source receipt does not claim a live result."
+  },
+  "scope": "Three distinct manual additions only; Supabase sole-publisher ownership and paused legacy workflow preserved."
+}

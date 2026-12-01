@@ -107,6 +107,12 @@ ${indexChildren.map((c) => `  <sitemap>
 `;
 
 
+const rssPublicationDate = (post) => {
+  const timestamp = post.publishedAt ? new Date(post.publishedAt) : new Date(post.date + 'T13:00:00Z');
+  if (!Number.isFinite(timestamp.getTime())) throw new Error('Invalid RSS publication timestamp: ' + post.slug);
+  return timestamp.toUTCString();
+};
+
 const rss = `<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
@@ -120,7 +126,7 @@ ${sorted.map((p) => `    <item>
       <title>${escape(p.seoTitle || p.title)}</title>
       <link>${BASE}/blog/${p.slug}/</link>
       <guid isPermaLink="true">${BASE}/blog/${p.slug}/</guid>
-      <pubDate>${new Date(p.date + 'T13:00:00Z').toUTCString()}</pubDate>
+      <pubDate>${rssPublicationDate(p)}</pubDate>
       <category>${escape(p.category)}</category>
       <description>${escape(p.metaDescription || p.excerpt)}</description>
     </item>`).join('\n')}
