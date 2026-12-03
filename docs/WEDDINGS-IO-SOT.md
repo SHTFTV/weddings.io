@@ -1581,3 +1581,7 @@ Full details at /territory-commitment.
 ## November 30, 2026 — Three owner-requested manual articles
 
 Owner requested a few more posts after the existing budget-article update. Three distinct additions cover B.C. marriage paperwork, accessible participation and vendor inquiry handling. Each has more than 2,000 substantive body words, six native FAQs, primary-source citations and a different licensed, credited 1600×900 photograph with Weddings.io branding. Actual manual first-publication timestamps are retained in `publishedAt`; earlier articles retain their existing RSS dates. Existing Supabase publisher ownership and paused legacy publishing workflow are unchanged. Exact source and verification status: `publishing/manual-receipts/2026-11-30-additional-three.json`.
+
+## December 3, 2026 — New Year's week wedding guide
+
+One owner-requested manual article, dated December 3, 2026, is the homepage lead: guest travel, venue hours and marriage-paperwork clocks for a Canadian New Year's week. It has more than 2,000 substantive body words, six native FAQs, primary-source citations and one licensed, credited 1600×900 photograph with Weddings.io branding. The December 1 holiday-engagement story stays in the latest list. `publishedAt` is the manual release time. Supabase publisher ownership and the paused legacy publishing workflow are unchanged. Receipt: `publishing/manual-receipts/2026-12-03-new-years-week.json`.

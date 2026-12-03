@@ -1,0 +1,131 @@
+{
+  "ownerInstruction": "Publish one new story on the live magazine now.",
+  "mode": "One additional owner-authorized manual publication; existing Supabase ownership and paused legacy writer unchanged",
+  "preparedAt": "2026-12-03T21:27:54.389189Z",
+  "baseCommit": "94c5ed03f5c2441e0c02b4fc5a84a216d60b1f47",
+  "articles": [
+    {
+      "slug": "new-years-week-weddings-in-canada-travel-hours-paperwork",
+      "title": "New Year's week weddings in Canada: guest travel, venue hours, and paperwork that does not pause",
+      "publishedAt": "2026-12-03T21:26:41Z",
+      "editorialDayPacific": "2026-12-03",
+      "canonical": "https://weddings.io/blog/new-years-week-weddings-in-canada-travel-hours-paperwork/",
+      "sources": [
+        {
+          "label": "British Columbia: Statutory holidays",
+          "url": "https://www2.gov.bc.ca/gov/content/employment-business/employment-standards-advice/employment-standards/statutory-holidays",
+          "publisher": "Province of British Columbia",
+          "date": "2026-01-01"
+        },
+        {
+          "label": "Environment and Climate Change Canada: Weather impact guides",
+          "url": "https://www.canada.ca/en/environment-climate-change/services/types-weather-forecasts-use/public/criteria-alerts.html",
+          "publisher": "Environment and Climate Change Canada"
+        },
+        {
+          "label": "Transport Canada: Driving safely in winter",
+          "url": "https://tc.canada.ca/en/road-transportation/stay-safe-when-driving/winter-driving/driving-safely-winter",
+          "publisher": "Transport Canada"
+        },
+        {
+          "label": "Transport Canada: Using winter tires",
+          "url": "https://tc.canada.ca/en/road-transportation/stay-safe-when-driving/winter-driving/using-winter-tires",
+          "publisher": "Transport Canada"
+        },
+        {
+          "label": "Ontario: Public holidays under the Employment Standards Act",
+          "url": "https://www.ontario.ca/document/your-guide-employment-standards-act-0/public-holidays",
+          "publisher": "Government of Ontario"
+        },
+        {
+          "label": "CNESST: Statutory holidays in Quebec",
+          "url": "https://www.cnesst.gouv.qc.ca/en/working-conditions/leave/statutory-holidays/statutory-holidays",
+          "publisher": "CNESST"
+        },
+        {
+          "label": "Québec: Act respecting hours and days of admission to commercial establishments",
+          "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/H-2.1",
+          "publisher": "LégisQuébec",
+          "date": "2026-10-15"
+        },
+        {
+          "label": "Ontario: Apply for a marriage licence online",
+          "url": "https://www.ontario.ca/page/apply-marriage-licence-online",
+          "publisher": "Government of Ontario",
+          "date": "2026-08-10"
+        },
+        {
+          "label": "British Columbia: Marriage licences",
+          "url": "https://www2.gov.bc.ca/gov/content/life-events/marriage/marriage-licences",
+          "publisher": "Province of British Columbia",
+          "date": "2026-05-07"
+        },
+        {
+          "label": "Directeur de l'état civil: Publication of a notice of marriage or civil union",
+          "url": "https://www.etatcivil.gouv.qc.ca/en/Publications_notices_marriage_civil_union.html",
+          "publisher": "Directeur de l'état civil du Québec",
+          "date": "2022-09-20"
+        },
+        {
+          "label": "Justice Canada: Interpretation Act, section 26",
+          "url": "https://laws-lois.justice.gc.ca/eng/acts/i-21/section-26.html",
+          "publisher": "Justice Canada",
+          "date": "2026-11-12"
+        }
+      ],
+      "image": {
+        "filename": "new-years-week-weddings-in-canada-travel-hours-paperwork-1600x900.jpg",
+        "publicPath": "/images/blog/new-years-week-weddings-in-canada-travel-hours-paperwork-1600x900.jpg",
+        "sourcePhotoUrl": "https://www.pexels.com/photo/winter-highway-with-traffic-under-clear-sky-29307266/",
+        "downloadUrl": "https://images.pexels.com/photos/29307266/pexels-photo-29307266.jpeg?auto=compress&cs=tinysrgb&w=2400",
+        "photographer": "Dumitru Bumbu",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "imageCredit": "Dumitru Bumbu / Pexels. Licensed illustrative winter-highway photograph, cropped to 1600×900 and given a Weddings.io brand label. Not a documented Canadian wedding, New Year's week or named highway. Incidental vehicle marks are not an endorsement.",
+        "publishedOriginalDimensions": [
+          4151,
+          2757
+        ],
+        "decodedDownloadedSourceDimensions": [
+          2400,
+          1594
+        ],
+        "cropBoxTopLeft": [
+          0,
+          122,
+          2400,
+          1350
+        ],
+        "outputDimensions": [
+          1600,
+          900
+        ],
+        "sha256": "625940647654f84b045d3b85c0483e2a1bf10408c3bf470dd2f26ef57d6c277c",
+        "illustrative": "Winter highway traffic. Not a documented Canadian wedding, New Year's week, or named highway."
+      }
+    }
+  ],
+  "status": "owner-authorized-source-release",
+  "releaseRecordedAt": "2026-12-03T21:26:41Z",
+  "qualityChecks": {
+    "existingScheduledRowsPreserved": 27,
+    "existingFeedDatesPreserved": 121,
+    "december1FeedEntryAddedAtExistingPublishedAt": "2026-12-01T14:00:00Z",
+    "bodyWords": [
+      4241
+    ],
+    "FAQsEach": 6,
+    "licensedBrandedPhotoDimensions": [
+      1600,
+      900
+    ],
+    "validateBlogPostSeo": "passed",
+    "validateBlogCanonicals": "passed",
+    "validateBlogFeedCoverage": "passed",
+    "auditContent": "passed",
+    "prepublishVerify": "passed",
+    "validateBlogImages": "passed57remoteLiterals",
+    "localHero": "1600x900 jpeg",
+    "productionVerification": "Recorded separately after deployment; this pre-release source receipt does not claim a live result."
+  }
+}
