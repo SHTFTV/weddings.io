@@ -1585,3 +1585,7 @@ Owner requested a few more posts after the existing budget-article update. Three
 ## December 3, 2026 — New Year's week wedding guide
 
 One owner-requested manual article, dated December 3, 2026, is the homepage lead: guest travel, venue hours and marriage-paperwork clocks for a Canadian New Year's week. It has more than 2,000 substantive body words, six native FAQs, primary-source citations and one licensed, credited 1600×900 photograph with Weddings.io branding. The December 1 holiday-engagement story stays in the latest list. `publishedAt` is the manual release time. Supabase publisher ownership and the paused legacy publishing workflow are unchanged. Receipt: `publishing/manual-receipts/2026-12-03-new-years-week.json`.
+
+## December 3, 2026 — Winter guest-travel guide
+
+A second owner-requested manual article, also dated December 3, 2026, sits directly under the New Year's week lead. It covers flights, weather-delay duties and which guests need a hotel. It has more than 2,000 substantive body words, six native FAQs, primary-source citations and one licensed, credited 1600×900 photograph with Weddings.io branding. The New Year's week story remains first. Supabase publisher ownership and the paused legacy publishing workflow are unchanged. Receipt: `publishing/manual-receipts/2026-12-03-winter-guest-travel.json`.

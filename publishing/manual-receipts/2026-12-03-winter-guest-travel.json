@@ -1,0 +1,124 @@
+{
+  "ownerInstruction": "Publish the second manual only.",
+  "mode": "One additional owner-authorized manual publication; existing Supabase ownership and paused legacy writer unchanged",
+  "preparedAt": "2026-12-03T21:36:30.476194Z",
+  "baseCommit": "2e7144bf9203d61225a45d2a061554c5bdacf22d",
+  "articles": [
+    {
+      "slug": "winter-guest-travel-canadian-wedding-flights-weather-hotels",
+      "title": "Winter guest travel for a Canadian wedding: flights, weather delays, and who needs a hotel",
+      "publishedAt": "2026-12-03T21:36:02Z",
+      "editorialDayPacific": "2026-12-03",
+      "sources": [
+        {
+          "label": "Environment and Climate Change Canada: Weather impact guides",
+          "url": "https://www.canada.ca/en/environment-climate-change/services/types-weather-forecasts-use/public/criteria-alerts.html",
+          "publisher": "Environment and Climate Change Canada"
+        },
+        {
+          "label": "Environment and Climate Change Canada: How to use aviation weather services",
+          "url": "https://www.canada.ca/en/environment-climate-change/services/types-weather-forecasts-use/aviation-services.html",
+          "publisher": "Environment and Climate Change Canada"
+        },
+        {
+          "label": "Transport Canada: AIM 2026-1, MET — Meteorology",
+          "url": "https://tc.canada.ca/sites/default/files/2026-03/aim-2026-1_met_en.pdf",
+          "publisher": "Transport Canada",
+          "date": "2026-03"
+        },
+        {
+          "label": "Canadian Transportation Agency: Flight delays and cancellations, a guide",
+          "url": "https://otc-cta.gc.ca/eng/publication/flight-delays-and-cancellations-a-guide",
+          "publisher": "Canadian Transportation Agency"
+        },
+        {
+          "label": "Air Passenger Protection Regulations, section 10",
+          "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2019-150/section-10.html",
+          "publisher": "Justice Canada",
+          "date": "2026-11-12"
+        },
+        {
+          "label": "Air Passenger Protection Regulations, section 1",
+          "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2019-150/section-1.html",
+          "publisher": "Justice Canada",
+          "date": "2026-11-12"
+        },
+        {
+          "label": "Air Passenger Protection Regulations, section 14",
+          "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2019-150/section-14.html",
+          "publisher": "Justice Canada",
+          "date": "2026-11-12"
+        },
+        {
+          "label": "Air Passenger Protection Regulations, section 18",
+          "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2019-150/section-18.html",
+          "publisher": "Justice Canada",
+          "date": "2026-11-12"
+        },
+        {
+          "label": "Canadian Transportation Agency: Air passenger protection FAQs",
+          "url": "https://otc-cta.gc.ca/eng/faqs-air-passenger-protection-regulations",
+          "publisher": "Canadian Transportation Agency"
+        }
+      ],
+      "imageCredit": "Aubin Kirch / Pexels. Licensed illustrative photograph of a snowy view from indoors, cropped to 1600×900 and given a Weddings.io brand label. Not a documented Canadian hotel, airport, or wedding.",
+      "image": {
+        "filename": "winter-guest-travel-canadian-wedding-flights-weather-hotels-1600x900.jpg",
+        "publicPath": "/images/blog/winter-guest-travel-canadian-wedding-flights-weather-hotels-1600x900.jpg",
+        "sourcePhotoUrl": "https://www.pexels.com/photo/snow-covered-houses-seen-through-a-window-in-a-room-19685943/",
+        "downloadUrl": "https://images.pexels.com/photos/19685943/pexels-photo-19685943.jpeg",
+        "photographer": "Aubin Kirch",
+        "license": "Pexels License",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "publishedOriginalDimensions": [
+          2381,
+          4233
+        ],
+        "decodedDownloadedSourceDimensions": [
+          2381,
+          4233
+        ],
+        "cropBoxTopLeft": [
+          0,
+          1447,
+          2381,
+          1339
+        ],
+        "outputDimensions": [
+          1600,
+          900
+        ],
+        "sha256": "9ac34739695273e7bbf8328d9b8c264347504149095d8e3d8dbca8a4dcd32957",
+        "illustrative": "Snowy view from indoors. Not a documented Canadian hotel, airport, or wedding."
+      }
+    }
+  ],
+  "status": "owner-authorized-source-release",
+  "releaseRecordedAt": "2026-12-03T21:36:02Z",
+  "qualityChecks": {
+    "existingScheduledRowsPreserved": 28,
+    "existingFeedDatesPreserved": 123,
+    "bodyWords": [
+      3852
+    ],
+    "FAQsEach": 6,
+    "licensedBrandedPhotoDimensions": [
+      1600,
+      900
+    ],
+    "homepageOrder": [
+      "new-years-week-weddings-in-canada-travel-hours-paperwork",
+      "winter-guest-travel-canadian-wedding-flights-weather-hotels"
+    ],
+    "validateBlogPostSeo": "passed",
+    "validateBlogCanonicals": "passed",
+    "validateBlogFeedCoverage": "passed",
+    "auditContent": "passed",
+    "validateBlogImages": "passed57remoteLiterals",
+    "prepublishVerify": "passed",
+    "localHero": "1600x900 jpeg",
+    "prebuild": "not-run",
+    "viteBuild": "not-run",
+    "productionVerification": "Recorded separately after deployment; this pre-release source receipt does not claim a live result."
+  }
+}
