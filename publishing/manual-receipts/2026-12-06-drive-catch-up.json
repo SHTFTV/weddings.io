@@ -1,0 +1,205 @@
+{
+  "ownerInstruction": "Publish several Weddings.io blog posts for each missed day.",
+  "mode": "Owner-authorized manual catch-up source release",
+  "coverageDaysPacific": [
+    "2026-12-04",
+    "2026-12-05",
+    "2026-12-06"
+  ],
+  "editorialDayPacific": "2026-12-06",
+  "preparedAt": "2026-12-06T23:57:51Z",
+  "baseCommit": "1108c566022f682c530368f557b3f7e2a0f9df5b",
+  "status": "staged-source-release",
+  "articles": [
+    {
+      "slug": "when-to-book-bridal-hair-and-makeup-trials",
+      "title": "When to Book Bridal Hair and Makeup Trials",
+      "catchUpCoverageDayPacific": "2026-12-06",
+      "canonical": "https://weddings.io/blog/when-to-book-bridal-hair-and-makeup-trials/",
+      "editorialDayPacific": "2026-12-06",
+      "publishedAt": "2026-12-06T23:57:51Z",
+      "bodyWords": 2183,
+      "nativeFAQs": 6,
+      "image": {
+        "publicPath": "/images/blog/when-to-book-bridal-hair-and-makeup-trials-1600x900.jpg",
+        "sourcePhotoUrl": "https://www.pexels.com/photo/photo-of-a-woman-having-her-makeup-done-by-a-makeup-artist-12957390/",
+        "imageCredit": "eduardo199o9 / Pexels. Licensed illustrative photograph of an indoor makeup appointment. Cropped to 16:9.",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "outputDimensions": [
+          1600,
+          900
+        ],
+        "sha256": "952f116bae74d0db7e009618c69ae6e614adab43bc06c7c726a48aeb023bcfbe"
+      }
+    },
+    {
+      "slug": "practical-wedding-registry-ideas",
+      "title": "Practical Wedding Registry Ideas for the Home and Life You Actually Have",
+      "catchUpCoverageDayPacific": "2026-12-06",
+      "canonical": "https://weddings.io/blog/practical-wedding-registry-ideas/",
+      "editorialDayPacific": "2026-12-06",
+      "publishedAt": "2026-12-06T23:57:51Z",
+      "bodyWords": 2102,
+      "nativeFAQs": 6,
+      "image": {
+        "publicPath": "/images/blog/practical-wedding-registry-ideas-1600x900.jpg",
+        "sourcePhotoUrl": "https://www.pexels.com/photo/cozy-kitchen-shelf-with-ceramic-mugs-30443919/",
+        "imageCredit": "Arturo A / Pexels. Licensed illustrative photograph of ceramic mugs and dishes. Cropped to 16:9.",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "outputDimensions": [
+          1600,
+          900
+        ],
+        "sha256": "c7efa9a03c17b954bb0847e22c24cb59b833aab733c96557baeb722b8ddf4140"
+      }
+    },
+    {
+      "slug": "repurposing-ceremony-flowers-at-the-reception",
+      "title": "Repurposing Ceremony Flowers at the Reception: What to Move and Who Moves It",
+      "catchUpCoverageDayPacific": "2026-12-06",
+      "canonical": "https://weddings.io/blog/repurposing-ceremony-flowers-at-the-reception/",
+      "editorialDayPacific": "2026-12-06",
+      "publishedAt": "2026-12-06T23:57:51Z",
+      "bodyWords": 2056,
+      "nativeFAQs": 6,
+      "image": {
+        "publicPath": "/images/blog/repurposing-ceremony-flowers-at-the-reception-1600x900.jpg",
+        "sourcePhotoUrl": "https://www.pexels.com/photo/elegant-wedding-reception-table-with-floral-arrangement-35985206/",
+        "imageCredit": "Jonathan Borba / Pexels. Licensed illustrative photograph of a white floral centrepiece. Cropped to 16:9.",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "outputDimensions": [
+          1600,
+          900
+        ],
+        "sha256": "1e3fcacad8b9b753cbef7a966095487ad54fface2375548990f5555361a58d40"
+      }
+    },
+    {
+      "slug": "wedding-cocktail-hour-snacks",
+      "title": "Wedding Cocktail Hour Snacks: What to Serve and How to Time It",
+      "catchUpCoverageDayPacific": "2026-12-05",
+      "canonical": "https://weddings.io/blog/wedding-cocktail-hour-snacks/",
+      "editorialDayPacific": "2026-12-06",
+      "publishedAt": "2026-12-06T23:57:51Z",
+      "bodyWords": 2100,
+      "nativeFAQs": 6,
+      "image": {
+        "publicPath": "/images/blog/wedding-cocktail-hour-snacks-1600x900.jpg",
+        "sourcePhotoUrl": "https://www.pexels.com/photo/elegant-catering-display-with-appetizers-and-delicacies-29068721/",
+        "imageCredit": "Jonathan Borba / Pexels. Licensed illustrative photograph of a tray of appetizers. Cropped to 16:9.",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "outputDimensions": [
+          1600,
+          900
+        ],
+        "sha256": "d83f246fd9ee1d4e9db2fa05a7e1cb2cae7ae8bd77ea37232bc7f71a24f69bff"
+      }
+    },
+    {
+      "slug": "do-you-need-wedding-favours",
+      "title": "Do You Need Wedding Favours? A Practical Guide to Skipping or Choosing Them",
+      "catchUpCoverageDayPacific": "2026-12-05",
+      "canonical": "https://weddings.io/blog/do-you-need-wedding-favours/",
+      "editorialDayPacific": "2026-12-06",
+      "publishedAt": "2026-12-06T23:57:51Z",
+      "bodyWords": 2206,
+      "nativeFAQs": 6,
+      "image": {
+        "publicPath": "/images/blog/do-you-need-wedding-favours-1600x900.jpg",
+        "sourcePhotoUrl": "https://www.pexels.com/photo/elegant-wedding-reception-gift-bag-placement-37229940/",
+        "imageCredit": "Nur Şener / Pexels. Licensed illustrative photograph of reception favour bags. Cropped to 16:9.",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "outputDimensions": [
+          1600,
+          900
+        ],
+        "sha256": "b15c5a8fe9a172bcc55d048c114071ae51a9605b2e8a7fd77b2822dc9c4e0405"
+      }
+    },
+    {
+      "slug": "comfortable-wedding-reception-shoes",
+      "title": "Comfortable Wedding Reception Shoes: Fit, Venue Surfaces and When to Change",
+      "catchUpCoverageDayPacific": "2026-12-05",
+      "canonical": "https://weddings.io/blog/comfortable-wedding-reception-shoes/",
+      "editorialDayPacific": "2026-12-06",
+      "publishedAt": "2026-12-06T23:57:51Z",
+      "bodyWords": 2143,
+      "nativeFAQs": 6,
+      "image": {
+        "publicPath": "/images/blog/comfortable-wedding-reception-shoes-1600x900.jpg",
+        "sourcePhotoUrl": "https://www.pexels.com/photo/closeup-of-a-bride-wearing-a-ruffled-dress-and-sneakers-21560310/",
+        "imageCredit": "Şeyda Nur Yüce / Pexels. Licensed illustrative photograph of sneakers under a ruffled dress. Cropped to 16:9.",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "outputDimensions": [
+          1600,
+          900
+        ],
+        "sha256": "344063c2f5f79101163f6dd94d64631ddd8360f1523ea74a2acd07cab5f83ae8"
+      }
+    },
+    {
+      "slug": "wedding-catering-tasting-questions",
+      "title": "Wedding Catering Tasting Questions to Ask Before You Approve the Menu",
+      "catchUpCoverageDayPacific": "2026-12-04",
+      "canonical": "https://weddings.io/blog/wedding-catering-tasting-questions/",
+      "editorialDayPacific": "2026-12-06",
+      "publishedAt": "2026-12-06T23:57:51Z",
+      "bodyWords": 2111,
+      "nativeFAQs": 6,
+      "image": {
+        "publicPath": "/images/blog/wedding-catering-tasting-questions-1600x900.jpg",
+        "sourcePhotoUrl": "https://www.pexels.com/photo/chef-plating-gourmet-dish-in-kitchen-36505866/",
+        "imageCredit": "Critical Smith / Pexels. Licensed illustrative photograph of a chef plating food. Cropped to 16:9.",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "outputDimensions": [
+          1600,
+          900
+        ],
+        "sha256": "6b8ba47456afb910a95fbb9b55dca080be10b8cc85c4884dadcb338ce124b9c9"
+      }
+    },
+    {
+      "slug": "wedding-first-look-photos",
+      "title": "Wedding First-Look Photos: How to Plan the Moment and Protect Your Timeline",
+      "catchUpCoverageDayPacific": "2026-12-04",
+      "canonical": "https://weddings.io/blog/wedding-first-look-photos/",
+      "editorialDayPacific": "2026-12-06",
+      "publishedAt": "2026-12-06T23:57:51Z",
+      "bodyWords": 2188,
+      "nativeFAQs": 6,
+      "image": {
+        "publicPath": "/images/blog/wedding-first-look-photos-1600x900.jpg",
+        "sourcePhotoUrl": "https://www.pexels.com/photo/first-look-bride-groom-19984917/",
+        "imageCredit": "Kanishka M Gunathunga / Pexels. Licensed illustrative photograph of a couple's first look. Cropped to 16:9.",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "outputDimensions": [
+          1600,
+          900
+        ],
+        "sha256": "92affeaf41e69d6bae91a33e9d1b95369baa27ca92f8f6294bf07ed252d41df4"
+      }
+    },
+    {
+      "slug": "wedding-seating-chart-by-family",
+      "title": "Wedding Seating Chart by Family: How to Place Households First",
+      "catchUpCoverageDayPacific": "2026-12-04",
+      "canonical": "https://weddings.io/blog/wedding-seating-chart-by-family/",
+      "editorialDayPacific": "2026-12-06",
+      "publishedAt": "2026-12-06T23:57:51Z",
+      "bodyWords": 2212,
+      "nativeFAQs": 6,
+      "image": {
+        "publicPath": "/images/blog/wedding-seating-chart-by-family-1600x900.jpg",
+        "sourcePhotoUrl": "https://www.pexels.com/photo/a-long-table-with-place-settings-and-glasses-on-it-27407059/",
+        "imageCredit": "Sara Er / Pexels. Licensed illustrative photograph of a reception place setting. Cropped to 16:9.",
+        "licenseUrl": "https://www.pexels.com/license/",
+        "outputDimensions": [
+          1600,
+          900
+        ],
+        "sha256": "eb7aded33abbe92e88e5b33f8490b61ad107247954abac39fc91634aa1041f9c"
+      }
+    }
+  ],
+  "productionVerification": "Pending production deployment. Coverage days identify the catch-up groups. Each article carries the actual release day."
+}
