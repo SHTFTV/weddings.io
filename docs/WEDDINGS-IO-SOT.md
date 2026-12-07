@@ -930,6 +930,49 @@ Worth more than a generic social push.
 
 ---
 
+## Editorial Priorities — Traditional Weddings and Historical Dates
+
+Traditional wedding customs and documented wedding history are the editorial priority across all cultures. At the December 6, 2026 checkpoint, 51 of 240 full manuscripts were verified in the Drive inventory. The working plan assigns 150 of the 189 manuscripts open at that checkpoint to traditional customs or historically documented wedding stories, with 39 for general planning. Use the current Drive inventory for manuscript counts and readiness.
+
+The first three guides cover Korean paebaek, Yorùbá traditional engagement and Swedish bridal crowns. Build out every existing Weddings.io culture section and extend coverage to communities outside the current navigation. Describe the specific community, place, faith, historical period and variation whenever they matter to the custom. A full manuscript includes at least 2,000 substantive body words, six practical FAQs, verified sources, publication metadata and a distinct featured photograph with documented rights and credit.
+
+A date can refer to a wedding, a legal change, a document, a dated object, a study or a publication. Label what each date establishes. Preserve the original calendar when it matters, and use a modern calendar conversion only when the source supports it. Respect community protocols and check image reuse terms separately. When a record has only a year or estimated period, keep that precision.
+
+### Australia and regional timing
+
+Mix Australian and other Southern Hemisphere wedding stories into the regular editorial rotation. For seasonal advice, name the city or region and the months. In temperate Australia, summer is December to February and winter is June to August. For tropical destinations such as Darwin and Cairns, use local wet- and dry-season conditions. Check local weather, daylight and venue access for the particular wedding month. Apply the same location-first approach to Aotearoa New Zealand, the Pacific and other Southern Hemisphere coverage. [Australian Bureau of Meteorology, seasons](https://www.bom.gov.au/news-and-media/solstices-equinoxes-and-the-seasons) · [Australian climate zones](https://www.bom.gov.au/resources/learn-and-explore/climate-knowledge-centre/australian-climate-zones)
+
+Keep historical wedding dates and anniversaries in the place where they happened. For livestreams, timed features and invitations aimed at more than one region, show the event city's local date and time and the converted date and time for each audience that needs it. Verify daylight saving by city and date. Sydney observes daylight saving. Brisbane, Darwin and Perth keep standard time year-round. For example, 6 p.m. Sunday, December 6, 2026 in Sydney is 11 p.m. Saturday, December 5 in Los Angeles. Use the event-local date when scheduling an anniversary feature for Australian readers. [Tourism Australia, time zones and daylight saving](https://www.australia.com/en/facts-and-planning/about-australia/time-zones.html)
+
+### Historical research index
+
+| Culture or setting | Verified date | What the source records | Source |
+| --- | --- | --- | --- |
+| Mexica, central Mexico | Circa 1541 | The early colonial Codex Mendoza includes an illustration of a marriage in folio 61r. The date belongs to the manuscript. | [Bodleian Libraries](https://digital.bodleian.ox.ac.uk/objects/2fea788e-2aa2-4f08-b6d9-648c00486220/) · [Mexico's INAH folio reference](https://deas.inah.gob.mx/pdf/biblioteca/repositorio/repositorio%2866524%29-7708.pdf#page=28) |
+| Mughal court, South Asia | 12 February 1633 | Wedding observances for Dara Shukoh and Nadira Banu Begum, including scenes of the procession and sehra-bandi preserved in the court chronicle. | [Royal Collection Trust](https://www.rct.uk/articles/the-padshahnamah-in-the-royal-library) · [National Museum, New Delhi](https://museumsofindia.gov.in/repository/record/nat_del-58-58-38-30325) |
+| Jewish, Verona | 1678 | A signed ketubah records the marriage of David and Bianchina Montalcino. | [Jewish Museum London](https://jewishmuseum.org.uk/schools/asset/ketubah/) |
+| Swedish, Nordic | Circa 1700 | Nationalmuseum dates Samuel Phalén's bridal crown to about 1700. | [Nationalmuseum](https://collection.nationalmuseum.se/en/collection/item/77861/) |
+| Korean, Joseon court | 1759 and 1802 | A surviving protocol documents King Yeongjo and Queen Jeongsun's wedding. A later royal protocol records a greeting to two senior royal women at King Sunjo and Queen Sunwon's wedding. | [Korea Foundation, 1759](https://www.kf.or.kr/kfEng/na/ntt/selectDgtldetailView.do?dgtlSn=6074&dgtlType=A&langTy=KOR&mi=2114) · [National Institute of Korean History, 1802](https://contents.history.go.kr/front/km/view.do?levelId=km_010_0040_0030_0090) |
+| Persian, Qajar Iran | AH 1219, corresponding to 1804–05 | The date on a surviving Iranian marriage decree. | [Library of Congress](https://www.loc.gov/item/2019714694/) |
+| British, Anglican | 10 February 1840 | Queen Victoria and Prince Albert married at the Chapel Royal at St James's Palace. The collection documents her wedding dress and English Honiton lace. | [Royal Collection Trust](https://www.rct.uk/articles/queen-victoria-and-prince-alberts-wedding) |
+| Kingdom of Hawaiʻi | 16 September 1862 | The marriage of Lydia Pākī, later Queen Liliʻuokalani, and John Owen Dominis. The state archive's marriage licence is dated the same day. | [Washington Place](https://washingtonplace.hawaii.gov/residents/) · [Hawaiʻi State Archives](https://dev2-ags.hawaii.gov/archives/online-exhibitions/mea-lili%CA%BBuokalani-exhibition/) |
+| Swedish, Nordic | 10 June 1865 | Wilhelmina Kempe and Walther von Hallwyl married. The Hallwyl Museum preserves her wedding dress and bridal attire. | [Hallwyl Museum](https://hallwylskamuseet.se/en/history-of-the-house/the-hallwyl-family/) |
+| African American, Tennessee | 19 April 1866 | Benjamin Manson and Sarah White's Freedmen's Bureau certificate records their formal marriage date. | [U.S. National Archives](https://www.archives.gov/publications/prologue/2005/spring/freedman-marriage-recs.html) |
+| Javanese, Surakarta | Late 19th to early 20th century | The museum dates a surviving kain dodot, a ceremonial garment associated with weddings and court use. | [Saint Louis Art Museum](https://www.slam.org/collection/objects/32567/) |
+| Chinese, Qing court | 27th day of the first lunar month, 1889 | The principal ceremony of the Guangxu Emperor's wedding. Palace records give separate dates for other wedding rites. | [Palace Museum archival study](https://www.dpm.org.cn/Uploads/pdf/5066/T00112_00.pdf#page=1) · [Academia Sinica](https://museum.sinica.edu.tw/en/collection/17/item/612/) |
+| Yorùbá, West Africa | 1894 and 1921 | Historical accounts recording marriage practice appear in A.B. Ellis's 1894 volume and the 1921 first edition of Yoruba historian Samuel Johnson's work. | [Wellcome Collection](https://wellcomecollection.org/works/y9jfdxdq) · [Boston Public Library first-edition scan](https://archive.org/details/historyofyorubas00john) |
+| Japanese, imperial Shinto | 10 May 1900 | Crown Prince Yoshihito and Kujō Sadako married at the Imperial Palace. Tokyo Daijingū describes 1900 as a milestone for the later public shrine wedding it helped develop. | [University of Michigan hosted archival research](https://courses.lsa.umich.edu/jptw/wp-content/uploads/sites/23/2017/08/Fujitani-SplendidMonarchy-OverviewFabricatingImperialCeremonies.pdf#page=19) · [Tokyo Daijingū](https://www.tokyodaijingu.or.jp/kekkon/) |
+| Māori, Ngāti Kahungunu | Early 1900s | An archival photograph depicts the wedding of Niniwa-i-te-rangi and Tamaihotua Āporo. Its archive requires permission for reuse. | [Te Ara and Alexander Turnbull Library](https://teara.govt.nz/en/photograph/31573/niniwa-i-te-rangi) |
+| Sikh, Punjab | 22 October 1909 | Enactment of the Anand Marriage Act, which legally recognized an Anand ceremony already in practice. | [India Code](https://www.indiacode.nic.in/indiacode/handle/123456789/2347?view_type=browse) |
+| Mexican artists | 21 August 1929 and 8 December 1940 | Frida Kahlo and Diego Rivera married in Coyoacán and later remarried in San Francisco. Check archive rights before using the museum's images. | [Museo Frida Kahlo](https://www.museofridakahlo.org.mx/frida/) |
+| Australian, Sydney | 8 March and 8 November 1941 | The same wedding dress was worn by sisters Kathleen Allan and Emily Maude Allan at their weddings. The archive dates Emily's Hurstville bridal-party portrait to 8 November. | [Australian War Memorial, P11574.001](https://www.awm.gov.au/collection/C2084299) |
+| Thai royal | 28 April 1950 | Bhumibol Adulyadej and Sirikit married at Sapathum Palace in Bangkok. | [Thailand Public Relations Department](https://thailand.prd.go.th/en/content/category/detail/id/3324/iid/434454) |
+| Greek Orthodox, Athens | 18 September 1964 | The Church of Greece's official bulletin documents the Orthodox wedding of Constantine II and Anne-Marie at the Metropolitan Cathedral. | [Church of Greece contemporary bulletin](https://www.ecclesiagreece.gr/greek/press/ekklisia/material/1964_10_19.pdf#page=5) |
+| Jordanian royal | 15 June 1978 | King Hussein and Queen Noor married. The date comes from their foundation's biography. | [King Hussein Foundation](https://www.kinghusseinfoundation.org/en/Home/His-Majesty-King-Hussein) |
+| Yorùbá, Nigeria | 7 March 2019 | Olusegundare dates this photograph of a prostrating wedding greeting. It shows one documented ceremony. | [Photographer's Commons record](https://commons.wikimedia.org/wiki/File:Prostrating_At_Wedding.jpg) |
+
+---
+
 ## IAM Bot — Talent Monitoring (Internal Function)
 
 This is not a product. Not a brand. Not a badge.
@@ -1161,6 +1204,12 @@ The friction is the filter.
 ---
 
 ## Session Log — Decisions Made
+
+### December 6, 2026
+
+- Made wedding traditions and documented wedding history the majority of the 240-post editorial programme.
+- Recorded 22 sourced historical entries across the existing culture sections and additional communities, including a documented Australian wedding story. Retain the date type, calendar and precision with each source.
+- Added regular Australian and Southern Hemisphere coverage, with guidance on local seasons, daylight saving and date changes for international readers.
 
 ### Session: July 11, 2026
 - Talc credit model confirmed: 1 credit per $10 spent (not flat 30 credits)
