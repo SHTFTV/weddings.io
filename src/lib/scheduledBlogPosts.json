@@ -1,5 +1,433 @@
 [
   {
+    "slug": "arrival-night-before-a-long-flight",
+    "title": "Ask long-haul guests to land the day before",
+    "subtitle": "Name the night, the neighbourhood, and the seat time.",
+    "date": "2026-12-08",
+    "publishedAt": "2026-12-08T20:20:00-08:00",
+    "dateLabel": "December 8, 2026",
+    "category": "Guests",
+    "image": "/images/blog/arrival-night-before-a-long-flight-1600x900.jpg",
+    "ogImage": "/images/blog/arrival-night-before-a-long-flight-1600x900.jpg",
+    "imageAlt": "Weddings.io illustration for Ask long-haul guests to land the day before",
+    "imageCredit": "Weddings.io original illustration, 1600 by 900. Not a photograph of a specific wedding, couple, or venue.",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "readTime": "6 min",
+    "excerpt": "A same-morning landing is a bet on the airline. A night in the city is a plan.",
+    "seoTitle": "Day-before arrival for wedding guests",
+    "metaDescription": "Give a long flight a night in the city before the ceremony, and name the time guests must be seated.",
+    "focusKeywords": [
+      "guest arrival day before wedding"
+    ],
+    "sources": [
+      {
+        "label": "Travel.gc.ca",
+        "url": "https://travel.gc.ca/",
+        "publisher": "Government of Canada"
+      }
+    ],
+    "body": [
+      "A guest on a long flight who is booked to land the morning of the ceremony is one delay away from an empty chair. Ask them to arrive the day before. Name the night you mean, a neighbourhood near the venue, and the time they should be in the seat.",
+      "## What you can tell them",
+      "You can tell them the ceremony time, the door, and that Travel.gc.ca is where they read advice for their route. You cannot clear them to enter a country. They confirm their own documents.",
+      "## What 'the day before' has to include",
+      "A hotel night only helps if they can reach the venue the next day without a second flight you forgot to mention. Say whether the ceremony city and the airport city are the same place.",
+      "## The message",
+      "One note: date, neighbourhood, seat time, and the Travel.gc.ca link. Do not add an entry rule you have not read on that site."
+    ],
+    "faq": [
+      {
+        "question": "Is this legal advice?",
+        "answer": "No. Read the contract, the licence instructions, or the government page named in the source list. This article only lists the questions."
+      },
+      {
+        "question": "What if a text message disagrees with the document?",
+        "answer": "Ask for the text to be added to the document before you pay, travel, or change the plan."
+      }
+    ]
+  },
+  {
+    "slug": "ceremony-weather-check-before-the-vows",
+    "title": "Check the ceremony forecast before you promise anyone a dry aisle",
+    "subtitle": "What to read, who decides, and when the indoor plan has to be real.",
+    "date": "2026-12-08",
+    "publishedAt": "2026-12-08T20:15:00-08:00",
+    "dateLabel": "December 8, 2026",
+    "category": "Planning",
+    "image": "/images/blog/ceremony-weather-check-before-the-vows-1600x900.jpg",
+    "ogImage": "/images/blog/ceremony-weather-check-before-the-vows-1600x900.jpg",
+    "imageAlt": "Weddings.io illustration for Check the ceremony forecast before you promise anyone a dry aisle",
+    "imageCredit": "Weddings.io original illustration, 1600 by 900. Not a photograph of a specific wedding, couple, or venue.",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "readTime": "6 min",
+    "excerpt": "A public forecast is a planning input. It is not a promise that the ceremony hour will match the morning outlook.",
+    "seoTitle": "Ceremony weather check for a Canadian wedding",
+    "metaDescription": "Read the Environment Canada forecast for the ceremony city, then make the indoor room real before guests travel.",
+    "focusKeywords": [
+      "ceremony weather check",
+      "Canadian wedding rain plan"
+    ],
+    "sources": [
+      {
+        "label": "Environment Canada weather",
+        "url": "https://weather.gc.ca/",
+        "publisher": "Environment and Climate Change Canada"
+      },
+      {
+        "label": "B.C. marriage licences",
+        "url": "https://www2.gov.bc.ca/gov/content/life-events/marriage/marriage-licences",
+        "publisher": "Government of British Columbia"
+      }
+    ],
+    "body": [
+      "A wedding forecast is useful only if someone is assigned to read it and someone is allowed to change the plan. Environment Canada publishes the public forecast for Canadian cities at weather.gc.ca. Start there for the ceremony city. A screenshot from the week before is not the plan for the hour of the vows.",
+      "## Read the city on the public page",
+      "Open the forecast for the place where people will stand, not a neighbouring city you happen to know. Write down the place name, the time you checked, and what the afternoon period said. That note is what you can show the venue if the plan has to change. The forecast can still move after you read it. The point is to see the change while the indoor room can still be used.",
+      "## Make the backup real before it is needed",
+      "Ask the venue which room is the rain plan, how many seated guests it holds, and how long it takes to move chairs and sound. If that room is also the dinner room, ask what has to be cleared first. A backup that still needs furniture when the rain starts is a hope, not a plan.",
+      "Name one person who may call the move. Tell the venue, the officiant, and the photographer that name. If three people can each decide, the chairs will be sent to two rooms.",
+      "## Tell guests the door",
+      "Guests need the arrival door, the time, and whether photos afterward are still outside. Send that from the number they already have. A new thread at the last hour gets missed. You can point them at weather.gc.ca for their own trip into the city. Do not send them a forecast you invented.",
+      "## Keep this out of the licence folder",
+      "In British Columbia, Vital Statistics explains the marriage licence. The forecast does not obtain it, and the licence does not choose the room. Keep the rain plan with the venue notes. Keep the licence with the two people who are getting married."
+    ],
+    "faq": [
+      {
+        "question": "Is this legal advice?",
+        "answer": "No. Read the contract, the licence instructions, or the government page named in the source list. This article only lists the questions."
+      },
+      {
+        "question": "What if a text message disagrees with the document?",
+        "answer": "Ask for the text to be added to the document before you pay, travel, or change the plan."
+      },
+      {
+        "question": "Does a sunny morning keep the ceremony outside?",
+        "answer": "No. Check weather.gc.ca for the ceremony city and move inside only through the person the venue already knows is allowed to make that call."
+      }
+    ]
+  },
+  {
+    "slug": "guest-message-when-the-ceremony-moves",
+    "title": "Tell guests the new door, not the forecast",
+    "subtitle": "One message, one door, one time.",
+    "date": "2026-12-08",
+    "publishedAt": "2026-12-08T20:10:00-08:00",
+    "dateLabel": "December 8, 2026",
+    "category": "Guests",
+    "image": "/images/blog/guest-message-when-the-ceremony-moves-1600x900.jpg",
+    "ogImage": "/images/blog/guest-message-when-the-ceremony-moves-1600x900.jpg",
+    "imageAlt": "Weddings.io illustration for Tell guests the new door, not the forecast",
+    "imageCredit": "Weddings.io original illustration, 1600 by 900. Not a photograph of a specific wedding, couple, or venue.",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "readTime": "6 min",
+    "excerpt": "A weather essay in a new group chat is how people arrive at the old door.",
+    "seoTitle": "Guest message when a ceremony moves",
+    "metaDescription": "If the vows move inside, send the door and the time from the number guests already have.",
+    "focusKeywords": [
+      "ceremony moved indoors guest message"
+    ],
+    "sources": [
+      {
+        "label": "Environment Canada weather",
+        "url": "https://weather.gc.ca/",
+        "publisher": "Environment and Climate Change Canada"
+      }
+    ],
+    "body": [
+      "If the ceremony moves, guests need the door and the time. They do not need a paragraph about the sky. Send it from the number or email that has reached them before.",
+      "## What the message contains",
+      "The new door, the time they should be seated, and whether photos are still outside. Stop there. Point at weather.gc.ca if they want the forecast. Do not become their meteorologist.",
+      "## Who sends it",
+      "The same person who was allowed to call the move sends the message, or one person they name. Two versions of the door will both be believed by someone.",
+      "## Say it early enough to walk",
+      "A message sent when guests are already in cars has to include the simplest possible door. If the indoor entrance is not the one on the invitation, say that in the first line."
+    ],
+    "faq": [
+      {
+        "question": "Is this legal advice?",
+        "answer": "No. Read the contract, the licence instructions, or the government page named in the source list. This article only lists the questions."
+      },
+      {
+        "question": "What if a text message disagrees with the document?",
+        "answer": "Ask for the text to be added to the document before you pay, travel, or change the plan."
+      }
+    ]
+  },
+  {
+    "slug": "guest-travel-read-the-official-advice",
+    "title": "Send guests to the official travel page before the invitation",
+    "subtitle": "What the couple can say, and what only the guest can confirm.",
+    "date": "2026-12-08",
+    "publishedAt": "2026-12-08T20:05:00-08:00",
+    "dateLabel": "December 8, 2026",
+    "category": "Guests",
+    "image": "/images/blog/guest-travel-read-the-official-advice-1600x900.jpg",
+    "ogImage": "/images/blog/guest-travel-read-the-official-advice-1600x900.jpg",
+    "imageAlt": "Weddings.io illustration for Send guests to the official travel page before the invitation",
+    "imageCredit": "Weddings.io original illustration, 1600 by 900. Not a photograph of a specific wedding, couple, or venue.",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "readTime": "6 min",
+    "excerpt": "An invitation is not travel advice. Guests need the government page for the trip and a real arrival time from you.",
+    "seoTitle": "Official travel advice for wedding guests",
+    "metaDescription": "Send travelling guests to Travel.gc.ca, and tell them the arrival time that still makes the ceremony.",
+    "focusKeywords": [
+      "wedding guest travel advice",
+      "Travel.gc.ca wedding guests"
+    ],
+    "sources": [
+      {
+        "label": "Travel.gc.ca",
+        "url": "https://travel.gc.ca/",
+        "publisher": "Government of Canada"
+      },
+      {
+        "label": "Environment Canada weather",
+        "url": "https://weather.gc.ca/",
+        "publisher": "Environment and Climate Change Canada"
+      }
+    ],
+    "body": [
+      "An invitation tells a guest the date, the city, and that they are wanted there. It does not tell them whether their passport or the destination advice supports the trip. Travel.gc.ca is the Government of Canada's travel page. Send that link when guests are flying or crossing a border. Ask them to read the advice for the country they are entering and to confirm their own documents with the office that issues them.",
+      "## Say the three facts you actually know",
+      "You know the ceremony time, the city, and how long it takes to get from the airport you mean to the venue. Put those in the note. You do not know a guest's passport or status. Do not fill that gap with a rule you heard at another wedding.",
+      "If the destination is outside Canada, the guest should read the travel advice on the government site and follow the official source it names. Your job is to send the date early enough that a document problem can be solved before the ceremony morning.",
+      "## Leave a night of slack on a long flight",
+      "A guest who must land the same morning is one delay away from missing the vows. For a long flight, ask them to arrive the day before and name that night. Suggest a neighbourhood near the venue unless you have a room block with rooms actually left.",
+      "Give the ceremony start, the time they should be seated, and the door. Say whether a welcome dinner can be missed. The ceremony should not be the thing a late plane is allowed to erase.",
+      "## Weather is a public page",
+      "For a Canadian city, point guests at the Environment Canada forecast as the date gets close. Tell them if the ceremony is indoors or if it may move. Do not send a personal forecast. You can both look at the same public page.",
+      "Travel advice does not obtain a marriage licence. Guests do not need the licence page. They need the door, the time, and the official travel page for their own trip."
+    ],
+    "faq": [
+      {
+        "question": "Is this legal advice?",
+        "answer": "No. Read the contract, the licence instructions, or the government page named in the source list. This article only lists the questions."
+      },
+      {
+        "question": "What if a text message disagrees with the document?",
+        "answer": "Ask for the text to be added to the document before you pay, travel, or change the plan."
+      },
+      {
+        "question": "Can the couple decide if a guest needs a visa?",
+        "answer": "No. The guest checks their own passport and the official advice. The couple sends the date and the link."
+      }
+    ]
+  },
+  {
+    "slug": "licence-folder-separate-from-vendor-bills",
+    "title": "Keep the marriage licence out of the vendor folder",
+    "subtitle": "Two folders: the people getting married, and everyone you are paying.",
+    "date": "2026-12-08",
+    "publishedAt": "2026-12-08T20:00:00-08:00",
+    "dateLabel": "December 8, 2026",
+    "category": "Paperwork",
+    "image": "/images/blog/licence-folder-separate-from-vendor-bills-1600x900.jpg",
+    "ogImage": "/images/blog/licence-folder-separate-from-vendor-bills-1600x900.jpg",
+    "imageAlt": "Weddings.io illustration for Keep the marriage licence out of the vendor folder",
+    "imageCredit": "Weddings.io original illustration, 1600 by 900. Not a photograph of a specific wedding, couple, or venue.",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "readTime": "6 min",
+    "excerpt": "In British Columbia the licence steps belong on the Vital Statistics page.",
+    "seoTitle": "Separate the marriage licence from vendor bills",
+    "metaDescription": "A venue invoice does not obtain a marriage licence. Keep the legal papers in their own folder.",
+    "focusKeywords": [
+      "marriage licence separate from vendors"
+    ],
+    "sources": [
+      {
+        "label": "B.C. marriage licences",
+        "url": "https://www2.gov.bc.ca/gov/content/life-events/marriage/marriage-licences",
+        "publisher": "Government of British Columbia"
+      },
+      {
+        "label": "Consumer Protection BC",
+        "url": "https://www.consumerprotectionbc.ca/",
+        "publisher": "Consumer Protection BC"
+      }
+    ],
+    "body": [
+      "A vendor folder holds contracts, deposits, and dates. A licence folder holds the papers for the two people getting married. Mixing them is how a deposit receipt gets treated as permission to marry.",
+      "## In British Columbia, use the Vital Statistics page",
+      "The marriage-licence instructions are on the Government of British Columbia site. Read that page for who applies and what the licence is. Do not take those steps from a venue brochure or from this article.",
+      "## The vendor folder has a different job",
+      "Invoices and cancellation clauses are consumer documents. Consumer Protection BC is the office that explains that side. Paying a planner does not register a marriage, and a licence does not reserve a room.",
+      "## The morning check",
+      "One person confirms the licence folder is with the couple and the officiant knows where the signing happens. A different note, if you need one, confirms the vendor balances. They are not the same list."
+    ],
+    "faq": [
+      {
+        "question": "Is this legal advice?",
+        "answer": "No. Read the contract, the licence instructions, or the government page named in the source list. This article only lists the questions."
+      },
+      {
+        "question": "What if a text message disagrees with the document?",
+        "answer": "Ask for the text to be added to the document before you pay, travel, or change the plan."
+      }
+    ]
+  },
+  {
+    "slug": "one-person-calls-the-indoor-move",
+    "title": "Name one person to move the ceremony indoors",
+    "subtitle": "The caller, the room, and the message guests will get.",
+    "date": "2026-12-08",
+    "publishedAt": "2026-12-08T19:50:00-08:00",
+    "dateLabel": "December 8, 2026",
+    "category": "Planning",
+    "image": "/images/blog/one-person-calls-the-indoor-move-1600x900.jpg",
+    "ogImage": "/images/blog/one-person-calls-the-indoor-move-1600x900.jpg",
+    "imageAlt": "Weddings.io illustration for Name one person to move the ceremony indoors",
+    "imageCredit": "Weddings.io original illustration, 1600 by 900. Not a photograph of a specific wedding, couple, or venue.",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "readTime": "6 min",
+    "excerpt": "Three people with three plans is how the chairs reach the wrong room.",
+    "seoTitle": "Who calls the wedding rain plan",
+    "metaDescription": "Give one person permission to move the ceremony inside, and tell the venue that name.",
+    "focusKeywords": [
+      "who decides the wedding rain plan"
+    ],
+    "sources": [
+      {
+        "label": "Environment Canada weather",
+        "url": "https://weather.gc.ca/",
+        "publisher": "Environment and Climate Change Canada"
+      }
+    ],
+    "body": [
+      "Pick one person who may move the ceremony indoors. Tell the venue, the officiant, and the photographer. Everyone else follows that call.",
+      "## Read the forecast, then stop debating it",
+      "The caller checks the Environment Canada forecast for the ceremony city at weather.gc.ca. They do not take a forecast from a group chat. If the page and the venue disagree about safety, the venue's closure stands.",
+      "## The room has to exist first",
+      "The indoor room, the number of seats, and the time it takes to move should already be written down. A decision with nowhere to go is not a rain plan.",
+      "## One message to guests",
+      "When the move happens, one message names the door and the time. It does not explain the weather. Guests can open weather.gc.ca themselves."
+    ],
+    "faq": [
+      {
+        "question": "Is this legal advice?",
+        "answer": "No. Read the contract, the licence instructions, or the government page named in the source list. This article only lists the questions."
+      },
+      {
+        "question": "What if a text message disagrees with the document?",
+        "answer": "Ask for the text to be added to the document before you pay, travel, or change the plan."
+      }
+    ]
+  },
+  {
+    "slug": "pay-the-name-on-the-wedding-invoice",
+    "title": "Pay the name printed on the wedding invoice",
+    "subtitle": "Match the payee, the amount, and the due date before you send it.",
+    "date": "2026-12-08",
+    "publishedAt": "2026-12-08T19:45:00-08:00",
+    "dateLabel": "December 8, 2026",
+    "category": "Vendors",
+    "image": "/images/blog/pay-the-name-on-the-wedding-invoice-1600x900.jpg",
+    "ogImage": "/images/blog/pay-the-name-on-the-wedding-invoice-1600x900.jpg",
+    "imageAlt": "Weddings.io illustration for Pay the name printed on the wedding invoice",
+    "imageCredit": "Weddings.io original illustration, 1600 by 900. Not a photograph of a specific wedding, couple, or venue.",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "readTime": "6 min",
+    "excerpt": "A payment to a different name is a pause, not a favour.",
+    "seoTitle": "Match the wedding payment to the invoice",
+    "metaDescription": "Send the deposit only to the business name on the contract, by the method the contract names.",
+    "focusKeywords": [
+      "wedding invoice payment name"
+    ],
+    "sources": [
+      {
+        "label": "Consumer Protection BC",
+        "url": "https://www.consumerprotectionbc.ca/",
+        "publisher": "Consumer Protection BC"
+      }
+    ],
+    "body": [
+      "Before a deposit moves, the name you pay should be the name on the contract. Consumer Protection BC is where you read how consumer contracts work. This note does not interpret yours.",
+      "## Three lines to compare",
+      "Compare the legal name, the amount, and the due date on the invoice with the contract. If a text message adds a different payee, do not send the money until the contract shows that name.",
+      "## Save the receipt with the contract",
+      "The receipt, the contract, and the date confirmation belong in one folder. You will not remember which account sent the money six months from now.",
+      "## A blog cannot refund you",
+      "If the payment already went to the wrong place, write to the business and use the help path on the Consumer Protection BC site. A checklist cannot reverse a transfer."
+    ],
+    "faq": [
+      {
+        "question": "Is this legal advice?",
+        "answer": "No. Read the contract, the licence instructions, or the government page named in the source list. This article only lists the questions."
+      },
+      {
+        "question": "What if a text message disagrees with the document?",
+        "answer": "Ask for the text to be added to the document before you pay, travel, or change the plan."
+      }
+    ]
+  },
+  {
+    "slug": "wedding-deposit-read-the-contract-first",
+    "title": "Read the wedding contract before the deposit leaves your account",
+    "subtitle": "The questions to ask before you send money to a venue or a vendor.",
+    "date": "2026-12-08",
+    "publishedAt": "2026-12-08T19:40:00-08:00",
+    "dateLabel": "December 8, 2026",
+    "category": "Vendors",
+    "image": "/images/blog/wedding-deposit-read-the-contract-first-1600x900.jpg",
+    "ogImage": "/images/blog/wedding-deposit-read-the-contract-first-1600x900.jpg",
+    "imageAlt": "Weddings.io illustration for Read the wedding contract before the deposit leaves your account",
+    "imageCredit": "Weddings.io original illustration, 1600 by 900. Not a photograph of a specific wedding, couple, or venue.",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "readTime": "6 min",
+    "excerpt": "A deposit is a payment under a contract. The refund answer is in that contract, not in a group chat.",
+    "seoTitle": "Wedding deposit questions before you pay",
+    "metaDescription": "Ask what the deposit covers and what a date change does. Then read the contract and Consumer Protection BC.",
+    "focusKeywords": [
+      "wedding deposit questions",
+      "wedding contract before you pay"
+    ],
+    "sources": [
+      {
+        "label": "Consumer Protection BC",
+        "url": "https://www.consumerprotectionbc.ca/",
+        "publisher": "Consumer Protection BC"
+      },
+      {
+        "label": "B.C. marriage licences",
+        "url": "https://www2.gov.bc.ca/gov/content/life-events/marriage/marriage-licences",
+        "publisher": "Government of British Columbia"
+      }
+    ],
+    "body": [
+      "A deposit feels like a hold on a date. It is a payment. Before it leaves the account, you should be able to point at a contract that names the business, the date, the price, and what happens if the date moves. Consumer Protection BC explains consumer contracts and how to get help. Read their site. This article lists questions. It does not replace their guidance and it does not interpret your contract.",
+      "## The lines that have to be on the page",
+      "You want the legal name of the business, the service, the date and start time, the total price, the deposit, the balance and when it is due, and what is not included. Tax, a service charge, and a cake-cutting fee are the usual lines that show up later. If a number exists only in a text message, ask for it on the document you are about to pay.",
+      "Ask what the deposit buys. A hold on a date and a payment for specified work are different sentences. The contract should say which one you are buying.",
+      "## Ask about a change while everyone is still polite",
+      "Ask what happens if you move the date, if the vendor cancels, and if you cancel. Compare the spoken answer with the clause. If they do not match, ask for the spoken answer to be written in. The clause is the one that will be read later.",
+      "Pay the name on the contract, by the method the contract names. A request to pay a different person is a reason to stop.",
+      "## Keep a copy, and keep it separate from the licence",
+      "Save the contract, the receipt, and the message that confirmed the date in a folder both partners can open. In British Columbia the marriage licence is a different document. Vital Statistics explains it. A vendor invoice does not obtain it, and paying a planner does not register the marriage.",
+      "If something already feels wrong, write to the business first and then use the path Consumer Protection BC describes. A wedding article cannot order a refund."
+    ],
+    "faq": [
+      {
+        "question": "Is this legal advice?",
+        "answer": "No. Read the contract, the licence instructions, or the government page named in the source list. This article only lists the questions."
+      },
+      {
+        "question": "What if a text message disagrees with the document?",
+        "answer": "Ask for the text to be added to the document before you pay, travel, or change the plan."
+      },
+      {
+        "question": "Is a wedding deposit always refundable?",
+        "answer": "No. Read the contract and the guidance Consumer Protection BC publishes. This article does not decide your contract."
+      }
+    ]
+  },
+  {
     "slug": "bc-marriage-licence-ceremony-registration-paperwork-handoff",
     "title": "BC marriage licence, ceremony and registration: your paperwork handoff",
     "subtitle": "Who buys the licence, who signs, who files, and what arrives afterward.",
