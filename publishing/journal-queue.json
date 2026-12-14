@@ -1,0 +1,463 @@
+{
+  "firstDue": "2026-12-12T08:07:50.000Z",
+  "intervalMinutes": 60,
+  "timezone": "America/Vancouver",
+  "entries": [
+    {
+      "id": 198,
+      "slug": "hwarot-korean-bridal-robe-repairs",
+      "words": 2018,
+      "imageSHA256": "dc692d9f639cdafe16ed2f83a88b9bf2e8bf6db13a1b81e5f01e17a2a2db9653"
+    },
+    {
+      "id": 117,
+      "slug": "wedding-meal-for-the-couple",
+      "words": 2027,
+      "imageSHA256": "dc75a63b8fac3b8a650104a051df1bbe4e7fa2b7a0a4e66421aed7c68f6b2934"
+    },
+    {
+      "id": 200,
+      "slug": "mary-woolman-john-comfort-quaker-marriage-certificate",
+      "words": 2014,
+      "imageSHA256": "a5cbc382f3a62cacc291d299067ff106b73d703c68e5c3ab0547ee3726d9aef7"
+    },
+    {
+      "id": 188,
+      "slug": "qing-bridal-jacket-skirt-tabard",
+      "words": 2022,
+      "imageSHA256": "32967a658646db55955be2ac57b7c3a30fe2725c41cc0b0582d1352dc16a3411"
+    },
+    {
+      "id": 137,
+      "slug": "how-to-adjust-your-wedding-budget",
+      "words": 2054,
+      "imageSHA256": "21e0c3224ce3362fcc9c9859d8fcc1720e208def54dd489b71bd2bec3065c8a0"
+    },
+    {
+      "id": 195,
+      "slug": "hutsul-wedding-kazimierz-sichulski",
+      "words": 2031,
+      "imageSHA256": "5068c90293c1907cb40bef24bb28aa65b38b3f0cac17ec03053f5e30593c39dd"
+    },
+    {
+      "id": 167,
+      "slug": "constantine-anne-marie-1964-athens-wedding",
+      "words": 2267,
+      "imageSHA256": "d36bab030f78dd391ae4537e6552d2c9ec1d1003038b91c36c0a8da10a47631a"
+    },
+    {
+      "id": 112,
+      "slug": "wedding-memorial-table-ideas",
+      "words": 2032,
+      "imageSHA256": "fc50c0493024117ee7cc04869eda2e850053a7cf3ad226278ac8ea71c6c755fa"
+    },
+    {
+      "id": 170,
+      "slug": "mexica-wedding-codex-mendoza",
+      "words": 2251,
+      "imageSHA256": "ca8de330a7c48fb8ea5723ca9ecbfb5a65469b85b6aa3315b1a7a72dfe398224"
+    },
+    {
+      "id": 165,
+      "slug": "qajar-marriage-contract-isfahan",
+      "words": 2321,
+      "imageSHA256": "913c6bde62c43b3c4378eb834208614c8b8bb785058d313309184293ecfb0727"
+    },
+    {
+      "id": 123,
+      "slug": "wedding-reception-grand-entrance-ideas",
+      "words": 2074,
+      "imageSHA256": "bfe88573a1d4afdfa68d9b8fd85c0b652b0af10f719b8e6159ff13ee59a03924"
+    },
+    {
+      "id": 190,
+      "slug": "amy-jacques-marcus-garvey-1922-baltimore-wedding",
+      "words": 2396,
+      "imageSHA256": "7fabd707f3d6a2fdff2252741472e25d62e7dcac9f447ef9351257aa4d858f26"
+    },
+    {
+      "id": 172,
+      "slug": "king-hussein-queen-noor-1978-wedding",
+      "words": 2324,
+      "imageSHA256": "369269df8e5da06e205dae1c2c2058e1e62c78a0d6a1bc80c049b5551d906ce0"
+    },
+    {
+      "id": 142,
+      "slug": "how-to-personalize-your-wedding-style",
+      "words": 2118,
+      "imageSHA256": "4793d563b0b0c10475f3ae22c2b7c69aaa20936eb953649e8d2a4f4d0fc43d4c"
+    },
+    {
+      "id": 163,
+      "slug": "guangxu-emperor-qing-wedding-date",
+      "words": 2364,
+      "imageSHA256": "a95b80de501cbdefb70e51e38ec28077038718dee735f81e29670b44170b6c99"
+    },
+    {
+      "id": 166,
+      "slug": "bhumibol-sirikit-thai-royal-wedding-1950",
+      "words": 2280,
+      "imageSHA256": "1d13f4d5a5b6013f7375182f191da5123a64684655084b8cb71be05963d58fcb"
+    },
+    {
+      "id": 150,
+      "slug": "wedding-vendor-engagement-season-marketing",
+      "words": 2204,
+      "imageSHA256": "e244410ef4b02696ec3f7189dfe1758b0ff41c7ca3966249221433a7d0f53cfb"
+    },
+    {
+      "id": 175,
+      "slug": "ghanaian-wedding-kente-what-the-cloth-records",
+      "words": 2187,
+      "imageSHA256": "23538857931ff602449e9190ac0f596a74038dfc42a29df343848f23bf65b036"
+    },
+    {
+      "id": 173,
+      "slug": "niniwa-i-te-rangi-tamaihotua-aporo-wedding",
+      "words": 2334,
+      "imageSHA256": "f315e53624e7c8d7f3ba9e7d4fd2b01eedbea0f5910f27c33783ec38a6d6f90c"
+    },
+    {
+      "id": 134,
+      "slug": "how-to-have-an-unplugged-wedding-ceremony",
+      "words": 2058,
+      "imageSHA256": "30c73840c3f3683bce5b84b03b16932784799526a397757a68e35ea1c14f46f1"
+    },
+    {
+      "id": 169,
+      "slug": "anand-karaj-and-the-1909-anand-marriage-act",
+      "words": 2187,
+      "imageSHA256": "0a121d66c460784910b39e9b096c768aae0408a20a9277ac031a181e6b747de1"
+    },
+    {
+      "id": 160,
+      "slug": "kain-dodot-surakarta-javanese-wedding",
+      "words": 2199,
+      "imageSHA256": "476222ab3e8bdc4cf0bd65e14aae46d6696eb9e405d8563c6c5a887409609663"
+    },
+    {
+      "id": 114,
+      "slug": "best-light-for-wedding-ceremonies",
+      "words": 2025,
+      "imageSHA256": "d9df8ae5cda26c5d8f642533785d20b69a399a0ce6248638d60a1ee5961c33e8"
+    },
+    {
+      "id": 164,
+      "slug": "verona-montalcino-ketubah-1678",
+      "words": 2176,
+      "imageSHA256": "d5db16e86bd8621ba0d302462f5d691efbbd4cd66eaf9b07e51b3d4f4d9da1b7"
+    },
+    {
+      "id": 162,
+      "slug": "dara-shukoh-nadira-banu-mughal-wedding-1633",
+      "words": 2243,
+      "imageSHA256": "d9383d90c09c96f60c652fea987d3fa5ae1d6753d6b6b18c424ead948069586c"
+    },
+    {
+      "id": 122,
+      "slug": "how-long-should-wedding-speeches-be",
+      "words": 2093,
+      "imageSHA256": "17457ce751e58c98ae9151eb2c19e9de5233602d4ab7d9a2744ecb781e6c6490"
+    },
+    {
+      "id": 184,
+      "slug": "kazakh-betashar-wedding-ritual",
+      "words": 2155,
+      "imageSHA256": "9e2261a71d642b65c00ee93f483c091397908f57c59a07548a3e6c7b7660e533"
+    },
+    {
+      "id": 171,
+      "slug": "queen-victoria-wedding-dress-honiton-lace",
+      "words": 2285,
+      "imageSHA256": "d233f1e8927dbd7900eb182b2d1ec9496d1b304366a8b9f53132c913e222c4dd"
+    },
+    {
+      "id": 149,
+      "slug": "planning-a-wedding-with-separate-ceremony-and-reception-venues",
+      "words": 2043,
+      "imageSHA256": "351f751ceb8e303b01cae78e28aadbca2ceb7c0a583fa109346b33e00117e509"
+    },
+    {
+      "id": 186,
+      "slug": "tlemcen-chedda-wedding-costume-unesco",
+      "words": 2328,
+      "imageSHA256": "5736569e7310ede9b9845807a86b5f4374687259d8b63e19b1cc72af9be20b41"
+    },
+    {
+      "id": 179,
+      "slug": "armenian-apostolic-wedding-crowning",
+      "words": 2232,
+      "imageSHA256": "318335a93202132b846375231bb381592e2673f2a44071d52d777bd98932c174"
+    },
+    {
+      "id": 145,
+      "slug": "wedding-dress-cleaning-and-preservation",
+      "words": 2050,
+      "imageSHA256": "fd0fb385efd3651cfd96bbd1c9c8b2d869d17c5671331ac86baca327647fb997"
+    },
+    {
+      "id": 161,
+      "slug": "liliuokalani-john-owen-dominis-wedding",
+      "words": 2273,
+      "imageSHA256": "390aed5a0a5967ba2655e1be4621620fc1b518aa68ad67e24f18cd5acc7e9db7"
+    },
+    {
+      "id": 157,
+      "slug": "frida-kahlo-diego-rivera-wedding-dates",
+      "words": 2406,
+      "imageSHA256": "bafe76edc66a8935b9c4571af6bdf4f0b9ed768fd5bce89675c131f7a2569721"
+    },
+    {
+      "id": 144,
+      "slug": "ways-to-honour-parents-at-weddings",
+      "words": 2081,
+      "imageSHA256": "b6b3d010f508ea911f1dd9fb429c2218ede7dfc316d8fcc4d910825f07a34387"
+    },
+    {
+      "id": 158,
+      "slug": "japanese-shinto-shrine-wedding-1900",
+      "words": 2309,
+      "imageSHA256": "8ca66bbd857eca6abf3ec296c90ae1901503e88462b247eab2914ccdd43c9d5a"
+    },
+    {
+      "id": 181,
+      "slug": "charlo-village-1962-tassa-wedding",
+      "words": 2297,
+      "imageSHA256": "2b8b5cdf8c1e6a14a0df73c542c12da58697e13a547292d60a0be45067d8f1de"
+    },
+    {
+      "id": 153,
+      "slug": "wedding-video-ceremony-audio-handoff",
+      "words": 2424,
+      "imageSHA256": "e026c1304928eb93b38afdc8dc276b0aefa9c54ae27599cb49510c6106ae2754"
+    },
+    {
+      "id": 177,
+      "slug": "trau-cau-vietnamese-engagement-gifts",
+      "words": 2287,
+      "imageSHA256": "99fd43617b782dacc789822ec9801f7e1538449e44c0793bd72d96ffc6c4a2dc"
+    },
+    {
+      "id": 178,
+      "slug": "lili-vrahamis-letho-sigalas-1923-wedding",
+      "words": 2329,
+      "imageSHA256": "d7d52f3bbd540927f095f8d94e887b9fde69efd74ba9ce77b64a7f09fd41ad17"
+    },
+    {
+      "id": 152,
+      "slug": "wedding-shuttle-pickup-and-staging-plan",
+      "words": 2258,
+      "imageSHA256": "08e6561f17a570f6c70b1825d6fb45f8ec2548a7c7421e1a66037d4c1c490600"
+    },
+    {
+      "id": 156,
+      "slug": "swedish-bridal-crown-brudkrona",
+      "words": 2096,
+      "imageSHA256": "825c352f91bcb339f78694462f8c79352435c799e64b59fa110a789f933daf35"
+    },
+    {
+      "id": 155,
+      "slug": "yoruba-traditional-engagement-ceremony",
+      "words": 2173,
+      "imageSHA256": "367cd9338769c2ea6ed5909712f6577d291adef70f95359d8d93bd9794d3607c"
+    },
+    {
+      "id": 154,
+      "slug": "paebaek-korean-wedding-tradition",
+      "words": 2283,
+      "imageSHA256": "fd9d7c4cf6b88e581392477ac2c443e84ea33b58e57e37262b4a6636b703517e"
+    },
+    {
+      "id": 118,
+      "slug": "wedding-night-hotel-packing-list",
+      "words": 2039,
+      "imageSHA256": "37cc7a16b558711c1621ec8eea827360ab4032444990db640c3c1a54c5c1dbd3"
+    },
+    {
+      "id": 192,
+      "slug": "queen-victoria-wedding-painting-george-hayter",
+      "words": 2049,
+      "imageSHA256": "d06b28e3b5df073b26897b5cbf5e937334e389a6c9539a4eea2cb058845ae911"
+    },
+    {
+      "id": 111,
+      "slug": "wedding-photography-with-complicated-family-dynamics",
+      "words": 2015,
+      "imageSHA256": "b1913dc08cc66b3b728c1ce6dee4c77e3ad5a231f02559f0526e54a662d1e4f9"
+    },
+    {
+      "id": 203,
+      "slug": "uzbek-suzani-wedding-dowry-six-strips",
+      "words": 2002,
+      "imageSHA256": "d049b43a4d476808a6749e2b28036531ab4cb0073fec485749bedea5b64db619"
+    },
+    {
+      "id": 115,
+      "slug": "organize-wedding-vendor-contacts",
+      "words": 2058,
+      "imageSHA256": "20f00aae37ba9301e1f45543f6594b2e8e2e1eadf3cbc894d4a69e40931c94c4"
+    },
+    {
+      "id": 204,
+      "slug": "beatriz-clara-coya-two-weddings-cusco-painting",
+      "words": 2013,
+      "imageSHA256": "a7362049852f4e14f692bbb84e9bb825b1eaa7166097c10370046c58bb5ef7a4"
+    },
+    {
+      "id": 116,
+      "slug": "wedding-getting-ready-timeline-buffer",
+      "words": 2042,
+      "imageSHA256": "45916189611f93468fc713c32dc32461a1f62937f7bb17ee469276a6131dee92"
+    },
+    {
+      "id": 205,
+      "slug": "ie-samoa-fine-mat-wedding-exchange",
+      "words": 2022,
+      "imageSHA256": "738198b7d94e38af3dd61c8108dd59d7a215dbba995a817e1233dc988dc7c43e"
+    },
+    {
+      "id": 119,
+      "slug": "planning-a-meaningful-wedding",
+      "words": 2035,
+      "imageSHA256": "910c4b52f790ed44d1e97ba545420ea26f0388762a00a1c7dc1354a5eb6715df"
+    },
+    {
+      "id": 207,
+      "slug": "gretna-green-anvil-irregular-border-marriages",
+      "words": 2006,
+      "imageSHA256": "115769ca3a7f3175e29b127592871487f977525a27ee3d23dd38d1e2b8f3ec3e"
+    },
+    {
+      "id": 120,
+      "slug": "styled-wedding-shoot-collaboration",
+      "words": 2052,
+      "imageSHA256": "602d923a9784258161ae5c0925097e12b34c92d977ea7e12f99a5df35ca7b16d"
+    },
+    {
+      "id": 210,
+      "slug": "philippine-pina-filipino-wedding-attire-history",
+      "words": 2181,
+      "imageSHA256": "176e3270c3082ce2d1106711158f068417b650d353da76b733df2345964faf9a"
+    },
+    {
+      "id": 125,
+      "slug": "how-to-make-wedding-guests-feel-welcome",
+      "words": 2059,
+      "imageSHA256": "113a51c183a22511dee4ab7e289ff283a74a6ddccd11f7be9735ed1986f62641"
+    },
+    {
+      "id": 212,
+      "slug": "maltese-bridal-dress-faldetta-black-wedding-clothes",
+      "words": 2109,
+      "imageSHA256": "5ecbe29dcfac7d90b0feeb8952968e7e7ec339f48197a41b1130bc87ddc3a82f"
+    },
+    {
+      "id": 130,
+      "slug": "wedding-vendor-client-referral-program",
+      "words": 2094,
+      "imageSHA256": "994fc95a4fb3e2bf776d6142385f1e71058100da99932834183841f7d7b9f914"
+    },
+    {
+      "id": 214,
+      "slug": "yasodhara-siddhattha-marriage-burmese-folding-book",
+      "words": 2160,
+      "imageSHA256": "42e4177de9cc3c4edae02579dc61ca840859a34b202515a30c216b5a3b97b28e"
+    },
+    {
+      "id": 131,
+      "slug": "booking-a-wedding-night-hotel",
+      "words": 2065,
+      "imageSHA256": "b8651c9878496c5fd25af8c7c3760530a38380cb0e61fc72ae7d97a6192a77d9"
+    },
+    {
+      "id": 215,
+      "slug": "ndebele-itjogolo-marriage-apron-beadwork",
+      "words": 2203,
+      "imageSHA256": "d3a9672ba045fd987e1ab8ff1c2aaa268c3ad48cb141d97b09d36a53188a3a42"
+    },
+    {
+      "id": 132,
+      "slug": "wedding-dj-announcements-for-key-moments",
+      "words": 2040,
+      "imageSHA256": "879df8a57cc1dcde5a53c44d3e1080d6168a58d3218e247267833edebb4719fa"
+    },
+    {
+      "id": 216,
+      "slug": "minangkabau-wedding-newlyweds-tilatang-1911",
+      "words": 2123,
+      "imageSHA256": "5f95a28994cda270a0c22d9e9d963ef79416907ea178f67ef28af4894d32ba48"
+    },
+    {
+      "id": 140,
+      "slug": "wedding-planner-directory-profile-tips",
+      "words": 2110,
+      "imageSHA256": "67bdb9d6a01af68b48863a5898c466a70bba13d5adf478903727a1ea62f2ceb6"
+    },
+    {
+      "id": 219,
+      "slug": "greuze-village-bride-wedding-dowry-marriage-contract",
+      "words": 2132,
+      "imageSHA256": "dab29c19d636a9310f6d832435497f62f70633463671af928a14dbe8b5957872"
+    },
+    {
+      "id": 143,
+      "slug": "journal-prompts-for-after-your-wedding",
+      "words": 2165,
+      "imageSHA256": "110eb498f025b9bfce996db682e50d3de4daa9b7470008c2c1ae7cdcefb24b09"
+    },
+    {
+      "id": 223,
+      "slug": "maria-fortuny-la-vicaria-spanish-wedding",
+      "words": 2108,
+      "imageSHA256": "0a7258fd41e85e179b970a4ff06dd9933fd0c9520d7b3108f7dc65cb917a9257"
+    },
+    {
+      "id": 147,
+      "slug": "how-to-avoid-wedding-planning-stress",
+      "words": 2145,
+      "imageSHA256": "65d486767d3c5b6ec95abc3839e309c53f51b0a0f05d94a5436b17ed5f68ec6e"
+    },
+    {
+      "id": 228,
+      "slug": "polish-wedding-portrait-american-red-cross-1920",
+      "words": 2141,
+      "imageSHA256": "7832ee0cb9404b87331451d0283c72ed4e11936402d20fd1bad5f24cff5a5cac"
+    },
+    {
+      "id": 148,
+      "slug": "celebrating-wedding-planning-milestones",
+      "words": 2121,
+      "imageSHA256": "83eeabcc23ba2b004cfc7c4d69a2a7d43944dfd747763fa03cd4b321d6b077d4"
+    },
+    {
+      "id": 235,
+      "slug": "bruegel-peasant-wedding-porridge-feast",
+      "words": 2079,
+      "imageSHA256": "39dc67846f2778fd5415e7284689c86cd5d3e89c4671c0d764efa11674b676fb"
+    },
+    {
+      "id": 151,
+      "slug": "how-to-pitch-a-wedding-guest-post",
+      "words": 2261,
+      "imageSHA256": "efe2abfd053ccac98a5e8b33c70199582b3cad2df41410b7c124e181fcf7d768"
+    },
+    {
+      "id": 236,
+      "slug": "roman-wedding-handclasp-marriage-sarcophagus",
+      "words": 2123,
+      "imageSHA256": "b4cf5b3f5960cc0ac21b6b0a96f16491ac09f02c38f1949e46dd09548737490a"
+    },
+    {
+      "id": 238,
+      "slug": "plougastel-breton-collective-weddings-1910",
+      "words": 2105,
+      "imageSHA256": "460c8260564c14278c7c258686c1335b0e12e80256818a42d8d8c101d57f6915"
+    },
+    {
+      "id": 240,
+      "slug": "rotterdam-wedding-goblet-1762",
+      "words": 2181,
+      "imageSHA256": "f6af18cc3c07e4aea4fb63cc67598c915ab2210fea26b6ebffa34fcde234fc91"
+    }
+  ]
+}

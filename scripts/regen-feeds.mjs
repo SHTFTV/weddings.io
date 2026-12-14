@@ -29,7 +29,10 @@ const extraStaticBlogPosts = [
   },
 ];
 
-const sorted = [...blogPosts, ...extraStaticBlogPosts].sort((a, b) => b.date.localeCompare(a.date));
+const sorted = [...blogPosts, ...extraStaticBlogPosts].sort((a, b) =>
+  b.date.localeCompare(a.date) ||
+  (Date.parse(b.publishedAt || '') || 0) - (Date.parse(a.publishedAt || '') || 0)
+);
 
 const staticRoutes = [
   { loc: '/',                priority: '1.0', changefreq: 'weekly' },

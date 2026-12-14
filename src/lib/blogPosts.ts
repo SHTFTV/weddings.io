@@ -1,3 +1,4 @@
+import { journalReleases } from "./journalReleases.ts";
 import scheduledBlogPosts from "./scheduledBlogPosts.json" with { type: "json" };
 import manifestoHeroAsset from "../assets/record-record-manifesto-hero.jpg.asset.json" with { type: "json" };
 import wioTechRebrandHero from "../assets/wio-tech-rebrand.jpg.asset.json" with { type: "json" };
@@ -79,6 +80,7 @@ export function normalizeSources(post: BlogPost): BlogPost {
 }
 
 const allBlogPosts: BlogPost[] = [
+  ...journalReleases,
   ...(scheduledBlogPosts as BlogPost[]),
 {
   "slug": "2027-wedding-trends-emerging-planning-decisions",
@@ -4230,6 +4232,7 @@ const allBlogPosts: BlogPost[] = [
 
 
 const visibleBlogSlugs = [
+  ...journalReleases.map(post => post.slug),
   ...scheduledBlogPosts.map(post => post.slug),
   "2027-wedding-trends-emerging-planning-decisions",
   "2026-wedding-music-year-to-date-country-pop-punjabi",
@@ -4366,13 +4369,15 @@ for (const post of blogPosts) {
 
 export const BLOG_PAGE_SIZE = 12;
 
-// Blog roll ordering: newest datePublished first, stable tie-break on title.
+// Blog roll ordering: newest calendar day, then publication time. Preserve release order within a batch.
 export const sortedBlogPosts: BlogPost[] = [...blogPosts].sort((a, b) => {
   const at = new Date(a.date).getTime();
   const bt = new Date(b.date).getTime();
   if (!Number.isNaN(at) && !Number.isNaN(bt) && at !== bt) return bt - at;
   const byDate = b.date.localeCompare(a.date);
-  return byDate !== 0 ? byDate : a.title.localeCompare(b.title);
+  if (byDate) return byDate;
+  const time = (post: BlogPost) => post.publishedAt ? Date.parse(post.publishedAt) : 0;
+  return time(b) - time(a) || (a.publishedAt && b.publishedAt ? 0 : a.title.localeCompare(b.title));
 });
 
 export const featuredPosts = sortedBlogPosts.slice(0, 4);
