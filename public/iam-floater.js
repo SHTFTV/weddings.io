@@ -184,7 +184,7 @@
         el('span', { className: 'iamf-logo-tip-desc', text: b.short }),
         el('a', {
           className: 'iamf-logo-tip-addr',
-          href: b.url, target: '_blank', rel: 'noopener noreferrer',
+          href: b.url, target: '_blank', rel: 'noopener noreferrer nofollow',
           'data-iamf-link': '1', 'data-iamf-partner': key,
           'data-iamf-partner-url': b.url,
           'data-iamf-partner-domain': hostname,
@@ -237,7 +237,7 @@
         }),
         el('a', {
           className: 'iamf-modal-link', id: 'iamf-modal-link',
-          target: '_blank', rel: 'noopener noreferrer',
+          target: '_blank', rel: 'noopener noreferrer nofollow',
           'data-iamf-link': '1', 'data-iamf-partner': 'brand-modal',
           text: 'Visit site \u2197'
         })
@@ -514,7 +514,7 @@
     modal.querySelector('#iamf-modal-addr').textContent = b.addr;
     var link = modal.querySelector('#iamf-modal-link');
     link.href = b.url;
-    link.setAttribute('rel', 'noopener noreferrer');
+    link.setAttribute('rel', 'noopener noreferrer nofollow');
     link.setAttribute('target', '_blank');
     link.setAttribute('data-iamf-partner', key);
     link.setAttribute('data-iamf-partner-url', b.url);
