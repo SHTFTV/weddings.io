@@ -98,8 +98,8 @@ export const Route = createFileRoute("/")({
               alternateName: ["Weddings.io Network", "Weddings IO"],
               description:
                 "The global anchor hub for territory-locked, flat-rate local wedding trade authority.",
-              publisher: { "@id": "https://industryarmy.com/#organization" },
-              copyrightHolder: { "@id": "https://industryarmy.com/#organization" },
+              publisher: { "@id": "https://weddings.io/#organization" },
+              copyrightHolder: { "@id": "https://www.industryarmymarketing.com/#organization" },
               copyrightYear: "2015",
               inLanguage: "en-US",
               hasPart: [
@@ -126,7 +126,7 @@ export const Route = createFileRoute("/")({
                 "The global anchor hub for territory-locked, flat-rate local wedding trade authority. One exclusive planner per city.",
               isPartOf: { "@id": "https://weddings.io/#website" },
               about: { "@id": "https://weddings.io/#organization" },
-              publisher: { "@id": "https://industryarmy.com/#organization" },
+              publisher: { "@id": "https://weddings.io/#organization" },
               inLanguage: "en-US",
               primaryImageOfPage: {
                 "@type": "ImageObject",
@@ -137,10 +137,10 @@ export const Route = createFileRoute("/")({
             {
               "@type": "Organization",
               "@id": "https://weddings.io/#organization",
-              name: "Weddings.io",
+              name: "Weddings.io Technologies",
               url: "https://weddings.io",
               foundingDate: "2015-05-13",
-              parentOrganization: { "@id": "https://industryarmy.com/#organization" },
+              parentOrganization: { "@id": "https://www.industryarmymarketing.com/#organization" },
               founder: { "@type": "Person", name: "Colin Hamilton" },
               sameAs: [
                 "https://web.archive.org/web/*/weddings.io",
@@ -152,10 +152,10 @@ export const Route = createFileRoute("/")({
             },
             {
               "@type": "Organization",
-              "@id": "https://industryarmy.com/#organization",
+              "@id": "https://www.industryarmymarketing.com/#organization",
               name: "Industry Army Marketing",
               alternateName: "IAM",
-              url: "https://industryarmy.com",
+              url: "https://www.industryarmymarketing.com/",
               foundingDate: "2011",
               founder: { "@type": "Person", name: "Colin Hamilton" },
               owns: [

@@ -121,8 +121,9 @@ export const Route = createRootRoute({
               },
               parentOrganization: {
                 "@type": "Organization",
+                "@id": "https://www.industryarmymarketing.com/#organization",
                 name: "Industry Army Marketing",
-                url: "https://industryarmymarketing.com",
+                url: "https://www.industryarmymarketing.com/",
               },
               sameAs: [
                 "https://www.facebook.com/weddings.io",
@@ -130,7 +131,6 @@ export const Route = createRootRoute({
                 "https://eyespyr.com",
                 "https://talc.tv",
                 "https://pressrelease.ltd",
-                "https://industryarmymarketing.com",
               ],
             },
 
@@ -169,7 +169,7 @@ function RootShell({ children }: { children: React.ReactNode }) {
       </head>
       <body>
         {children}
-        <footer aria-label="Site credit"><div data-iam-credit="true" style={{ boxSizing: 'border-box', width: '100%', gridColumn: '1 / -1', padding: '16px 24px', textAlign: 'center', fontSize: '12px', lineHeight: 1.5, color: 'inherit' }}>Powered by <a href="https://industryarmymarketing.com/" style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: '3px' }}>Industry Army Marketing</a></div></footer>
+        <footer aria-label="Site credit"><div data-iam-credit="true" style={{ boxSizing: 'border-box', width: '100%', gridColumn: '1 / -1', padding: '16px 24px', textAlign: 'center', fontSize: '12px', lineHeight: 1.5, color: 'inherit' }}>Powered by <a href="https://www.industryarmymarketing.com/" rel="nofollow" style={{ color: 'inherit', textDecoration: 'underline', textUnderlineOffset: '3px' }}>Industry Army Marketing</a></div></footer>
 <Scripts />
         <script src="https://talc-tv.replit.app/bot.js?v=2" data-skin="wedding" defer />
       </body>

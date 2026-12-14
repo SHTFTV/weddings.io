@@ -218,7 +218,7 @@ export const Route = createFileRoute("/blog/$slug")({
                   {
                     "@type": "Organization",
                     "@id": "https://weddings.io/#organization",
-                    name: "Weddings.io",
+                    name: "Weddings.io Technologies",
                     url: "https://weddings.io",
                     logo: {
                       "@type": "ImageObject",
@@ -226,19 +226,18 @@ export const Route = createFileRoute("/blog/$slug")({
                       width: 512,
                       height: 512,
                     },
-                    parentOrganization: { "@id": "https://industryarmy.com/#organization" },
+                    parentOrganization: { "@id": "https://www.industryarmymarketing.com/#organization" },
                     sameAs: [
                       "https://weddings.io/about/",
                       "https://weddings.io/press/",
                       "https://weddings.io/ecosystem",
-                      "https://industryarmymarketing.com/",
                     ],
                   },
                   {
                     "@type": "Organization",
-                    "@id": "https://industryarmy.com/#organization",
+                    "@id": "https://www.industryarmymarketing.com/#organization",
                     name: "Industry Army Marketing",
-                    url: "https://industryarmy.com",
+                    url: "https://www.industryarmymarketing.com/",
                   },
                   {
                     "@type": "BlogPosting",
@@ -346,7 +345,6 @@ export const Route = createFileRoute("/blog/$slug")({
                         name: "Weddings.io Technologies",
                         url: "https://weddings.io",
                         sameAs: [
-                          "https://industryarmy.com",
                           "https://www.linkedin.com/company/weddings-io",
                         ],
                         logo: {
@@ -632,7 +630,7 @@ function BlogPostPage() {
                     <li>Primary-source access to vendor pricing across 39 city brackets</li>
                     <li>
                       SEO &amp; AI-search infrastructure by{" "}
-                      <a href="https://industryarmymarketing.com/" target="_blank" rel="noopener noreferrer" className="text-primary underline-offset-4 hover:underline">IAM</a>
+                      <a href="https://www.industryarmymarketing.com/" target="_blank" rel="nofollow noopener noreferrer" className="text-primary underline-offset-4 hover:underline">IAM</a>
                     </li>
                   </ul>
                 </div>
