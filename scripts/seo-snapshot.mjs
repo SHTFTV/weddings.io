@@ -71,7 +71,7 @@ if (!graphBlock) {
   };
   need("WebSite", "https://weddings.io/#website", ["name", "publisher"]);
   need("Organization", "https://weddings.io/#organization", ["name", "foundingDate"]);
-  need("Organization", "https://industryarmy.com/#organization", ["name", "foundingDate"]);
+  need("Organization", "https://www.industryarmymarketing.com/#organization", ["name", "foundingDate"]);
 }
 
 // Snapshot the ItemList block if present.

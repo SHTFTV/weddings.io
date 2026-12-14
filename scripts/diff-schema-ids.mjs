@@ -140,7 +140,7 @@ const homepageIds = [...defined.entries()]
 const expected = [
   "https://weddings.io/#website",
   "https://weddings.io/#organization",
-  "https://industryarmy.com/#organization",
+  "https://www.industryarmymarketing.com/#organization",
 ];
 for (const id of expected) {
   if (!homepageIds.includes(id)) {
