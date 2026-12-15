@@ -55,6 +55,9 @@ export const Route = createFileRoute("/api/public/launch-notify/signup")({
           return Response.json(result, { status: 200, headers: CORS });
         }
 
+        if (result.status === "suppressed") {
+          return Response.json({ ok: true, status: "suppressed" }, { headers: CORS });
+        }
         if (result.status === "already_confirmed") {
           return Response.json({ ok: true, status: "already_confirmed" }, { headers: CORS });
         }

@@ -1,0 +1,29 @@
+name: Weddings signup rehearsal
+on:
+  push:
+    branches: [main, weddings-automation-check-20261214]
+    paths:
+      - '.github/workflows/launch-check.yml'
+      - 'src/lib/email/**'
+      - 'src/lib/email-templates/**'
+      - 'src/routes/api/public/launch-notify*'
+      - 'supabase/migrations/**'
+      - 'tests/database/**'
+      - 'bun.lock'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  offline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
+      - run: bun install --frozen-lockfile
+      - run: npm install --prefix tests/database --include=dev --ignore-scripts --no-audit --no-fund
+      - run: node node_modules/vitest/vitest.mjs run --config tests/database/vitest.config.ts
+      - run: node node_modules/vitest/vitest.mjs run src/lib/__tests__/launch-notify.test.ts src/lib/email-templates
+      - run: node --test scripts/security-advisor-scan.test.mjs

@@ -57,11 +57,12 @@ export async function enqueueTemplateEmail(params: {
   const label = labelOverride ?? templateName;
 
   // Suppression check
-  const { data: suppressed } = await supabase
+  const { data: suppressed, error: suppressionError } = await supabase
     .from("suppressed_emails")
     .select("id")
     .eq("email", normalized)
     .maybeSingle();
+  if (suppressionError) return { success: false, reason: "enqueue_failed", message_id: messageId };
   if (suppressed) {
     await supabase.from("email_send_log").insert({
       message_id: messageId,
@@ -75,12 +76,13 @@ export async function enqueueTemplateEmail(params: {
   }
 
   // Ensure unsubscribe token
-  const { data: existingToken } = await supabase
+  const { data: existingToken, error: tokenError } = await supabase
     .from("email_unsubscribe_tokens")
     .select("token, used_at")
     .eq("email", normalized)
     .maybeSingle();
 
+  if (tokenError) return { success: false, reason: "token_failed", message_id: messageId };
   let unsubscribeToken: string;
   if (existingToken && !existingToken.used_at) {
     unsubscribeToken = existingToken.token;
