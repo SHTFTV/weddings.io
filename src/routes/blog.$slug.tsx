@@ -462,7 +462,7 @@ function BlogPostPage() {
               <img
                 src={withImageVersion(post.image)}
                 alt={post.imageAlt ?? post.title}
-                className="aspect-[16/9] w-full object-cover"
+                className={post.image.startsWith("/images/blog/journal-") ? "aspect-[16/9] w-full object-contain bg-stone-100" : "aspect-[16/9] w-full object-cover"}
                 width={post.imageWidth ?? (post.image.includes("-cinematic-") ? 1672 : 1200)}
                 height={post.imageHeight ?? (post.image.includes("-cinematic-") ? 941 : 630)}
                 loading="eager"

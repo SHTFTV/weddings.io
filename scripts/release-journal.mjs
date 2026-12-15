@@ -15,7 +15,10 @@ export function makeRelease(queue, previous, now) {
   const ledger = previous ? JSON.parse(previous.match(/^\/\/ releases: (\[.*\])$/m)?.[1] || 'null') : [];
   if (!Array.isArray(ledger)) throw Error('Unrecognised journal ledger');
   const expected = Math.max(0, Math.floor((clock - start) / step) + 1);
-  const due = Math.min(entries.length, expected);
+  // A refill is inventory, not authorization to backfill missed hours.
+  const last = ledger.length ? Date.parse(ledger.at(-1)[1]) : null;
+  const available = last === null || clock >= last + step;
+  const due = Math.min(entries.length, expected, ledger.length + Number(available));
   const prior = ledger.length;
   if (prior > entries.length) throw Error('Queue shortened');
   for (let i = 0; i < prior; i++) {
@@ -36,7 +39,7 @@ export function makeRelease(queue, previous, now) {
     ...imports, '', 'export const journalReleases = [', ...posts, '];', ''
   ].join('\n');
   return { content, released: entries.slice(prior, due), remaining: entries.length - ledger.length,
-    missing: Math.max(0, expected - entries.length), nextDue: new Date(start + step * ledger.length).toISOString() };
+    missing: Math.max(0, expected - entries.length), nextDue: new Date(Math.max(start + step * ledger.length, ledger.length ? Date.parse(ledger.at(-1)[1]) + step : start)).toISOString() };
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
@@ -46,6 +49,6 @@ if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.ur
   const run = makeRelease(queue, previous, new Date().toISOString());
   if (previous && makeRelease(queue, previous, queue.firstDue).content !== previous) throw Error('Ledger mismatch');
   if (run.released.length) writeFileSync(file, run.content);
-  console.log(JSON.stringify({ released: run.released.map(x => x.slug), remaining: run.remaining, nextDue: run.nextDue, missing: run.missing }));
+  console.log(JSON.stringify({ released: run.released.map(x => x.slug), remaining: run.remaining, refillNeeded: run.remaining <= 7, nextDue: run.nextDue, missing: run.missing }));
   if (run.missing) process.exitCode = 1;
 }
