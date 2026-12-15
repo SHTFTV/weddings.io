@@ -1,5 +1,5 @@
 # Weddings.io™ — Pricing Page
-## Lovable Prompt · Final Version · USD · Population Formula
+## design Prompt · Final Version · USD · Population Formula
 
 ---
 
@@ -342,7 +342,7 @@ conversation rather than the standard territory flow.
 
 ---
 
-## POSITIONING NOTE FOR LOVABLE
+## POSITIONING NOTE FOR design
 
 The Partner section should feel like the most exclusive part of the page
 — but it should not look like it is trying to be exclusive.

@@ -13,9 +13,7 @@ async function assertAdmin(context: { supabase: any; userId: string }) {
 }
 
 // Fire N cache-busting probes at a domain to trigger edge revalidation.
-// This is the only server-side "repush" available — Lovable publishing is
-// per-project, not per-domain — so we prime the edge by hitting root +
-// build-info repeatedly with unique query strings.
+// Probe the root and build information with unique query strings.
 async function primeDomain(url: string, passes: number): Promise<void> {
   const base = url.replace(/\/$/, "");
   const paths = ["/", "/api/public/build-info"];

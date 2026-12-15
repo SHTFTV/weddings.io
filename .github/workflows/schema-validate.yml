@@ -168,7 +168,6 @@ jobs:
 
   rich-results:
     runs-on: ubuntu-latest
-    # Requires LOVABLE_API_KEY and GOOGLE_SEARCH_CONSOLE_API_KEY as repo secrets.
     # Only runs on push to main (post-deploy check).
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
     needs: validate
@@ -183,8 +182,13 @@ jobs:
 
       - name: Google Search Console rich-results check
         env:
-          LOVABLE_API_KEY: ${{ secrets.LOVABLE_API_KEY }}
-          GOOGLE_SEARCH_CONSOLE_API_KEY: ${{ secrets.GOOGLE_SEARCH_CONSOLE_API_KEY }}
+          GSC_ACCESS_TOKEN: ${{ secrets.GSC_ACCESS_TOKEN }}
           SITE_URL: https://weddings.io/
-        run: node scripts/check-rich-results.mjs
+        run: |
+          if [ -z "$GSC_ACCESS_TOKEN" ]; then
+            echo "::warning::Google URL inspection skipped. Configure Google OAuth for Search Console."
+            echo "Google URL inspection skipped (missing OAuth)." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          node scripts/check-rich-results.mjs
 

@@ -1,6 +1,6 @@
 # Security Memory — weddings.io
 
-> Mirror of the Lovable-managed security memory. This file is the source of
+> Mirror of the security memory. This file is the source of
 > truth that CI validates (`scripts/validate-security-memory.mjs`). When you
 > edit the entry via the security tools, update this file in the same commit.
 

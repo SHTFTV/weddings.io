@@ -2,8 +2,7 @@ import { defineConfig, devices } from "@playwright/test";
 
 /**
  * Playwright config for a11y + visual-regression on the culture surface.
- * Runs against the local Vite dev server on :8080 (already running in Lovable sandbox;
- * `webServer` boots it locally / in CI).
+ * Runs against the local Vite dev server on port 8080.
  */
 export default defineConfig({
   testDir: "./tests/e2e",

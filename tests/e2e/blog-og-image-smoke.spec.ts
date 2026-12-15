@@ -13,11 +13,11 @@ import fs from "node:fs/promises";
  *  - post shipped pointing at the shared fallback /opengraph.jpg
  *
  * Env:
- *   STAGING_BASE  default https://blogsmith-joy.lovable.app
+ *   STAGING_BASE  preview origin
  *   PROD_BASE     default https://weddings.io
  *   SLUGS         optional comma-separated slug override
  */
-const STAGING = (process.env.STAGING_BASE || "https://blogsmith-joy.lovable.app").replace(/\/$/, "");
+const STAGING = (process.env.STAGING_BASE || "http://localhost:8080").replace(/\/$/, "");
 const PROD = (process.env.PROD_BASE || "https://weddings.io").replace(/\/$/, "");
 
 const visible = await (async () => {

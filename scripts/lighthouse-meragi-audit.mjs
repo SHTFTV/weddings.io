@@ -14,7 +14,7 @@
  *      category drops more than 0.05 vs baseline.
  *
  * Usage:
- *   BASE_URL=https://id-preview--f66519c0-b737-42fa-8d08-b4adf7e257fc.lovable.app \
+ *   BASE_URL=http://localhost:8080 \
  *     node scripts/lighthouse-meragi-audit.mjs
  *   UPDATE_BASELINE=1 node scripts/lighthouse-meragi-audit.mjs
  */

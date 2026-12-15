@@ -6,7 +6,7 @@
  *   • Minimum dimensions (default 600×315 — Twitter/OG lower bound)
  *
  * Blog images in src/lib/blogPosts.ts are stored as absolute site paths
- * (e.g. "/images/foo.jpg" or Lovable "/__l5e/..." asset URLs), so we
+ * (e.g. "/images/foo.jpg" or "/__l5e/..." asset URLs), so we
  * resolve them against BASE_URL.
  *
  * Usage:

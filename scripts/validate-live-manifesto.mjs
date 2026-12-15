@@ -7,7 +7,7 @@
  * cannot see.
  *
  * BASE_URL defaults to the published site; override for preview:
- *   BASE_URL=https://id-preview--<id>.lovable.app node scripts/validate-live-manifesto.mjs
+ *   BASE_URL=http://localhost:8080 node scripts/validate-live-manifesto.mjs
  *
  * Skipped when SKIP_LIVE_MANIFESTO=1 (e.g. offline / feature branches).
  */

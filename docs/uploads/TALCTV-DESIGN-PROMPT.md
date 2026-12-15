@@ -1,5 +1,5 @@
-# talc.tv — Lovable UI Refresh Prompt
-## Paste this as your first message in the existing Lovable talc.tv project
+# talc.tv — design UI Refresh Prompt
+## Paste this as your first message in the existing design talc.tv project
 
 ---
 
@@ -169,7 +169,7 @@ Style: small, muted white/30, same dark background as rest of site.
 - Any API calls or backend connections
 - The chat/support bubble (bottom right circle)
 - The "1 Contractors · 1 Projects · 6 Platforms" stats row under the CTAs
-- "Build for free" Lovable badge (bottom right) — leave as-is
+- "Build for free" design badge (bottom right) — leave as-is
 
 ---
 

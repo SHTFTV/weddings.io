@@ -7,7 +7,7 @@
  * Usage:
  *   node scripts/check-security-baseline.mjs <scan.json>
  *
- * The scan JSON shape matches Lovable's security--run_security_scan output:
+ * The scan JSON shape matches security--run_security_scan output:
  *   { "count": N, "findings": [ { "id": "...", "level": "warn" }, ... ] }
  *
  * In CI, upstream steps write the current scan to /tmp/security-scan.json

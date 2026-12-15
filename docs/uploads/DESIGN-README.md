@@ -1,4 +1,4 @@
-# Weddings.io™ — Lovable Build Brief
+# Weddings.io™ — design Build Brief
 ## The Standard. Read Before Touching Anything.
 
 ---
@@ -311,7 +311,7 @@ All deliverables are in the zip alongside this README.
 
 ---
 
-## Things Lovable Must Never Do
+## Things design Must Never Do
 
 - Never show prices in any currency except USD
 - Never call this a "directory listing fee" — it is a territory

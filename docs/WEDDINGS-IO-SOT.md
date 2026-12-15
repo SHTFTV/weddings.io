@@ -1267,7 +1267,7 @@ The friction is the filter.
 - 14-day trial confirmed — card required, auto-converts, consistent with "nothing is free"
 - PPP applies to planner tiers in emerging markets
 - EyeSpyR gate applies to planners same as vendors
-- Lovable prompt updated for V2 with full architecture context
+- design prompt updated for V2 with full architecture context
 
 ### Session continuation 4: July 11, 2026
 - Verified transactional review weighting confirmed
@@ -1280,7 +1280,7 @@ The friction is the filter.
 - SOT naming convention adopted network-wide
 - README renamed to WEDDINGS-IO-SOT.md
 - IAM-NETWORK-SOT.md created as master document
-- Lovable prompt note added to SOT for design handoff
+- design prompt note added to SOT for design handoff
 
 ### Session continuation 3: July 11, 2026
 - $10 brand spine confirmed as core principle — never change
@@ -1335,9 +1335,9 @@ Last updated: July 11, 2026*
 
 ---
 
-## Lovable Prompt — V4 · Final
+## design Prompt — V4 · Final
 
-Paste this into Lovable. This is the current state of the site.
+Use this brief. This is the current state of the site.
 
 ---
 
@@ -1453,7 +1453,7 @@ The email is the door. That is the launch.
 *WEDDINGS-IO-SOT-V4.md · Version 4 · July 11, 2026*
 *Weddings.io Technologies · Est. May 13, 2015*
 
-Paste this into Lovable to update weddings.io with everything in V3:
+Use this brief to update weddings.io with everything in V3:
 
 ---
 
@@ -1537,7 +1537,7 @@ All: "Start 14-Day Trial" · card required · auto-converts day 15
 *WEDDINGS-IO-SOT-V3.md · Version 3 · July 11, 2026*
 *Weddings.io Technologies · Est. May 13, 2015*
 
-Paste this into Lovable to update weddings.io with everything in V2:
+Use this brief to update weddings.io with everything in V2:
 
 ---
 

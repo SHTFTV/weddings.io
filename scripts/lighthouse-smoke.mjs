@@ -31,7 +31,7 @@ for (const path of PAGES) {
     const title = html.match(/<title[^>]*>([^<]+)<\/title>/i)?.[1]?.trim();
     const desc = html.match(/<meta[^>]+name=["']description["'][^>]+content=["']([^"']+)["']/i)?.[1]?.trim();
     if (!title || title.length < 10) errors.push(`${url} — missing/short <title>`);
-    if (title && /^lovable (app|generated project)$/i.test(title)) errors.push(`${url} — placeholder title "${title}"`);
+    if (title && /^(?:\w+ )?(app|generated project)$/i.test(title)) errors.push(`${url} — placeholder title "${title}"`);
     if (!desc || desc.length < 40) errors.push(`${url} — missing/short meta description`);
     if (!/<h1[\s>]/i.test(html)) errors.push(`${url} — no <h1> in initial HTML`);
     notes.push(`  ✓ ${url} — title=${JSON.stringify(title?.slice(0, 60))} desc=${desc?.length}ch`);

@@ -6,7 +6,7 @@
  * Usage:
  *   node scripts/verify-publish.mjs                                # 10 newest posts, https://weddings.io
  *   node scripts/verify-publish.mjs entity-authority-modern-seo    # one or more slugs
- *   ORIGIN=https://project--xxx.lovable.app node scripts/verify-publish.mjs slug
+ *   ORIGIN=http://localhost:8080 node scripts/verify-publish.mjs slug
  *
  * Env:
  *   ORIGIN        default https://weddings.io

@@ -37,7 +37,7 @@ for (const { slug, url } of unique) {
   }
   try {
     let res = await fetch(url, { method: "HEAD", redirect: "follow" });
-    // Some CDNs (Lovable /__l5e/) 405 on HEAD; fall back to GET.
+    // Some CDNs (/__l5e/) 405 on HEAD; fall back to GET.
     if (res.status === 405 || res.status === 501) {
       res = await fetch(url, { method: "GET", redirect: "follow" });
     }

@@ -3,12 +3,11 @@
  * CI Rich-Results check via Google Search Console URL Inspection API.
  *
  * For each URL in URLS_TO_CHECK (or a default list of new posts) we call
- * urlInspection/index:inspect through the Lovable connector gateway and
+ * urlInspection/index:inspect directly with Google OAuth and
  * confirm BreadcrumbList / FAQ rich results validate.
  *
  * Environment (set as CI secrets):
- *   LOVABLE_API_KEY               — Lovable connector gateway auth
- *   GOOGLE_SEARCH_CONSOLE_API_KEY — GSC connection key
+ *   GSC_ACCESS_TOKEN               — Google OAuth access token
  *   SITE_URL                      — property root, e.g. https://weddings.io/
  *   URLS_TO_CHECK                 — comma-separated URLs to inspect (optional)
  *
@@ -17,15 +16,14 @@
  * run right after publish; flip STRICT=1 to fail on unknown too.
  */
 const {
-  LOVABLE_API_KEY,
-  GOOGLE_SEARCH_CONSOLE_API_KEY,
+  GSC_ACCESS_TOKEN,
   SITE_URL = "https://weddings.io/",
   URLS_TO_CHECK,
   STRICT,
 } = process.env;
 
-if (!LOVABLE_API_KEY || !GOOGLE_SEARCH_CONSOLE_API_KEY) {
-  console.error("Missing LOVABLE_API_KEY or GOOGLE_SEARCH_CONSOLE_API_KEY.");
+if (!GSC_ACCESS_TOKEN) {
+  console.error("Missing GSC_ACCESS_TOKEN.");
   process.exit(2);
 }
 
@@ -41,16 +39,15 @@ const urls = (URLS_TO_CHECK ? URLS_TO_CHECK.split(",").map((s) => s.trim()) : DE
   Boolean,
 );
 
-const gwUrl = "https://connector-gateway.lovable.dev/google_search_console/v1/urlInspection/index:inspect";
+const inspectionEndpoint = "https://searchconsole.googleapis.com/v1/urlInspection/index:inspect";
 const failures = [];
 const warnings = [];
 
 for (const url of urls) {
-  const res = await fetch(gwUrl, {
+  const res = await fetch(inspectionEndpoint, {
     method: "POST",
     headers: {
-      Authorization: `Bearer ${LOVABLE_API_KEY}`,
-      "X-Connection-Api-Key": GOOGLE_SEARCH_CONSOLE_API_KEY,
+      Authorization: `Bearer ${GSC_ACCESS_TOKEN}`,
       "Content-Type": "application/json",
     },
     body: JSON.stringify({ inspectionUrl: url, siteUrl: SITE_URL }),

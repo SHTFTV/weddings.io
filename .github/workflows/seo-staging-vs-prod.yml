@@ -20,6 +20,7 @@ permissions:
 
 jobs:
   diff:
+    if: vars.STAGING_BASE != ''
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -31,12 +32,12 @@ jobs:
       - name: Diff staging vs production
         env:
           TOLERATE_STALE: "1"
-          STAGING_BASE: https://blogsmith-joy.lovable.app
+          STAGING_BASE: ${{ vars.STAGING_BASE }}
           PROD_BASE: https://weddings.io
         run: node scripts/diff-staging-vs-prod-meta.mjs
       - name: Playwright OG image smoke
         env:
-          STAGING_BASE: https://blogsmith-joy.lovable.app
+          STAGING_BASE: ${{ vars.STAGING_BASE }}
           PROD_BASE: https://weddings.io
         run: |
           bunx playwright install --with-deps chromium

@@ -17,7 +17,7 @@
  * publish; TOLERATE_STALE=1 downgrades diffs to warnings.
  *
  * Env:
- *   STAGING_BASE  default https://blogsmith-joy.lovable.app
+ *   STAGING_BASE  preview origin
  *   PROD_BASE     default https://weddings.io
  *   SLUGS         optional comma-separated slug list
  *   TOLERATE_STALE  "1" to only warn on mismatches
@@ -25,7 +25,7 @@
 import fs from "node:fs/promises";
 import { mkdirSync } from "node:fs";
 
-const STAGING = (process.env.STAGING_BASE || "https://blogsmith-joy.lovable.app").replace(/\/$/, "");
+const STAGING = (process.env.STAGING_BASE || "http://localhost:8080").replace(/\/$/, "");
 const PROD = (process.env.PROD_BASE || "https://weddings.io").replace(/\/$/, "");
 const OUT = "tests/seo/staging-vs-prod-diff.json";
 mkdirSync("tests/seo", { recursive: true });

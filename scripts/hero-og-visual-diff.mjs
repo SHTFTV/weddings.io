@@ -10,7 +10,7 @@
  * intrinsic dimensions) when Playwright / pixelmatch aren't available.
  *
  * Env:
- *   STAGING_URL              default https://id-preview--f66519c0-b737-42fa-8d08-b4adf7e257fc.lovable.app
+ *   STAGING_URL              preview origin
  *   PROD_URL                 default https://weddings.io
  *   STAGING_PROD_THRESHOLD   pixel-diff ratio, default 0.03
  *   SLUGS                    comma-separated override
@@ -19,7 +19,7 @@ import fs from "node:fs/promises";
 import { existsSync, mkdirSync } from "node:fs";
 import path from "node:path";
 
-const STAGING = (process.env.STAGING_URL || "https://id-preview--f66519c0-b737-42fa-8d08-b4adf7e257fc.lovable.app").replace(/\/$/, "");
+const STAGING = (process.env.STAGING_URL || "http://localhost:8080").replace(/\/$/, "");
 const PROD = (process.env.PROD_URL || "https://weddings.io").replace(/\/$/, "");
 const THRESHOLD = Number(process.env.STAGING_PROD_THRESHOLD ?? 0.03);
 const OUT_DIR = "tests/visual-regression/hero-og";
