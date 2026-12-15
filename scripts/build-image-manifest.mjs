@@ -38,3 +38,24 @@ for (const f of files) {
 const sorted = Object.fromEntries(Object.entries(manifest).sort());
 await fs.writeFile(OUT, JSON.stringify(sorted, null, 2) + "\n");
 console.log(`✓ wrote ${OUT} with ${files.length} entries`);
+
+ // Export counts only, without disclosing the unreleased editorial calendar.
+{
+  const queue = JSON.parse(await fs.readFile('publishing/journal-queue.json','utf8'));
+  const ledger = await fs.readFile('src/lib/journalReleases.ts','utf8');
+  const released = new Set(JSON.parse(ledger.match(/^\/\/ releases: (\[.*\])$/m)[1]).map(row => row[0]));
+  const seen = new Set();
+  let ready = 0;
+  for (const item of queue.entries) {
+    if (released.has(item.id) || seen.has(item.slug) || item.words < 2000) continue;
+    try {
+      const post = JSON.parse(await fs.readFile('publishing/articles/'+item.id+'.json','utf8'));
+      if (post.slug !== item.slug || !post.imageAlt || !post.imageCredit || !post.body?.length || (post.faq?.length ?? 0) < 6 || !post.sources?.length || !/^\/images\/blog\/[a-z0-9-]+\.jpg$/.test(post.image)) continue;
+      const bytes = await fs.readFile('public'+post.image);
+      if (createHash('sha256').update(bytes).digest('hex') !== item.imageSHA256) continue;
+      seen.add(item.slug);
+      ready++;
+    } catch { /* missing article or photo */ }
+  }
+  await fs.writeFile('public/editorial-stock.json',JSON.stringify({ site:'weddings.io',ready,checkedAt:new Date().toISOString() }));
+}
