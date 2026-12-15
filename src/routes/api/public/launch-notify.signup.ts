@@ -74,13 +74,12 @@ export const Route = createFileRoute("/api/public/launch-notify/signup")({
             return Response.json({ ok: true, status: "suppressed" }, { headers: CORS });
           }
           if (!send.success) {
-            console.error("Failed to enqueue launch confirmation email", send);
-            // Row is created; user can request resend. Surface a soft error.
-            return Response.json({ ok: true, status: "confirmation_pending" }, { headers: CORS });
+            console.error("Launch confirmation queue error", send.reason);
+            return Response.json({ ok: false, error: "queue_unavailable" }, { status: 503, headers: CORS });
           }
+          return Response.json({ ok: true, status: "confirmation_queued" }, { headers: CORS });
         }
-
-        return Response.json({ ok: true, status: "confirmation_sent" }, { headers: CORS });
+        return Response.json({ ok: false, error: "queue_unavailable" }, { status: 503, headers: CORS });
       },
     },
   },

@@ -15,14 +15,20 @@ export function normalizeAdvisors(payload) {
   return {count: findings.length, findings};
 }
 
-export async function fetchSecurityScan({token, projectRef, fetcher = fetch} = {}) {
+export async function fetchAdvisorPayload({token, projectRef, fetcher = fetch} = {}) {
   if (!token) throw Error('SUPABASE_ACCESS_TOKEN is not configured');
   if (!projectRef) throw Error('SUPABASE_PROJECT_REF is not configured');
   const response = await fetcher(`https://api.supabase.com/v1/projects/${encodeURIComponent(projectRef)}/advisors/security`, {
     headers: {Authorization: `Bearer ${token}`}, signal: AbortSignal.timeout(30000)
   });
   if (!response.ok) throw Error(`Supabase security advisors returned HTTP ${response.status}; verify the configured project and advisors_read permission`);
-  return normalizeAdvisors(await response.json());
+  const payload = await response.json();
+  normalizeAdvisors(payload);
+  return payload;
+}
+
+export async function fetchSecurityScan(options = {}) {
+  return normalizeAdvisors(await fetchAdvisorPayload(options));
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {

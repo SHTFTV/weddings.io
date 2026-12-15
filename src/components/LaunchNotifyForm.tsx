@@ -14,7 +14,7 @@ type Status =
   | { kind: "submitting" }
   | {
       kind: "success";
-      state: "confirmation_sent" | "already_confirmed" | "confirmation_pending" | "suppressed";
+      state: "confirmation_queued" | "already_confirmed" | "suppressed";
     }
   | { kind: "error"; message: string };
 
@@ -64,7 +64,7 @@ export function LaunchNotifyForm({
     type SignupResult = {
       ok: boolean;
       error?: string;
-      status?: "confirmation_sent" | "already_confirmed" | "confirmation_pending" | "suppressed";
+      status?: "confirmation_queued" | "already_confirmed" | "suppressed";
     };
     let result: SignupResult | null = null;
     try {
@@ -84,7 +84,11 @@ export function LaunchNotifyForm({
       setStatus({ kind: "error", message: "Network error. Please try again." });
       return;
     }
-    if (!result?.ok) {
+    if (result?.error === "queue_unavailable" || (result?.ok && !["confirmation_queued", "already_confirmed", "suppressed"].includes(result.status ?? ""))) {
+      setStatus({ kind: "error", message: "We couldn’t queue your confirmation email. Please try again later." });
+      return;
+    }
+    if (!result?.ok || !result.status) {
       const msg =
         result?.error === "invalid_email"
           ? "Enter a valid email."
@@ -94,7 +98,7 @@ export function LaunchNotifyForm({
       setStatus({ kind: "error", message: msg });
       return;
     }
-    setStatus({ kind: "success", state: result.status ?? "confirmation_sent" });
+    setStatus({ kind: "success", state: result.status });
   }
 
   if (status.kind === "success") {
@@ -104,7 +108,7 @@ export function LaunchNotifyForm({
       ? "You're already confirmed."
       : isSuppressed
         ? "This email is on our no-send list."
-        : "Check your inbox to confirm.";
+        : "Confirmation email queued.";
     const label = isAlready
       ? "Already confirmed"
       : isSuppressed
@@ -114,7 +118,7 @@ export function LaunchNotifyForm({
       ? "You'll hear from us the moment paid access opens on Weddings.io Technologies — no need to do anything."
       : isSuppressed
         ? "This address previously unsubscribed from our emails, so we won't send a confirmation. Reach out from a different address if you'd like updates."
-        : "We just sent a confirmation email — click the link inside to finish signing up. Only confirmed addresses will receive the launch announcement.";
+        : "When the email arrives, click the confirmation link to finish signing up.";
     return (
       <section
         aria-live="polite"
@@ -125,11 +129,7 @@ export function LaunchNotifyForm({
         </p>
         <h2 className="mt-2 font-serif text-3xl text-foreground">{headline}</h2>
         <p className="mt-3 text-muted-foreground">
-          {body} {!isSuppressed && (
-            <>
-              We sent it to <strong className="text-foreground">{email}</strong>.
-            </>
-          )}
+          {body}
         </p>
       </section>
     );

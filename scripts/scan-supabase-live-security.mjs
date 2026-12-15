@@ -5,7 +5,7 @@
  * Runs after a successful deploy and blocks the next publish when new
  * linter warnings appear beyond the accepted allowlist. Uses the
  * Supabase Management API:
- *   GET /v1/projects/{ref}/database/lints
+ *   GET /v1/projects/{ref}/advisors/security
  *
  * Env (both required in CI):
  *   SUPABASE_ACCESS_TOKEN — personal access token with lint read
@@ -39,26 +39,23 @@ const ACCEPTED_KEYS = new Set([
   "0029_authenticated_security_definer_function_executable::public.has_role",
 ]);
 
-const res = await fetch(
-  `https://api.supabase.com/v1/projects/${ref}/database/lints`,
-  { headers: { Authorization: `Bearer ${token}` } },
-);
-if (!res.ok) {
-  console.error(`✗ Supabase Management API failed [${res.status}]: ${await res.text()}`);
+import { fetchAdvisorPayload } from './security-advisor-scan.mjs';
+
+const { lints } = await fetchAdvisorPayload({ token, projectRef: ref });
+if (lints.some(lint => lint.level === 'ERROR')) {
+  console.error('Security advisor reported an error. Review the project before publishing.');
   process.exit(1);
 }
-const lints = await res.json();
-
-const warns = (Array.isArray(lints) ? lints : [])
-  .filter((l) => (l.level ?? "").toUpperCase() === "WARN");
-
+const warns = lints.filter(lint => lint.level === 'WARN');
 const unexpected = [];
 for (const w of warns) {
   const name = w.name ?? w.rule ?? "";
   const meta = w.metadata ?? {};
   const fn = meta.name ? `${meta.schema ?? "public"}.${meta.name}` : "";
   const key = `${name}::${fn}`;
-  if (!ACCEPTED_KEYS.has(key)) {
+  const accepted = ACCEPTED_KEYS.has(key) || (!/^\d+_/.test(name) &&
+    [...ACCEPTED_KEYS].some(item => item.replace(/^\d+_/, '') === key));
+  if (!accepted) {
     unexpected.push({ key, cache_key: w.cache_key, meta });
   }
 }
@@ -67,7 +64,7 @@ console.log(`Scanned ${warns.length} WARN findings; ${ACCEPTED_KEYS.size} on all
 
 if (unexpected.length) {
   console.error(`\n✗ ${unexpected.length} NEW Supabase linter warning(s) — publish blocked:\n`);
-  for (const u of unexpected) console.error("  •", u.key || u.cache_key, JSON.stringify(u.meta));
+  for (const u of unexpected) console.error("  •", u.key);
   console.error("\nEither fix the finding or add it to ACCEPTED_KEYS with justification in @security-memory.");
   process.exit(1);
 }
