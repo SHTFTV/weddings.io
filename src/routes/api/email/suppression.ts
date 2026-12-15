@@ -1,5 +1,5 @@
 import { createClient } from '@supabase/supabase-js'
-import { WebhookError, verifyWebhookRequest } from '@lovable.dev/webhooks-js'
+import { WebhookError, verifyWebhookRequest } from '@/lib/email/transport.server'
 import { createFileRoute } from '@tanstack/react-router'
 
 // Suppression event payload sent by the Go API when Mailgun reports
@@ -51,11 +51,11 @@ function mapReasonToMessage(reason: string): string {
   }
 }
 
-export const Route = createFileRoute("/lovable/email/suppression")({
+export const Route = createFileRoute("/api/email/suppression")({
   server: {
     handlers: {
       POST: async ({ request }) => {
-        const apiKey = process.env.LOVABLE_API_KEY
+        const apiKey = process.env.EMAIL_WEBHOOK_SECRET
         const supabaseUrl = import.meta.env.VITE_SUPABASE_URL
         const supabaseServiceKey = process.env.SUPABASE_SERVICE_ROLE_KEY
 
@@ -64,7 +64,7 @@ export const Route = createFileRoute("/lovable/email/suppression")({
           return Response.json({ error: 'Server configuration error' }, { status: 500 })
         }
 
-        // Verify HMAC signature using the Lovable API Key (same as auth-email-hook)
+        // Verify HMAC signature using the webhook secret (same as auth-email-hook)
         let payload: SuppressionPayload
         try {
           const verified = await verifyWebhookRequest({

@@ -1,7 +1,7 @@
 import * as React from 'react'
 import { render } from '@react-email/render'
-import { parseEmailWebhookPayload } from '@lovable.dev/email-js'
-import { WebhookError, verifyWebhookRequest } from '@lovable.dev/webhooks-js'
+import { parseEmailWebhookPayload } from '@/lib/email/transport.server'
+import { WebhookError, verifyWebhookRequest } from '@/lib/email/transport.server'
 import { createClient, type SupabaseClient } from '@supabase/supabase-js'
 import { createFileRoute } from '@tanstack/react-router'
 import { SignupEmail } from '@/lib/email-templates/signup'
@@ -56,9 +56,9 @@ export type AuthWebhookDeps = {
  * will not enqueue a second email.
  */
 export async function processAuthWebhook(request: Request, deps: AuthWebhookDeps = {}) {
-  const apiKey = deps.apiKey ?? process.env.LOVABLE_API_KEY
+  const apiKey = deps.apiKey ?? process.env.EMAIL_WEBHOOK_SECRET
   if (!apiKey) {
-    console.error('LOVABLE_API_KEY not configured')
+    console.error('EMAIL_WEBHOOK_SECRET not configured')
     return Response.json({ error: 'Server configuration error' }, { status: 500 })
   }
 
@@ -210,7 +210,7 @@ export async function processAuthWebhook(request: Request, deps: AuthWebhookDeps
   return Response.json({ success: true, queued: true, messageId, emailType })
 }
 
-export const Route = createFileRoute('/lovable/email/auth/webhook')({
+export const Route = createFileRoute('/api/email/auth/webhook')({
   server: {
     handlers: {
       POST: async ({ request }) => processAuthWebhook(request),

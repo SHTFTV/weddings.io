@@ -76,6 +76,7 @@ import { Route as VendorsSlugRouteImport } from './routes/vendors.$slug'
 import { Route as VipTrustedCodeRouteImport } from './routes/vip.$trustedCode'
 import { Route as WallEventCodeRouteImport } from './routes/wall.$eventCode'
 import { Route as ApiAdminLaunchBroadcastRouteImport } from './routes/api/admin/launch-broadcast'
+import { Route as ApiEmailSuppressionRouteImport } from './routes/api/email/suppression'
 import { Route as ApiPublicBuildInfoRouteImport } from './routes/api/public/build-info'
 import { Route as ApiPublicDomainStatusRouteImport } from './routes/api/public/domain-status'
 import { Route as ApiPublicVerifyPostsRouteImport } from './routes/api/public/verify-posts'
@@ -84,18 +85,17 @@ import { Route as BlogPagePageRouteImport } from './routes/blog.page.$page'
 import { Route as BlogTagTagRouteImport } from './routes/blog.tag.$tag'
 import { Route as BlogTopicsIndexRouteImport } from './routes/blog.topics.index'
 import { Route as EvidenceReceiptReceiptIdRouteImport } from './routes/evidence.receipt.$receiptId'
-import { Route as LovableEmailSuppressionRouteImport } from './routes/lovable/email/suppression'
 import { Route as SeoHealthBatchRouteImport } from './routes/seo.health.batch'
+import { Route as ApiEmailAuthPreviewRouteImport } from './routes/api/email/auth/preview'
+import { Route as ApiEmailAuthWebhookRouteImport } from './routes/api/email/auth/webhook'
+import { Route as ApiEmailQueueProcessRouteImport } from './routes/api/email/queue/process'
+import { Route as ApiEmailTransactionalPreviewRouteImport } from './routes/api/email/transactional/preview'
+import { Route as ApiEmailTransactionalSendRouteImport } from './routes/api/email/transactional/send'
 import { Route as ApiPublicEvidenceVerifyRouteImport } from './routes/api/public/evidence.verify'
 import { Route as ApiPublicHooksGuestUploadAlertRouteImport } from './routes/api/public/hooks/guest-upload-alert'
 import { Route as ApiPublicHooksPropagationCheckRouteImport } from './routes/api/public/hooks/propagation-check'
 import { Route as ApiPublicLaunchNotifyConfirmRouteImport } from './routes/api/public/launch-notify.confirm'
 import { Route as ApiPublicLaunchNotifySignupRouteImport } from './routes/api/public/launch-notify.signup'
-import { Route as LovableEmailAuthPreviewRouteImport } from './routes/lovable/email/auth/preview'
-import { Route as LovableEmailAuthWebhookRouteImport } from './routes/lovable/email/auth/webhook'
-import { Route as LovableEmailQueueProcessRouteImport } from './routes/lovable/email/queue/process'
-import { Route as LovableEmailTransactionalPreviewRouteImport } from './routes/lovable/email/transactional/preview'
-import { Route as LovableEmailTransactionalSendRouteImport } from './routes/lovable/email/transactional/send'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -436,6 +436,11 @@ const ApiAdminLaunchBroadcastRoute = ApiAdminLaunchBroadcastRouteImport.update({
   path: '/api/admin/launch-broadcast',
   getParentRoute: () => rootRouteImport,
 } as any)
+const ApiEmailSuppressionRoute = ApiEmailSuppressionRouteImport.update({
+  id: '/api/email/suppression',
+  path: '/api/email/suppression',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const ApiPublicBuildInfoRoute = ApiPublicBuildInfoRouteImport.update({
   id: '/api/public/build-info',
   path: '/api/public/build-info',
@@ -477,16 +482,38 @@ const EvidenceReceiptReceiptIdRoute =
     path: '/evidence/receipt/$receiptId',
     getParentRoute: () => rootRouteImport,
   } as any)
-const LovableEmailSuppressionRoute = LovableEmailSuppressionRouteImport.update({
-  id: '/lovable/email/suppression',
-  path: '/lovable/email/suppression',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const SeoHealthBatchRoute = SeoHealthBatchRouteImport.update({
   id: '/batch',
   path: '/batch',
   getParentRoute: () => SeoHealthRoute,
 } as any)
+const ApiEmailAuthPreviewRoute = ApiEmailAuthPreviewRouteImport.update({
+  id: '/api/email/auth/preview',
+  path: '/api/email/auth/preview',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiEmailAuthWebhookRoute = ApiEmailAuthWebhookRouteImport.update({
+  id: '/api/email/auth/webhook',
+  path: '/api/email/auth/webhook',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiEmailQueueProcessRoute = ApiEmailQueueProcessRouteImport.update({
+  id: '/api/email/queue/process',
+  path: '/api/email/queue/process',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiEmailTransactionalPreviewRoute =
+  ApiEmailTransactionalPreviewRouteImport.update({
+    id: '/api/email/transactional/preview',
+    path: '/api/email/transactional/preview',
+    getParentRoute: () => rootRouteImport,
+  } as any)
+const ApiEmailTransactionalSendRoute =
+  ApiEmailTransactionalSendRouteImport.update({
+    id: '/api/email/transactional/send',
+    path: '/api/email/transactional/send',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const ApiPublicEvidenceVerifyRoute = ApiPublicEvidenceVerifyRouteImport.update({
   id: '/api/public/evidence/verify',
   path: '/api/public/evidence/verify',
@@ -514,34 +541,6 @@ const ApiPublicLaunchNotifySignupRoute =
   ApiPublicLaunchNotifySignupRouteImport.update({
     id: '/api/public/launch-notify/signup',
     path: '/api/public/launch-notify/signup',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const LovableEmailAuthPreviewRoute = LovableEmailAuthPreviewRouteImport.update({
-  id: '/lovable/email/auth/preview',
-  path: '/lovable/email/auth/preview',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LovableEmailAuthWebhookRoute = LovableEmailAuthWebhookRouteImport.update({
-  id: '/lovable/email/auth/webhook',
-  path: '/lovable/email/auth/webhook',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const LovableEmailQueueProcessRoute =
-  LovableEmailQueueProcessRouteImport.update({
-    id: '/lovable/email/queue/process',
-    path: '/lovable/email/queue/process',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const LovableEmailTransactionalPreviewRoute =
-  LovableEmailTransactionalPreviewRouteImport.update({
-    id: '/lovable/email/transactional/preview',
-    path: '/lovable/email/transactional/preview',
-    getParentRoute: () => rootRouteImport,
-  } as any)
-const LovableEmailTransactionalSendRoute =
-  LovableEmailTransactionalSendRouteImport.update({
-    id: '/lovable/email/transactional/send',
-    path: '/lovable/email/transactional/send',
     getParentRoute: () => rootRouteImport,
   } as any)
 
@@ -613,6 +612,7 @@ export interface FileRoutesByFullPath {
   '/tools/': typeof ToolsIndexRoute
   '/vendors/': typeof VendorsIndexRoute
   '/api/admin/launch-broadcast': typeof ApiAdminLaunchBroadcastRoute
+  '/api/email/suppression': typeof ApiEmailSuppressionRoute
   '/api/public/build-info': typeof ApiPublicBuildInfoRoute
   '/api/public/domain-status': typeof ApiPublicDomainStatusRoute
   '/api/public/verify-posts': typeof ApiPublicVerifyPostsRoute
@@ -620,19 +620,18 @@ export interface FileRoutesByFullPath {
   '/blog/page/$page': typeof BlogPagePageRoute
   '/blog/tag/$tag': typeof BlogTagTagRoute
   '/evidence/receipt/$receiptId': typeof EvidenceReceiptReceiptIdRoute
-  '/lovable/email/suppression': typeof LovableEmailSuppressionRoute
   '/seo/health/batch': typeof SeoHealthBatchRoute
   '/blog/topics/': typeof BlogTopicsIndexRoute
+  '/api/email/auth/preview': typeof ApiEmailAuthPreviewRoute
+  '/api/email/auth/webhook': typeof ApiEmailAuthWebhookRoute
+  '/api/email/queue/process': typeof ApiEmailQueueProcessRoute
+  '/api/email/transactional/preview': typeof ApiEmailTransactionalPreviewRoute
+  '/api/email/transactional/send': typeof ApiEmailTransactionalSendRoute
   '/api/public/evidence/verify': typeof ApiPublicEvidenceVerifyRoute
   '/api/public/hooks/guest-upload-alert': typeof ApiPublicHooksGuestUploadAlertRoute
   '/api/public/hooks/propagation-check': typeof ApiPublicHooksPropagationCheckRoute
   '/api/public/launch-notify/confirm': typeof ApiPublicLaunchNotifyConfirmRoute
   '/api/public/launch-notify/signup': typeof ApiPublicLaunchNotifySignupRoute
-  '/lovable/email/auth/preview': typeof LovableEmailAuthPreviewRoute
-  '/lovable/email/auth/webhook': typeof LovableEmailAuthWebhookRoute
-  '/lovable/email/queue/process': typeof LovableEmailQueueProcessRoute
-  '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
-  '/lovable/email/transactional/send': typeof LovableEmailTransactionalSendRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -700,6 +699,7 @@ export interface FileRoutesByTo {
   '/tools': typeof ToolsIndexRoute
   '/vendors': typeof VendorsIndexRoute
   '/api/admin/launch-broadcast': typeof ApiAdminLaunchBroadcastRoute
+  '/api/email/suppression': typeof ApiEmailSuppressionRoute
   '/api/public/build-info': typeof ApiPublicBuildInfoRoute
   '/api/public/domain-status': typeof ApiPublicDomainStatusRoute
   '/api/public/verify-posts': typeof ApiPublicVerifyPostsRoute
@@ -707,19 +707,18 @@ export interface FileRoutesByTo {
   '/blog/page/$page': typeof BlogPagePageRoute
   '/blog/tag/$tag': typeof BlogTagTagRoute
   '/evidence/receipt/$receiptId': typeof EvidenceReceiptReceiptIdRoute
-  '/lovable/email/suppression': typeof LovableEmailSuppressionRoute
   '/seo/health/batch': typeof SeoHealthBatchRoute
   '/blog/topics': typeof BlogTopicsIndexRoute
+  '/api/email/auth/preview': typeof ApiEmailAuthPreviewRoute
+  '/api/email/auth/webhook': typeof ApiEmailAuthWebhookRoute
+  '/api/email/queue/process': typeof ApiEmailQueueProcessRoute
+  '/api/email/transactional/preview': typeof ApiEmailTransactionalPreviewRoute
+  '/api/email/transactional/send': typeof ApiEmailTransactionalSendRoute
   '/api/public/evidence/verify': typeof ApiPublicEvidenceVerifyRoute
   '/api/public/hooks/guest-upload-alert': typeof ApiPublicHooksGuestUploadAlertRoute
   '/api/public/hooks/propagation-check': typeof ApiPublicHooksPropagationCheckRoute
   '/api/public/launch-notify/confirm': typeof ApiPublicLaunchNotifyConfirmRoute
   '/api/public/launch-notify/signup': typeof ApiPublicLaunchNotifySignupRoute
-  '/lovable/email/auth/preview': typeof LovableEmailAuthPreviewRoute
-  '/lovable/email/auth/webhook': typeof LovableEmailAuthWebhookRoute
-  '/lovable/email/queue/process': typeof LovableEmailQueueProcessRoute
-  '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
-  '/lovable/email/transactional/send': typeof LovableEmailTransactionalSendRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -790,6 +789,7 @@ export interface FileRoutesById {
   '/tools/': typeof ToolsIndexRoute
   '/vendors/': typeof VendorsIndexRoute
   '/api/admin/launch-broadcast': typeof ApiAdminLaunchBroadcastRoute
+  '/api/email/suppression': typeof ApiEmailSuppressionRoute
   '/api/public/build-info': typeof ApiPublicBuildInfoRoute
   '/api/public/domain-status': typeof ApiPublicDomainStatusRoute
   '/api/public/verify-posts': typeof ApiPublicVerifyPostsRoute
@@ -797,19 +797,18 @@ export interface FileRoutesById {
   '/blog/page/$page': typeof BlogPagePageRoute
   '/blog/tag/$tag': typeof BlogTagTagRoute
   '/evidence/receipt/$receiptId': typeof EvidenceReceiptReceiptIdRoute
-  '/lovable/email/suppression': typeof LovableEmailSuppressionRoute
   '/seo/health/batch': typeof SeoHealthBatchRoute
   '/blog/topics/': typeof BlogTopicsIndexRoute
+  '/api/email/auth/preview': typeof ApiEmailAuthPreviewRoute
+  '/api/email/auth/webhook': typeof ApiEmailAuthWebhookRoute
+  '/api/email/queue/process': typeof ApiEmailQueueProcessRoute
+  '/api/email/transactional/preview': typeof ApiEmailTransactionalPreviewRoute
+  '/api/email/transactional/send': typeof ApiEmailTransactionalSendRoute
   '/api/public/evidence/verify': typeof ApiPublicEvidenceVerifyRoute
   '/api/public/hooks/guest-upload-alert': typeof ApiPublicHooksGuestUploadAlertRoute
   '/api/public/hooks/propagation-check': typeof ApiPublicHooksPropagationCheckRoute
   '/api/public/launch-notify/confirm': typeof ApiPublicLaunchNotifyConfirmRoute
   '/api/public/launch-notify/signup': typeof ApiPublicLaunchNotifySignupRoute
-  '/lovable/email/auth/preview': typeof LovableEmailAuthPreviewRoute
-  '/lovable/email/auth/webhook': typeof LovableEmailAuthWebhookRoute
-  '/lovable/email/queue/process': typeof LovableEmailQueueProcessRoute
-  '/lovable/email/transactional/preview': typeof LovableEmailTransactionalPreviewRoute
-  '/lovable/email/transactional/send': typeof LovableEmailTransactionalSendRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -881,6 +880,7 @@ export interface FileRouteTypes {
     | '/tools/'
     | '/vendors/'
     | '/api/admin/launch-broadcast'
+    | '/api/email/suppression'
     | '/api/public/build-info'
     | '/api/public/domain-status'
     | '/api/public/verify-posts'
@@ -888,19 +888,18 @@ export interface FileRouteTypes {
     | '/blog/page/$page'
     | '/blog/tag/$tag'
     | '/evidence/receipt/$receiptId'
-    | '/lovable/email/suppression'
     | '/seo/health/batch'
     | '/blog/topics/'
+    | '/api/email/auth/preview'
+    | '/api/email/auth/webhook'
+    | '/api/email/queue/process'
+    | '/api/email/transactional/preview'
+    | '/api/email/transactional/send'
     | '/api/public/evidence/verify'
     | '/api/public/hooks/guest-upload-alert'
     | '/api/public/hooks/propagation-check'
     | '/api/public/launch-notify/confirm'
     | '/api/public/launch-notify/signup'
-    | '/lovable/email/auth/preview'
-    | '/lovable/email/auth/webhook'
-    | '/lovable/email/queue/process'
-    | '/lovable/email/transactional/preview'
-    | '/lovable/email/transactional/send'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -968,6 +967,7 @@ export interface FileRouteTypes {
     | '/tools'
     | '/vendors'
     | '/api/admin/launch-broadcast'
+    | '/api/email/suppression'
     | '/api/public/build-info'
     | '/api/public/domain-status'
     | '/api/public/verify-posts'
@@ -975,19 +975,18 @@ export interface FileRouteTypes {
     | '/blog/page/$page'
     | '/blog/tag/$tag'
     | '/evidence/receipt/$receiptId'
-    | '/lovable/email/suppression'
     | '/seo/health/batch'
     | '/blog/topics'
+    | '/api/email/auth/preview'
+    | '/api/email/auth/webhook'
+    | '/api/email/queue/process'
+    | '/api/email/transactional/preview'
+    | '/api/email/transactional/send'
     | '/api/public/evidence/verify'
     | '/api/public/hooks/guest-upload-alert'
     | '/api/public/hooks/propagation-check'
     | '/api/public/launch-notify/confirm'
     | '/api/public/launch-notify/signup'
-    | '/lovable/email/auth/preview'
-    | '/lovable/email/auth/webhook'
-    | '/lovable/email/queue/process'
-    | '/lovable/email/transactional/preview'
-    | '/lovable/email/transactional/send'
   id:
     | '__root__'
     | '/'
@@ -1057,6 +1056,7 @@ export interface FileRouteTypes {
     | '/tools/'
     | '/vendors/'
     | '/api/admin/launch-broadcast'
+    | '/api/email/suppression'
     | '/api/public/build-info'
     | '/api/public/domain-status'
     | '/api/public/verify-posts'
@@ -1064,19 +1064,18 @@ export interface FileRouteTypes {
     | '/blog/page/$page'
     | '/blog/tag/$tag'
     | '/evidence/receipt/$receiptId'
-    | '/lovable/email/suppression'
     | '/seo/health/batch'
     | '/blog/topics/'
+    | '/api/email/auth/preview'
+    | '/api/email/auth/webhook'
+    | '/api/email/queue/process'
+    | '/api/email/transactional/preview'
+    | '/api/email/transactional/send'
     | '/api/public/evidence/verify'
     | '/api/public/hooks/guest-upload-alert'
     | '/api/public/hooks/propagation-check'
     | '/api/public/launch-notify/confirm'
     | '/api/public/launch-notify/signup'
-    | '/lovable/email/auth/preview'
-    | '/lovable/email/auth/webhook'
-    | '/lovable/email/queue/process'
-    | '/lovable/email/transactional/preview'
-    | '/lovable/email/transactional/send'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -1141,21 +1140,21 @@ export interface RootRouteChildren {
   ToolsIndexRoute: typeof ToolsIndexRoute
   VendorsIndexRoute: typeof VendorsIndexRoute
   ApiAdminLaunchBroadcastRoute: typeof ApiAdminLaunchBroadcastRoute
+  ApiEmailSuppressionRoute: typeof ApiEmailSuppressionRoute
   ApiPublicBuildInfoRoute: typeof ApiPublicBuildInfoRoute
   ApiPublicDomainStatusRoute: typeof ApiPublicDomainStatusRoute
   ApiPublicVerifyPostsRoute: typeof ApiPublicVerifyPostsRoute
   EvidenceReceiptReceiptIdRoute: typeof EvidenceReceiptReceiptIdRoute
-  LovableEmailSuppressionRoute: typeof LovableEmailSuppressionRoute
+  ApiEmailAuthPreviewRoute: typeof ApiEmailAuthPreviewRoute
+  ApiEmailAuthWebhookRoute: typeof ApiEmailAuthWebhookRoute
+  ApiEmailQueueProcessRoute: typeof ApiEmailQueueProcessRoute
+  ApiEmailTransactionalPreviewRoute: typeof ApiEmailTransactionalPreviewRoute
+  ApiEmailTransactionalSendRoute: typeof ApiEmailTransactionalSendRoute
   ApiPublicEvidenceVerifyRoute: typeof ApiPublicEvidenceVerifyRoute
   ApiPublicHooksGuestUploadAlertRoute: typeof ApiPublicHooksGuestUploadAlertRoute
   ApiPublicHooksPropagationCheckRoute: typeof ApiPublicHooksPropagationCheckRoute
   ApiPublicLaunchNotifyConfirmRoute: typeof ApiPublicLaunchNotifyConfirmRoute
   ApiPublicLaunchNotifySignupRoute: typeof ApiPublicLaunchNotifySignupRoute
-  LovableEmailAuthPreviewRoute: typeof LovableEmailAuthPreviewRoute
-  LovableEmailAuthWebhookRoute: typeof LovableEmailAuthWebhookRoute
-  LovableEmailQueueProcessRoute: typeof LovableEmailQueueProcessRoute
-  LovableEmailTransactionalPreviewRoute: typeof LovableEmailTransactionalPreviewRoute
-  LovableEmailTransactionalSendRoute: typeof LovableEmailTransactionalSendRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -1629,6 +1628,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ApiAdminLaunchBroadcastRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/api/email/suppression': {
+      id: '/api/email/suppression'
+      path: '/api/email/suppression'
+      fullPath: '/api/email/suppression'
+      preLoaderRoute: typeof ApiEmailSuppressionRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/api/public/build-info': {
       id: '/api/public/build-info'
       path: '/api/public/build-info'
@@ -1685,19 +1691,47 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof EvidenceReceiptReceiptIdRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/lovable/email/suppression': {
-      id: '/lovable/email/suppression'
-      path: '/lovable/email/suppression'
-      fullPath: '/lovable/email/suppression'
-      preLoaderRoute: typeof LovableEmailSuppressionRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/seo/health/batch': {
       id: '/seo/health/batch'
       path: '/batch'
       fullPath: '/seo/health/batch'
       preLoaderRoute: typeof SeoHealthBatchRouteImport
       parentRoute: typeof SeoHealthRoute
+    }
+    '/api/email/auth/preview': {
+      id: '/api/email/auth/preview'
+      path: '/api/email/auth/preview'
+      fullPath: '/api/email/auth/preview'
+      preLoaderRoute: typeof ApiEmailAuthPreviewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/email/auth/webhook': {
+      id: '/api/email/auth/webhook'
+      path: '/api/email/auth/webhook'
+      fullPath: '/api/email/auth/webhook'
+      preLoaderRoute: typeof ApiEmailAuthWebhookRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/email/queue/process': {
+      id: '/api/email/queue/process'
+      path: '/api/email/queue/process'
+      fullPath: '/api/email/queue/process'
+      preLoaderRoute: typeof ApiEmailQueueProcessRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/email/transactional/preview': {
+      id: '/api/email/transactional/preview'
+      path: '/api/email/transactional/preview'
+      fullPath: '/api/email/transactional/preview'
+      preLoaderRoute: typeof ApiEmailTransactionalPreviewRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/email/transactional/send': {
+      id: '/api/email/transactional/send'
+      path: '/api/email/transactional/send'
+      fullPath: '/api/email/transactional/send'
+      preLoaderRoute: typeof ApiEmailTransactionalSendRouteImport
+      parentRoute: typeof rootRouteImport
     }
     '/api/public/evidence/verify': {
       id: '/api/public/evidence/verify'
@@ -1732,41 +1766,6 @@ declare module '@tanstack/react-router' {
       path: '/api/public/launch-notify/signup'
       fullPath: '/api/public/launch-notify/signup'
       preLoaderRoute: typeof ApiPublicLaunchNotifySignupRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/lovable/email/auth/preview': {
-      id: '/lovable/email/auth/preview'
-      path: '/lovable/email/auth/preview'
-      fullPath: '/lovable/email/auth/preview'
-      preLoaderRoute: typeof LovableEmailAuthPreviewRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/lovable/email/auth/webhook': {
-      id: '/lovable/email/auth/webhook'
-      path: '/lovable/email/auth/webhook'
-      fullPath: '/lovable/email/auth/webhook'
-      preLoaderRoute: typeof LovableEmailAuthWebhookRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/lovable/email/queue/process': {
-      id: '/lovable/email/queue/process'
-      path: '/lovable/email/queue/process'
-      fullPath: '/lovable/email/queue/process'
-      preLoaderRoute: typeof LovableEmailQueueProcessRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/lovable/email/transactional/preview': {
-      id: '/lovable/email/transactional/preview'
-      path: '/lovable/email/transactional/preview'
-      fullPath: '/lovable/email/transactional/preview'
-      preLoaderRoute: typeof LovableEmailTransactionalPreviewRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/lovable/email/transactional/send': {
-      id: '/lovable/email/transactional/send'
-      path: '/lovable/email/transactional/send'
-      fullPath: '/lovable/email/transactional/send'
-      preLoaderRoute: typeof LovableEmailTransactionalSendRouteImport
       parentRoute: typeof rootRouteImport
     }
   }
@@ -1901,21 +1900,21 @@ const rootRouteChildren: RootRouteChildren = {
   ToolsIndexRoute: ToolsIndexRoute,
   VendorsIndexRoute: VendorsIndexRoute,
   ApiAdminLaunchBroadcastRoute: ApiAdminLaunchBroadcastRoute,
+  ApiEmailSuppressionRoute: ApiEmailSuppressionRoute,
   ApiPublicBuildInfoRoute: ApiPublicBuildInfoRoute,
   ApiPublicDomainStatusRoute: ApiPublicDomainStatusRoute,
   ApiPublicVerifyPostsRoute: ApiPublicVerifyPostsRoute,
   EvidenceReceiptReceiptIdRoute: EvidenceReceiptReceiptIdRoute,
-  LovableEmailSuppressionRoute: LovableEmailSuppressionRoute,
+  ApiEmailAuthPreviewRoute: ApiEmailAuthPreviewRoute,
+  ApiEmailAuthWebhookRoute: ApiEmailAuthWebhookRoute,
+  ApiEmailQueueProcessRoute: ApiEmailQueueProcessRoute,
+  ApiEmailTransactionalPreviewRoute: ApiEmailTransactionalPreviewRoute,
+  ApiEmailTransactionalSendRoute: ApiEmailTransactionalSendRoute,
   ApiPublicEvidenceVerifyRoute: ApiPublicEvidenceVerifyRoute,
   ApiPublicHooksGuestUploadAlertRoute: ApiPublicHooksGuestUploadAlertRoute,
   ApiPublicHooksPropagationCheckRoute: ApiPublicHooksPropagationCheckRoute,
   ApiPublicLaunchNotifyConfirmRoute: ApiPublicLaunchNotifyConfirmRoute,
   ApiPublicLaunchNotifySignupRoute: ApiPublicLaunchNotifySignupRoute,
-  LovableEmailAuthPreviewRoute: LovableEmailAuthPreviewRoute,
-  LovableEmailAuthWebhookRoute: LovableEmailAuthWebhookRoute,
-  LovableEmailQueueProcessRoute: LovableEmailQueueProcessRoute,
-  LovableEmailTransactionalPreviewRoute: LovableEmailTransactionalPreviewRoute,
-  LovableEmailTransactionalSendRoute: LovableEmailTransactionalSendRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

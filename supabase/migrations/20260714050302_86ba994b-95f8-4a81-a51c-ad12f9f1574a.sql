@@ -140,7 +140,7 @@ BEGIN
 
   -- Fixed same-origin dispatch route (bypasses site auth via /api/public/*).
   IF cfg_url IS NULL OR cfg_url = '' THEN
-    cfg_url := 'https://project--f66519c0-b737-42fa-8d08-b4adf7e257fc.lovable.app/api/public/hooks/guest-upload-alert';
+    cfg_url := 'https://weddings.io/api/public/hooks/guest-upload-alert';
   END IF;
 
   BEGIN

@@ -1,12 +1,12 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest'
 
-import { processAuthWebhook } from '@/routes/lovable/email/auth/webhook'
+import { processAuthWebhook } from '@/routes/api/email/auth/webhook'
 
 /**
  * End-to-end webhook test.
  *
  * We drive the real handler body (`processAuthWebhook`) through the same
- * signature verification path production uses (`@lovable.dev/webhooks-js`),
+ * signature verification path production uses (`@/lib/email/transport.server`),
  * injecting a Supabase client stub so we can assert exactly what would be
  * inserted into `email_send_log` and enqueued into pgmq.
  */
@@ -86,12 +86,12 @@ async function makeSignedRequest(payload: unknown, opts: { skewMs?: number } = {
   const body = JSON.stringify(payload)
   const now = Date.now() + (opts.skewMs ?? 0)
   const signature = await sign(body, now)
-  return new Request('http://local.test/lovable/email/auth/webhook', {
+  return new Request('http://local.test/api/email/auth/webhook', {
     method: 'POST',
     headers: {
       'content-type': 'application/json',
-      'x-lovable-signature': signature,
-      'x-lovable-timestamp': String(now),
+      'x-weddings-signature': signature,
+      'x-weddings-timestamp': String(now),
     },
     body,
   })
@@ -106,12 +106,12 @@ beforeEach(() => {
 describe('auth webhook — signature verification', () => {
   it('rejects requests with an invalid signature', async () => {
     const body = JSON.stringify(makePayload())
-    const req = new Request('http://local.test/lovable/email/auth/webhook', {
+    const req = new Request('http://local.test/api/email/auth/webhook', {
       method: 'POST',
       headers: {
         'content-type': 'application/json',
-        'x-lovable-signature': 'sha256=deadbeef',
-        'x-lovable-timestamp': String(Date.now()),
+        'x-weddings-signature': 'sha256=deadbeef',
+        'x-weddings-timestamp': String(Date.now()),
       },
       body,
     })
@@ -124,11 +124,11 @@ describe('auth webhook — signature verification', () => {
 
   it('rejects requests missing the timestamp header', async () => {
     const body = JSON.stringify(makePayload())
-    const req = new Request('http://local.test/lovable/email/auth/webhook', {
+    const req = new Request('http://local.test/api/email/auth/webhook', {
       method: 'POST',
       headers: {
         'content-type': 'application/json',
-        'x-lovable-signature': 'sha256=whatever',
+        'x-weddings-signature': 'sha256=whatever',
       },
       body,
     })

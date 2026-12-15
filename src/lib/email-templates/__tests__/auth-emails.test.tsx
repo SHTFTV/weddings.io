@@ -11,7 +11,7 @@ import { ReauthenticationEmail } from '@/lib/email-templates/reauthentication'
 import { SUPPORT_EMAIL } from '@/lib/email-templates/_footer'
 
 /**
- * The auth webhook (`src/routes/lovable/email/auth/webhook.ts`) selects a
+ * The auth webhook (`src/routes/api/email/auth/webhook.ts`) selects a
  * template from `payload.data.email_action_type` and passes the recipient
  * through as `templateProps.recipient` / `templateProps.email` /
  * `templateProps.newEmail` depending on the action.
