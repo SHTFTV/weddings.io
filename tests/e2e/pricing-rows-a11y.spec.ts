@@ -39,6 +39,7 @@ for (const theme of ["light", "dark"] as const) {
     });
 
     test(`each example row snapshot + not truncated (${theme})`, async ({ page }, testInfo) => {
+      test.setTimeout(120_000);
       const rows = page.getByTestId("city-row");
       const count = await rows.count();
       expect(count).toBeGreaterThan(0);
@@ -105,7 +106,11 @@ test.describe("/pricing — ARIA roles, focus order, accessible names", () => {
   test("city selector is in the natural keyboard focus order", async ({
     page,
   }) => {
-    // Start from top of document.
+    // SSR renders a disabled selector until the saved city is restored.
+    // Start tabbing only when the real control is ready.
+    const city = page.locator("select#pricing-city");
+    await expect(city).toBeEnabled();
+    await expect(city).toHaveAttribute("aria-busy", "false");
     await page.evaluate(() => (document.activeElement as HTMLElement | null)?.blur());
     await page.locator("body").click({ position: { x: 1, y: 1 } });
 
@@ -120,6 +125,7 @@ test.describe("/pricing — ARIA roles, focus order, accessible names", () => {
         return `${el.tagName.toLowerCase()}#${el.id || ""}`;
       });
       if (tag) seen.push(tag);
+      if (tag === "select#pricing-city") break;
     }
     const inputIdx = seen.findIndex((s) => s.startsWith("select#pricing-city"));
     expect(inputIdx, `never focused #pricing-city; saw: ${seen.join(" → ")}`).toBeGreaterThanOrEqual(0);

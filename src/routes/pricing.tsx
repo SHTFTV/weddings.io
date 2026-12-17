@@ -204,7 +204,7 @@ function PricingPage() {
                   <td className="px-4 py-3 font-mono text-muted-foreground">
                     {c.countryName} · {pppIndex(c.country).toFixed(2)}
                   </td>
-                  <td data-testid="city-price" className="px-4 py-3 font-semibold text-primary">
+                  <td data-testid="city-price" className="bg-background px-4 py-3 font-semibold text-primary">
                     {formatUsd(priceForCity(c))}/mo
                   </td>
                 </tr>

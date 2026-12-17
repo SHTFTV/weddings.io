@@ -9,7 +9,7 @@ export default defineConfig({
   timeout: 30_000,
   expect: {
     // Allow tiny anti-alias jitter; fail on real visual changes.
-    toHaveScreenshot: { maxDiffPixelRatio: 0.02, threshold: 0.2 },
+    toHaveScreenshot: { stylePath: "tests/e2e/snapshot.css", maxDiffPixelRatio: 0.02, threshold: 0.2 },
   },
   fullyParallel: true,
   reporter: process.env.CI

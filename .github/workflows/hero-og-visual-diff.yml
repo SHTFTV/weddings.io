@@ -43,6 +43,9 @@ jobs:
           path: tests/visual-regression/hero-og/
 
   supervisor:
+    permissions:
+      contents: read
+      actions: read
     needs: visual
     if: always()
     runs-on: ubuntu-latest
@@ -52,6 +55,8 @@ jobs:
       - uses: oven-sh/setup-bun@0c5077e51419868618aeaa5fe8019c62421857d6
       - run: bun test scripts/weddings-supervisor.test.mjs
       - run: bun scripts/weddings-supervisor.mjs
+        env:
+          GH_TOKEN: ${{ github.token }}
       - if: always()
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
         with:
