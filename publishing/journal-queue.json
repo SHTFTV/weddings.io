@@ -1,6 +1,7 @@
 {
   "firstDue": "2026-12-12T08:07:50.000Z",
-  "intervalMinutes": 1440,\n  "weeklyAtOrBelow": 40,
+  "intervalMinutes": 1440,
+  "weeklyAtOrBelow": 40,
   "timezone": "America/Vancouver",
   "entries": [
     {
