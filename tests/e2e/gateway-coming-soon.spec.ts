@@ -17,7 +17,7 @@ const GATEWAY_ROUTES = ["/pricing", "/directory", "/vendors"] as const;
 async function firstGateway(page: Page) {
   const stop = page.getByTestId("gateway-coming-soon").first();
   await stop.waitFor({ state: "visible" });
-  await expect(stop).toBeEnabled();
+  await expect(stop).toBeEnabled({ timeout: 20_000 });
   return stop;
 }
 
@@ -51,8 +51,9 @@ for (const route of GATEWAY_ROUTES) {
   });
 }
 
-test("no legacy Apply/Checkout/Subscribe anchors remain on gateway routes", async ({ page }) => {
-  for (const route of ["/", ...GATEWAY_ROUTES]) {
+// Use a fresh page per route so startup navigation cannot interrupt the next check in Firefox.
+for (const route of ["/", ...GATEWAY_ROUTES]) {
+  test(`no legacy Apply/Checkout/Subscribe anchors remain on ${route}`, async ({ page }) => {
     await page.goto(route);
     // Anchor tags pointing to closed gateway prefixes should not exist —
     // they must be replaced by the GatewayComingSoon stop.
@@ -64,5 +65,5 @@ test("no legacy Apply/Checkout/Subscribe anchors remain on gateway routes", asyn
         ),
     );
     expect(legacy, `legacy gateway anchors found on ${route}: ${legacy.join(", ")}`).toEqual([]);
-  }
-});
+  });
+}

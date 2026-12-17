@@ -234,7 +234,7 @@ export function GatewayComingSoon({
           ref={emailRef}
           href={mailto}
           data-testid="gateway-coming-soon-email"
-          className="mt-3 inline-flex text-sm font-semibold text-primary underline underline-offset-4"
+          className="mt-3 block [overflow-wrap:anywhere] text-sm font-semibold text-primary underline underline-offset-4"
         >
           {PARTNERSHIPS_EMAIL}
         </a>

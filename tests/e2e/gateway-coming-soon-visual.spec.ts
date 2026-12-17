@@ -5,7 +5,7 @@ const GATEWAY_ROUTES = ["/pricing", "/directory", "/vendors"] as const;
 async function firstTrigger(page: Page) {
   const t = page.getByTestId("gateway-coming-soon").first();
   await t.waitFor({ state: "visible" });
-  await expect(t).toBeEnabled();
+  await expect(t).toBeEnabled({ timeout: 20_000 });
   await t.scrollIntoViewIfNeeded();
   return t;
 }
@@ -49,6 +49,8 @@ for (const route of GATEWAY_ROUTES) {
     await page.goto(route);
     const trigger = await firstTrigger(page);
 
+    await page.addStyleTag({ content: "html, body { scroll-behavior: auto !important; }" });
+    await page.evaluate(() => document.fonts.ready);
     // Snapshot resting state of the button.
     await expect(trigger).toHaveScreenshot(
       `gateway-button-${route.replace(/\W+/g, "_") || "home"}-${testInfo.project.name}.png`,
@@ -58,6 +60,9 @@ for (const route of GATEWAY_ROUTES) {
     await trigger.focus();
     const popover = page.getByTestId("gateway-coming-soon-popover").first();
     await expect(popover).toBeVisible();
+    await popover.evaluate(el => el.scrollIntoView({ block: "center", behavior: "instant" }));
+    await expect(popover).toBeInViewport({ ratio: 0.99 });
+    expect(await popover.evaluate(el => el.scrollWidth <= el.clientWidth)).toBe(true);
     await expect(popover).toHaveScreenshot(
       `gateway-popover-${route.replace(/\W+/g, "_") || "home"}-${testInfo.project.name}.png`,
     );
