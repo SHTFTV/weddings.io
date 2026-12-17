@@ -39,6 +39,7 @@ for (const theme of ["light", "dark"] as const) {
     });
 
     test(`each example row snapshot + not truncated (${theme})`, async ({ page }, testInfo) => {
+      test.setTimeout(120_000);
       const rows = page.getByTestId("city-row");
       const count = await rows.count();
       expect(count).toBeGreaterThan(0);

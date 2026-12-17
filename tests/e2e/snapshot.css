@@ -1,0 +1,2 @@
+/* Dev-only overlay changes with each build and obscures mobile content. */
+aside[aria-label="Development build information"] { display: none !important; }

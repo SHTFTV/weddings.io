@@ -1,0 +1,38 @@
+name: Capture visual review candidates
+on:
+  push:
+    branches: [repair/visual-candidates-dec16]
+permissions:
+  contents: read
+jobs:
+  capture:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit, general]
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: oven-sh/setup-bun@v2
+      - run: bun install --frozen-lockfile
+      - run: |
+          b=${{ matrix.browser }}
+          if [ "$b" = general ]; then b='chromium webkit'; fi
+          bunx playwright install --with-deps $b
+      - run: |
+          bun run dev >/tmp/vite.log 2>&1 &
+          for i in {1..60}; do curl -fsS http://localhost:8080/ >/dev/null && break; sleep 1; done
+          b=${{ matrix.browser }}
+          if [ "$b" = general ]; then
+            bunx playwright test culture-visual pricing-visual pricing-a11y-theme --project=desktop --project=tablet --project=mobile --project=mobile-small --project=mobile-android --project=mobile-large --update-snapshots
+          else
+            bunx playwright test pricing-rows-a11y --project=pricing-$b-desktop --project=pricing-$b-mobile --update-snapshots
+          fi
+      - uses: actions/upload-artifact@v4
+        with:
+          name: candidates-${{ matrix.browser }}
+          path: tests/e2e/*-snapshots/*.png
+          if-no-files-found: error
