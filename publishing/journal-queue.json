@@ -472,6 +472,12 @@
       "imageSHA256": "41a224b156bab7b847fd3b9b6170d4a98711913774b48fc819eb2f8d9b966af1"
     },
     {
+      "id": 252,
+      "slug": "marriage-licences-in-ontario-quebec-and-bc",
+      "words": 2119,
+      "imageSHA256": "faa124b25c30b11f72e0f96391c2c0c529239411eb41b901898ee01a7622cc48"
+    },
+    {
       "id": 113,
       "slug": "wedding-plus-one-etiquette",
       "words": 2027,
@@ -704,12 +710,6 @@
       "slug": "wedding-insurance-in-canada-what-it-covers",
       "words": 1987,
       "imageSHA256": "e6a1cb80125181b84810e503e3a6602ac2698ccc86e12b255b29e53a559195ad"
-    },
-    {
-      "id": 252,
-      "slug": "marriage-licences-in-ontario-quebec-and-bc",
-      "words": 1918,
-      "imageSHA256": "682c0077c44f68845fb4249c378eb16365d51f9cd40dba6d618087f1ee2ae0ab"
     }
   ]
 }
