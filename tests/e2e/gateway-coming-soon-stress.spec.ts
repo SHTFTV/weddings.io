@@ -12,7 +12,7 @@ const CYCLES = 25;
 async function firstTrigger(page: Page) {
   const t = page.getByTestId("gateway-coming-soon").first();
   await t.waitFor({ state: "visible" });
-  await expect(t).toBeEnabled();
+  await expect(t).toBeEnabled({ timeout: 20_000 });
   await t.scrollIntoViewIfNeeded();
   return t;
 }

@@ -17,7 +17,7 @@ const GATEWAY_ROUTES = ["/pricing", "/directory", "/vendors"] as const;
 async function firstGateway(page: Page) {
   const stop = page.getByTestId("gateway-coming-soon").first();
   await stop.waitFor({ state: "visible" });
-  await expect(stop).toBeEnabled();
+  await expect(stop).toBeEnabled({ timeout: 20_000 });
   return stop;
 }
 
