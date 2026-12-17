@@ -1,4 +1,4 @@
-project_id = "tdmxinhvwjlyortqcrjf"
+project_id = "weddings-io"
 
 [functions.notify-guest-upload]
 verify_jwt = false

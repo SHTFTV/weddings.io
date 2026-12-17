@@ -83,7 +83,7 @@ in `public.guest_upload_alert_config` (id = 1). Admins can update them:
 - **Email** — Alerts are enqueued into the `transactional_emails` pgmq
   queue with `template_name = "guest-upload-alert"` and a fixed recipient
   of `partnerships@industryarmymarketing.com`. Delivery uses the standard
-  Lovable email queue processor (`/lovable/email/queue/process`); check
+  Weddings.io email queue processor (`/api/email/queue/process`); check
   `email_send_log` filtered by that template name to audit delivery.
 
 Both channels are additive — enabling neither still records the alert row

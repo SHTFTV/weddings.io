@@ -143,7 +143,7 @@ export const Route = createFileRoute("/api/public/hooks/propagation-check")({
     handlers: {
       POST: async ({ request }) => {
         // Require the service-role bearer token (same pattern as
-        // /lovable/email/queue/process). pg_cron / operators must send it;
+        // /api/email/queue/process). pg_cron / operators must send it;
         // this prevents anonymous abuse (email spam + audit-table flooding).
         const expected = process.env.SUPABASE_SERVICE_ROLE_KEY;
         const authHeader = request.headers.get("authorization") ?? "";
