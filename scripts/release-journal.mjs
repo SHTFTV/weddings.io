@@ -6,20 +6,18 @@ import { resolve } from 'node:path';
 // The first six of the missed slots are already filled by the December 13 release.
 export function makeRelease(queue, previous, now) {
   const start = Date.parse(queue.firstDue);
-  const step = queue.intervalMinutes * 60000;
+  const gap = count => (entries.length - count > 40 ? 1 : 7) * 86400000;
   const clock = Date.parse(now);
-  if (!Number.isFinite(clock + start) || step !== 3600000) throw Error('Invalid journal clock');
+  if (!Number.isFinite(clock + start)) throw Error('Invalid journal clock');
   const entries = queue.entries;
   if (new Set(entries.map(x => x.slug)).size !== entries.length ||
       new Set(entries.map(x => x.id)).size !== entries.length) throw Error('Duplicate journal entry');
   const ledger = previous ? JSON.parse(previous.match(/^\/\/ releases: (\[.*\])$/m)?.[1] || 'null') : [];
   if (!Array.isArray(ledger)) throw Error('Unrecognised journal ledger');
-  const expected = Math.max(0, Math.floor((clock - start) / step) + 1);
-  // A refill is inventory, not authorization to backfill missed hours.
-  const last = ledger.length ? Date.parse(ledger.at(-1)[1]) : null;
-  const available = last === null || clock >= last + step;
-  const due = Math.min(entries.length, expected, ledger.length + Number(available));
   const prior = ledger.length;
+  const last = prior ? Date.parse(ledger.at(-1)[1]) : null;
+  const eligible = prior ? last + gap(prior) : start;
+  const due = Math.min(entries.length, prior + Number(clock >= eligible));
   if (prior > entries.length) throw Error('Queue shortened');
   for (let i = 0; i < prior; i++) {
     if (ledger[i][0] !== entries[i].id || !Number.isFinite(Date.parse(ledger[i][1]))) throw Error('Existing release changed');
@@ -39,7 +37,7 @@ export function makeRelease(queue, previous, now) {
     ...imports, '', 'export const journalReleases = [', ...posts, '];', ''
   ].join('\n');
   return { content, released: entries.slice(prior, due), remaining: entries.length - ledger.length,
-    missing: Math.max(0, expected - entries.length), nextDue: new Date(Math.max(start + step * ledger.length, ledger.length ? Date.parse(ledger.at(-1)[1]) + step : start)).toISOString() };
+    missing: Number(!entries.length || (prior===entries.length && clock>=eligible)), nextDue: new Date(ledger.length ? Date.parse(ledger.at(-1)[1])+gap(ledger.length) : start).toISOString() };
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
