@@ -1,8 +1,7 @@
 {
   "firstDue": "2026-12-12T08:07:50.000Z",
-  "intervalMinutes": 1440,
-  "weeklyAtOrBelow": 40,
-  "timezone": "America/Vancouver",
+  "editionHoursPT": [7, 13, 19],
+  "timezone": "America/Los_Angeles",
   "entries": [
     {
       "id": 198,

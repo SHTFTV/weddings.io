@@ -1,5 +1,47 @@
 [
   {
+    "image": "/images/blog/how-to-pitch-a-wedding-guest-post-1600x900.jpg",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "imageAlt": "A person writes in a notebook beside a laptop and eyeglasses.",
+    "imageCredit": "David Kwewum / Pexels. Illustrative stock photograph.",
+    "slug": "zenfolio-zia-ai-search-wedding-gallery-sales",
+    "title": "Which wedding gallery sold the most prints? Zenfolio’s AI can help you start looking",
+    "seoTitle": "Zenfolio Zia AI Search for Wedding Gallery Sales",
+    "category": "Wedding Technology",
+    "date": "2026-12-16",
+    "dateLabel": "December 16, 2026",
+    "publishedAt": "2026-12-17T02:09:21.640Z",
+    "readTime": "2 min",
+    "subtitle": "A photographer can ask Zia about a busy month. The harder question is whether two galleries had the same chance to sell.",
+    "excerpt": "Zenfolio’s December update describes how Zia can compare gallery sales. Here’s a fair way to test the results before changing a wedding print offer.",
+    "metaDescription": "Zenfolio describes how Zia can search gallery sales. A practical way for wedding photographers to compare print orders across two different weddings.",
+    "ogImage": "/images/blog/how-to-pitch-a-wedding-guest-post-1600x900.jpg",
+    "focusKeywords": [
+      "Zenfolio Zia AI search"
+    ],
+    "body": [
+      "Zenfolio says photographers can now ask its Zia assistant which gallery brought in the most sales over a given month. In a December 11 review of its 2026 product updates, the company described an expansion of Advanced Search that lets photographers ask questions about their own studio records, including orders and bookings.",
+      "For a wedding photographer, the useful part is getting from a question to a short list of galleries to inspect. The ranking alone can be misleading, especially in December.",
+      "## A Saturday in September versus a Saturday in November",
+      "Imagine two couples who gave their families access to their galleries on different dates. One gallery opened November 2 and the other November 29. A November sales comparison gives the first family almost a month to place orders. The second family gets a weekend.",
+      "Start with the leading gallery Zia identifies. Open its order history and check what actually sold. A single large album order can put a gallery at the top of a revenue ranking even if hardly anyone bought a print.",
+      "For a cleaner comparison, take the first 14 days after each gallery opened. Count paid print orders separately from albums, digital files and products already included in the wedding package. Note whether either couple sent a gallery link to guests or announced a print deadline during those two weeks.",
+      "## What to change before the next gallery goes out",
+      "If one family placed several small orders after receiving a clear ordering reminder, try that reminder again before changing your prices. Ask the couple how they want to share the gallery. Give them a short message they can forward with the print deadline, delivery options and a contact for ordering questions.",
+      "Zenfolio’s roundup describes sales comparisons and says some answers include a chart or table. It doesn’t establish that Zia performs the equal-window print comparison above. That’s a check the studio can do against its own records.",
+      "The next time a couple asks whether their guests can order prints, the studio can show them exactly how it works. That may be the most useful result of looking at the sales report."
+    ],
+    "sources": [
+      {
+        "label": "Zenfolio’s 2026 product roundup and Zia Advanced Search overview",
+        "publisher": "Zenfolio",
+        "date": "2026-12-11",
+        "url": "https://zenfolio.com/blog/zenfolio-2026-feature-roundup/"
+      }
+    ]
+  },
+  {
     "title": "Wedding Insurance in Canada: What It Covers and What It Doesn't",
     "slug": "wedding-insurance-in-canada-what-it-covers",
     "publishedAt": "2026-12-17T02:01:08.327Z",

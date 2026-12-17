@@ -6,7 +6,15 @@ import { resolve } from 'node:path';
 // The first six of the missed slots are already filled by the December 13 release.
 export function makeRelease(queue, previous, now) {
   const start = Date.parse(queue.firstDue);
-  const gap = count => (entries.length - count > 40 ? 1 : 7) * 86400000;
+  // Advance to the next Pacific edition, even across a clock change.
+  function nextEdition(ms) {
+    const pacific = new Intl.DateTimeFormat('en-GB',{timeZone:queue.timezone,hour:'2-digit',hourCycle:'h23'});
+    const hours = queue.editionHoursPT || [7,13,19];
+    for(let hour=Math.floor(ms/3600000)+1;hour<=Math.floor(ms/3600000)+25;hour++){
+      if(hours.includes(Number(pacific.format(hour*3600000))))return hour*3600000;
+    }
+    throw Error('No Pacific edition scheduled');
+  }
   const clock = Date.parse(now);
   if (!Number.isFinite(clock + start)) throw Error('Invalid journal clock');
   const entries = queue.entries;
@@ -16,8 +24,9 @@ export function makeRelease(queue, previous, now) {
   if (!Array.isArray(ledger)) throw Error('Unrecognised journal ledger');
   const prior = ledger.length;
   const last = prior ? Date.parse(ledger.at(-1)[1]) : null;
-  const eligible = prior ? last + gap(prior) : start;
-  const due = Math.min(entries.length, prior + Number(clock >= eligible));
+  const eligible = prior ? nextEdition(last) : start;
+  const inEdition = Number(new Intl.DateTimeFormat('en-GB',{timeZone:queue.timezone,hour:'2-digit',hourCycle:'h23'}).format(clock)) >= 7;
+  const due = Math.min(entries.length, prior + Number(clock >= eligible && (!queue.editionHoursPT || inEdition)));
   if (prior > entries.length) throw Error('Queue shortened');
   for (let i = 0; i < prior; i++) {
     if (ledger[i][0] !== entries[i].id || !Number.isFinite(Date.parse(ledger[i][1]))) throw Error('Existing release changed');
@@ -37,7 +46,7 @@ export function makeRelease(queue, previous, now) {
     ...imports, '', 'export const journalReleases = [', ...posts, '];', ''
   ].join('\n');
   return { content, released: entries.slice(prior, due), remaining: entries.length - ledger.length,
-    missing: Number(!entries.length || (prior===entries.length && clock>=eligible)), nextDue: new Date(ledger.length ? Date.parse(ledger.at(-1)[1])+gap(ledger.length) : start).toISOString() };
+    missing: Number(!entries.length || (prior===entries.length && clock>=eligible)), nextDue: new Date(ledger.length ? nextEdition(Date.parse(ledger.at(-1)[1])) : start).toISOString() };
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
