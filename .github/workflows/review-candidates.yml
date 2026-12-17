@@ -27,7 +27,7 @@ jobs:
           for i in {1..60}; do curl -fsS http://localhost:8080/ >/dev/null && break; sleep 1; done
           b=${{ matrix.browser }}
           if [ "$b" = general ]; then
-            bunx playwright test culture-visual pricing-visual pricing-a11y-theme --project=desktop --project=tablet --project=mobile --project=mobile-small --project=mobile-android --project=mobile-large --update-snapshots
+            bunx playwright test culture-visual pricing-visual pricing-a11y-theme --project=desktop --project=tablet --project=mobile --project=mobile-small --project=mobile-android --project=mobile-large --grep "screenshot|Culture surface|color-contrast" --update-snapshots
           else
             bunx playwright test pricing-rows-a11y --project=pricing-$b-desktop --project=pricing-$b-mobile --update-snapshots
           fi
