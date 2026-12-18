@@ -37,7 +37,7 @@ it('checks the standalone ownership canonical and resolves linked JSON-LD author
   expect(meta.canonical).toBe('https://weddings.io/Who-Owns-Weddings.io');
   expect(meta['og:url']).toBe(meta.canonical);
   expect(meta['ld.datePublished']).toBe('2026-06-26T08:00:00+00:00');
-  const parsed = parseBlogSeoHtml('<script type="application/ld+json">{"@graph":[{"@type":"BlogPosting","author":{"@id":"#iam"}},{"@id":"#iam","name":"Industry Army Marketing"}]}</script>');
+  const parsed = parseBlogSeoHtml('<script type="application/ld+json">{"@id":"#iam","name":"Weddings.io Technologies"}</script><script type="application/ld+json">{"@graph":[{"@type":"BlogPosting","author":{"@id":"#iam"}},{"@id":"#iam","name":"Industry Army Marketing"}]}</script>');
   expect(parsed['ld.author']).toBe(meta['ld.author']);
   expect(meta['ld.author']).toBe('Industry Army Marketing');
 });

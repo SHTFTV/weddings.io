@@ -59,13 +59,17 @@ export function parseBlogSeoHtml(html: string) {
     if (name && !(name in meta)) meta[name] = attribute(tag, 'content');
   }
   const canonical = [...html.matchAll(/<link\b[^>]*>/gi)].map(([tag]) => tag).find(tag => attribute(tag, 'rel') === 'canonical');
-  const jsonLd = [...html.matchAll(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)].flatMap(match => {
-    try { const value = JSON.parse(match[1]); return Array.isArray(value) ? value : value['@graph'] || [value]; } catch { return []; }
+  const graphs = [...html.matchAll(/<script[^>]+type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)].flatMap(match => {
+    try { const value = JSON.parse(match[1]); return [Array.isArray(value) ? value : value['@graph'] || [value]]; } catch { return []; }
   });
+  const jsonLd = graphs.flat();
   const article = jsonLd.find(node => [node?.['@type']].flat().some(type => type === 'Article' || type === 'BlogPosting'));
   const author = Array.isArray(article?.author) ? article.author[0] : article?.author;
+  // A global site graph can reuse an ID with a different display name.
+  const localGraph = graphs.find(graph => graph.includes(article));
+  const matchesAuthor = (node: any) => node?.['@id'] === author['@id'] && node.name;
   const authorName = author?.name ?? (author?.['@id']
-    ? jsonLd.find(node => node?.['@id'] === author['@id'] && node.name)?.name
+    ? localGraph?.find(matchesAuthor)?.name ?? jsonLd.find(matchesAuthor)?.name
     : undefined);
   const image = Array.isArray(article?.image) ? article.image[0] : article?.image;
   return {
