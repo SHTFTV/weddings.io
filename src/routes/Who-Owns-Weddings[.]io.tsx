@@ -1,3 +1,4 @@
+import { ownershipSeo } from "../lib/ownershipSeo";
 import { createFileRoute } from "@tanstack/react-router";
 import articleHtml from "../content/who-owns-weddings-io.html?raw";
 
@@ -20,27 +21,27 @@ export const Route = createFileRoute("/Who-Owns-Weddings.io")({
       {
         name: "description",
         content:
-          "Industry Army Marketing has owned weddings.io since 2015. The full weddings.io ecosystem, proof links, pricing model, and disruption case.",
+          ownershipSeo.description,
       },
       { property: "og:type", content: "article" },
       { property: "og:title", content: "Who Owns Weddings.io? Why This Specific Domain Battle Matters" },
       {
         property: "og:description",
         content:
-          "Industry Army Marketing has owned weddings.io since 2015. See the proof, ecosystem, and pricing model behind the wedding industry disruption.",
+          ownershipSeo.socialDescription,
       },
-      { property: "og:url", content: "https://weddings.io/Who-Owns-Weddings.io" },
+      { property: "og:url", content: ownershipSeo.canonical },
       { property: "og:image", content: "https://weddings.io/Who-Owns-Weddings.io/hero.jpg" },
       { name: "twitter:card", content: "summary_large_image" },
       { name: "twitter:title", content: "Who Owns Weddings.io? Why This Specific Domain Battle Matters" },
       {
         name: "twitter:description",
         content:
-          "Industry Army Marketing has owned weddings.io since 2015. See the proof, ecosystem, and pricing model behind the wedding industry disruption.",
+          ownershipSeo.socialDescription,
       },
       { name: "twitter:image", content: "https://weddings.io/Who-Owns-Weddings.io/hero.jpg" },
     ],
-    links: [{ rel: "canonical", href: "https://weddings.io/Who-Owns-Weddings.io" }],
+    links: [{ rel: "canonical", href: ownershipSeo.canonical }],
     scripts: [
       ...(articleJsonLd ? [{ type: "application/ld+json", children: articleJsonLd }] : []),
       {
@@ -51,12 +52,12 @@ export const Route = createFileRoute("/Who-Owns-Weddings.io")({
             {
               "@type": "Article",
               "@id": "https://weddings.io/Who-Owns-Weddings.io#article",
-              isPartOf: { "@type": "WebPage", "@id": "https://weddings.io/Who-Owns-Weddings.io" },
+              isPartOf: { "@type": "WebPage", "@id": ownershipSeo.canonical },
               headline: "Who Owns Weddings.io? Why This Specific Domain Battle Matters",
               description:
                 "The complete history, WHOIS receipts, and Wayback records establishing Industry Army Marketing's continuous ownership of weddings.io since 2015.",
-              url: "https://weddings.io/Who-Owns-Weddings.io",
-              mainEntityOfPage: "https://weddings.io/Who-Owns-Weddings.io",
+              url: ownershipSeo.canonical,
+              mainEntityOfPage: ownershipSeo.canonical,
 
               image: {
                 "@type": "ImageObject",

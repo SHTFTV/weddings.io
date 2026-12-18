@@ -1,3 +1,4 @@
+import {ownershipSeo} from './ownershipSeo';
 import {getBlogPost} from './blogPosts';
 import {withImageVersion} from './blogImageVersion';
 import imageManifest from './blogImageManifest.json' with {type: 'json'};
@@ -17,7 +18,8 @@ export function expectedBlogHealth(slug: string) {
   const baseDescription = post.metaDescription ?? post.excerpt ?? 'Weddings.io blog article.';
   const rawDescription = post.metaDescription ? baseDescription : (keyword && !baseDescription.toLowerCase().includes(keyword.toLowerCase()) ? `${keyword}: ${baseDescription}` : baseDescription);
   const description = rawDescription.length > 160 ? `${rawDescription.slice(0, 159)}…` : rawDescription;
-  const canonical = `https://weddings.io/blog/${slug}/`;
+  const ownership = slug === 'Who-Owns-Weddings.io';
+  const canonical = ownership ? ownershipSeo.canonical : `https://weddings.io/blog/${slug}/`;
   const hero = absolute(withImageVersion(post.image));
   const video = slug === 'next-saas-moat-shared-success';
   const ogImage = video ? absolute(ECOSYSTEM_VIDEO_OG_IMAGE) : post.ogImage ? absolute(post.ogImage) : hero;
@@ -29,13 +31,13 @@ export function expectedBlogHealth(slug: string) {
     ogCard: card,
     heroImageHash: (imageManifest as Record<string, string>)[post.image] ?? null,
     meta: {
-      title, description, canonical,
-      'og:title': title, 'og:description': description, 'og:image': ogImage,
+      title, description: ownership ? ownershipSeo.description : description, canonical,
+      'og:title': title, 'og:description': ownership ? ownershipSeo.socialDescription : description, 'og:image': ogImage,
       'og:url': canonical, 'og:type': video ? 'video.other' : 'article',
       'twitter:card': video ? 'player' : 'summary_large_image',
-      'twitter:title': title, 'twitter:description': description, 'twitter:image': twitterImage,
-      'ld.headline': post.title, 'ld.image': hero, 'ld.datePublished': post.date,
-      'ld.author': 'Weddings.io Editorial'
+      'twitter:title': title, 'twitter:description': ownership ? ownershipSeo.socialDescription : description, 'twitter:image': twitterImage,
+      'ld.headline': post.title, 'ld.image': hero, 'ld.datePublished': ownership ? '2026-06-26T08:00:00+00:00' : post.date,
+      'ld.author': ownership ? 'Industry Army Marketing' : 'Weddings.io Editorial'
     }
   };
 }
@@ -61,6 +63,10 @@ export function parseBlogSeoHtml(html: string) {
     try { const value = JSON.parse(match[1]); return Array.isArray(value) ? value : value['@graph'] || [value]; } catch { return []; }
   });
   const article = jsonLd.find(node => [node?.['@type']].flat().some(type => type === 'Article' || type === 'BlogPosting'));
+  const author = Array.isArray(article?.author) ? article.author[0] : article?.author;
+  const authorName = author?.name ?? (author?.['@id']
+    ? jsonLd.find(node => node?.['@id'] === author['@id'] && node.name)?.name
+    : undefined);
   const image = Array.isArray(article?.image) ? article.image[0] : article?.image;
   return {
     ...meta,
@@ -70,6 +76,6 @@ export function parseBlogSeoHtml(html: string) {
     'ld.headline': String(article?.headline ?? '').trim(),
     'ld.image': String(image?.url ?? image ?? '').trim(),
     'ld.datePublished': String(article?.datePublished ?? '').trim(),
-    'ld.author': String((Array.isArray(article?.author) ? article.author[0]?.name : article?.author?.name) ?? '').trim()
+    'ld.author': String(authorName ?? '').trim()
   };
 }

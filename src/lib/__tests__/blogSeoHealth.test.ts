@@ -31,3 +31,13 @@ describe('production SEO health source and parsing', () => {
     expect(parsed['ld.image']).toBe('https://weddings.io/hero.jpg');
   });
 });
+
+it('checks the standalone ownership canonical and resolves linked JSON-LD authors', () => {
+  const meta = expectedBlogHealth('Who-Owns-Weddings.io')!.meta;
+  expect(meta.canonical).toBe('https://weddings.io/Who-Owns-Weddings.io');
+  expect(meta['og:url']).toBe(meta.canonical);
+  expect(meta['ld.datePublished']).toBe('2026-06-26T08:00:00+00:00');
+  const parsed = parseBlogSeoHtml('<script type="application/ld+json">{"@graph":[{"@type":"BlogPosting","author":{"@id":"#iam"}},{"@id":"#iam","name":"Industry Army Marketing"}]}</script>');
+  expect(parsed['ld.author']).toBe(meta['ld.author']);
+  expect(meta['ld.author']).toBe('Industry Army Marketing');
+});
