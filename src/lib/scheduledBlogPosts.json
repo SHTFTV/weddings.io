@@ -6528,5 +6528,77 @@
         "url": "https://www.eonline.com/ca/news/1438914/jennette-mccurdy-marries-ari-katcher-wears-engagement-wedding-rings"
       }
     ]
+  },
+  {
+    "image": "/images/blog/honeybook-november-2026-wedding-workflows-1600x900.jpg",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "imageAlt": "An illustrated wedding venue desk with a laptop floor-plan editor, an abstract multi-space availability calendar and printed wedding gallery images.",
+    "imageCredit": "Weddings.io original editorial illustration generated with OpenAI ImageGen. Non-branded illustration.",
+    "slug": "honeybook-client-floor-plans-space-availability-gallery-store",
+    "title": "HoneyBook Adds Client-Editable Floor Plans and Per-Space Venue Availability",
+    "seoTitle": "HoneyBook Adds Floor Plans and Venue Availability Tools",
+    "category": "Wedding Technology",
+    "date": "2026-12-18",
+    "dateLabel": "December 18, 2026",
+    "publishedAt": "2026-12-19T03:00:05.951Z",
+    "readTime": "4 min read",
+    "subtitle": "HoneyBook says its November product updates are live, with new client-portal, venue calendar, gallery sales and AI-assisted contract workflows.",
+    "excerpt": "HoneyBook’s latest update gives wedding teams new floor-plan collaboration, per-space venue calendars and gallery sales tools—with important permission and availability limits.",
+    "metaDescription": "HoneyBook adds client-editable floor plans, per-space venue availability and a U.S. beta gallery store. What wedding businesses should test first.",
+    "ogImage": "/images/blog/honeybook-november-2026-wedding-workflows-1600x900.jpg",
+    "focusKeywords": [
+      "HoneyBook floor plan editing",
+      "HoneyBook venue availability",
+      "HoneyBook gallery store",
+      "wedding business software updates"
+    ],
+    "body": [
+      "HoneyBook published its November 2026 product roundup on December 16, listing 11 updates and saying they are live now. The changes span client portals, venue availability, galleries, messaging, automation records and AI-assisted document setup. Three are especially relevant to wedding work: client-editable floor plans, availability by venue space and an integrated gallery store.",
+      "The availability language needs qualification. Some capabilities depend on account type, location or beta access, and the official help pages add limits that are not obvious from a short roundup. Wedding businesses should check those conditions before promising a new workflow to couples.",
+      "## Couples can edit shared floor plans—with controls",
+      "HoneyBook says clients can move furniture and make layout changes from the client portal when the business enables editing. The roundup describes the editing experience as desktop-only; mobile clients remain view-only. HoneyBook’s client-portal documentation adds that walls and rooms are hidden by default unless the business chooses to show them, and individual items can be locked against client edits.",
+      "For a planner or venue, that creates a useful review layer between an emailed PDF and unrestricted access to the working plan. A couple could adjust guest tables or confirm a layout while operational items stay locked. It does not replace a final safety, accessibility or capacity review by the venue and planning team.",
+      "The preview also has a trap: HoneyBook’s help page says floor-plan editing is unavailable in the portal preview even when the real client account has permission. Test the workflow with a controlled client login before using it on an active wedding, rather than assuming the mostly read-only preview proves editing works.",
+      "## Multi-space venues can show availability by room",
+      "The Public Availability Calendar can now track each venue space separately for businesses using HoneyBook’s Spaces feature. A booked project blocks its assigned space; a project without a space assigned can block the whole day. Venues can hide spaces from clients, override dates and let prospects filter the calendar by an individual room.",
+      "HoneyBook says only the Account Owner can currently manage the public calendar. The client view shows availability states, not contact names, event descriptions or reasons a date is blocked. That separation is useful for a hotel, estate or cultural venue that sells several rooms without exposing another couple’s information.",
+      "Before publishing the calendar, venues should audit every active project for the correct Busy or Free status and space assignment. A missing space assignment can make the entire date look unavailable, while an incorrectly free project can expose a date that is already committed.",
+      "## The gallery store is live as a U.S. beta",
+      "HoneyBook’s new Gallery Store lets clients and guests buy prints, albums, wall art and digital downloads inside a gallery. Its help documentation says the store is currently available only to photographers with U.S.-based accounts and is governed by beta terms. Physical products are fulfilled through White House Custom Colour, while digital downloads are delivered electronically.",
+      "Wedding photographers can create price sheets, set markups and choose which galleries use the store. Before switching from an existing gallery shop, compare product range, tax settings, processing-fee rules, fulfillment service and download delivery. A feature being available does not mean an existing sales workflow should be replaced without a test order.",
+      "## AI can turn a document into a HoneyBook contract",
+      "The roundup also says MyCo, ChatGPT or Claude can turn an existing document into a HoneyBook contract. That is an import and formatting shortcut, not a legal review. Wedding businesses should compare every clause, fee, date, cancellation term, signature field and jurisdiction reference against the approved source document before sending it to a client.",
+      "HoneyBook also describes MyCo improvements for group-chat recaps and shared plans. Any AI-generated recap should be checked against the actual conversation before it becomes a production timeline, vendor instruction or promise to a couple.",
+      "## What wedding teams should test first",
+      "Start with one duplicate or internal project. Confirm client permissions and locked floor-plan objects, verify Busy and Free states for every venue space, and place a complete gallery test order if the store is available to the account. For contract conversion, run a line-by-line comparison with the signed-off template.",
+      "HoneyBook’s December 16 announcement makes these tools available now, but their practical value depends on controlled rollout. The strongest use is not replacing professional judgment; it is reducing avoidable back-and-forth while keeping permissions, availability and client-visible information explicit."
+    ],
+    "sources": [
+      {
+        "label": "New and improved: November 2026 updates",
+        "publisher": "HoneyBook",
+        "date": "2026-12-16",
+        "url": "https://www.honeybook.com/blog/product-updates-november-2026"
+      },
+      {
+        "label": "What clients can see and do in the client portal",
+        "publisher": "HoneyBook Help Center",
+        "date": "2026-12-18",
+        "url": "https://help.honeybook.com/en/articles/6428603-what-clients-can-see-and-do-in-the-client-portal"
+      },
+      {
+        "label": "Public Availability Calendar",
+        "publisher": "HoneyBook Help Center",
+        "date": "2026-12",
+        "url": "https://help.honeybook.com/en/articles/17709523-public-availability-calendar"
+      },
+      {
+        "label": "Setting Up Your Gallery Store",
+        "publisher": "HoneyBook Help Center",
+        "date": "2026-12",
+        "url": "https://help.honeybook.com/en/articles/16945561-setting-up-your-gallery-store"
+      }
+    ]
   }
 ]
