@@ -6663,5 +6663,77 @@
         "url": "https://www.abs-cbn.com/entertainment/showbiz/celebrities/2026/12/18/carlos-yulo-chloe-san-jose-reveal-they-are-now-married-1119"
       }
     ]
+  },
+  {
+    "image": "/images/blog/adobe-generative-ai-toggle-wedding-photographers-1600x900.jpg",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "imageAlt": "An illustrated wedding photography editing desk shows a reception image beside an abstract generative-effects switch in the off position.",
+    "imageCredit": "Weddings.io original editorial illustration generated with OpenAI ImageGen. Non-branded illustration.",
+    "slug": "adobe-generative-ai-off-switch-wedding-photographers",
+    "title": "Adobe Adds a Generative AI Off Switch for Photoshop and Lightroom",
+    "seoTitle": "Adobe Adds a Generative AI Off Switch",
+    "category": "Wedding Technology",
+    "date": "2026-12-19",
+    "dateLabel": "December 19, 2026",
+    "publishedAt": "2026-12-20T03:00:09.456Z",
+    "readTime": "4 min read",
+    "subtitle": "The new preference is available in current Photoshop and Lightroom releases, but it does not erase earlier AI edits or disable third-party plugins.",
+    "excerpt": "Adobe now lets photographers disable generative AI tools in Photoshop and Lightroom. Wedding teams should understand what the preference does—and what it leaves untouched.",
+    "metaDescription": "Adobe adds a generative AI off switch to Photoshop and Lightroom. What wedding photographers need to know about versions, metadata and prior edits.",
+    "ogImage": "/images/blog/adobe-generative-ai-toggle-wedding-photographers-1600x900.jpg",
+    "focusKeywords": [
+      "Adobe generative AI off switch",
+      "Photoshop generative AI setting",
+      "Lightroom generative AI setting",
+      "wedding photography AI policy"
+    ],
+    "body": [
+      "Adobe announced on December 16 that Photoshop and Lightroom users can now turn generative AI features off or back on through a new preference. For wedding photographers, the setting creates a clearer way to follow a couple’s instructions, a studio policy or an editorial rule that excludes generative changes.",
+      "The control is available now in Photoshop 28.1, Lightroom 10.1 and Lightroom Classic 16.1. Adobe says generative AI remains enabled by default, so installing the update does not automatically create an AI-free workflow. The user must change the preference in each relevant application.",
+      "## What the switch disables",
+      "In Photoshop, the preference disables generative features including Generative Fill, Generative Expand, Generate Image and several newer editing tools. The disabled controls remain visible but are grayed out, which helps identify which functions depend on generative models.",
+      "In Lightroom and Lightroom Classic, the setting removes or grays out features such as Generative Remove, Generative Expand and AI tools intended to reconstruct or generate image content. Adobe’s help pages provide the current product-specific lists, which are not identical across applications.",
+      "Non-generative AI tools remain available. Adobe specifically distinguishes features such as Select Subject in Photoshop and Masking in Lightroom from the generative group. A studio can therefore disable content generation without losing every automated selection or adjustment tool.",
+      "## What the switch does not do",
+      "Turning the preference off does not undo generative edits already present in a photograph. Lightroom’s documentation says previous edits remain and will still be included when the photograph is exported. Copying settings from an image that already contains generative edits can also carry those edits to another photograph.",
+      "The preference does not remove Content Credentials or other existing metadata from files, and it does not disable generative features supplied by third-party plugins. A photographer who promises an entirely non-generative workflow must therefore audit plugins, presets, copied edits and source files rather than relying on one checkbox.",
+      "Settings also need attention across devices and products. Adobe’s Lightroom documentation notes that changing the preference on desktop does not automatically alter the experience on mobile, web, iPad or Lightroom Classic. Teams working across several computers should document the setting on every workstation used for the wedding.",
+      "## Why this matters for wedding photographs",
+      "Wedding clients may have different expectations for documentary images, album design, commercial portraits and social media previews. Removing a distracting person with generative reconstruction is materially different from adjusting exposure, cropping a frame or applying a non-generative mask. A written policy should name the categories rather than using the word “AI” as if every automated tool were the same.",
+      "Before the wedding, photographers can ask whether generative object removal, background extension or generated imagery is permitted. The contract or workflow note should also say whether the policy applies to previews, final galleries, albums and vendor submissions. If a couple requests no generative editing, record that instruction beside the project and disable the relevant features before importing the job.",
+      "## Content Credentials still need separate attention",
+      "Adobe says C2PA-based Content Credentials are automatically attached when content is created or modified with generative AI tools in its products. The company also notes that individual platforms decide whether and how those labels are displayed after an image is shared.",
+      "That means the new preference is a control over tool availability, not a complete disclosure system. Studios should retain original captures, export records and editing notes when provenance matters. A social platform failing to display a label does not prove that no generative edit occurred.",
+      "## A practical rollout checklist",
+      "Update the required Adobe applications, switch generative features off on every workstation and web surface used by the team, and confirm that the relevant controls are unavailable. Review third-party plugins separately. Open a previously edited test image to see how existing generative adjustments behave, then export it and inspect the result and metadata.",
+      "Finally, write the studio’s rule in plain language. Adobe’s new control makes enforcement easier, but the photographer still needs to define what is permitted, check legacy edits and communicate the policy consistently to couples, planners and publication partners."
+    ],
+    "sources": [
+      {
+        "label": "Expanding choice, control and transparency over Generative AI across Creative Cloud",
+        "publisher": "Adobe",
+        "date": "2026-12-16",
+        "url": "https://blog.adobe.com/en/publish/2026/12/16/expanding-choice-control-transparency-over-generative-ai-across-creative-cloud"
+      },
+      {
+        "label": "Turn generative AI features off or on in Photoshop",
+        "publisher": "Adobe Help Center",
+        "date": "2026-12-17",
+        "url": "https://helpx.adobe.com/ca/photoshop/desktop/generative-ai/turn-generative-ai-features-off-or-on.html"
+      },
+      {
+        "label": "Turn generative AI features off or on in Lightroom",
+        "publisher": "Adobe Help Center",
+        "date": "2026-12-16",
+        "url": "https://helpx.adobe.com/lightroom/desktop/edit-photos/turn-generative-ai-features-off-or-on.html"
+      },
+      {
+        "label": "Turn off generative AI features in Lightroom Classic",
+        "publisher": "Adobe Help Center",
+        "date": "2026-12-16",
+        "url": "https://helpx.adobe.com/lightroom-classic/desktop/process-and-develop-photos/turn-generative-ai-features-on-or-off.html"
+      }
+    ]
   }
 ]
