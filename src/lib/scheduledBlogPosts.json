@@ -6789,5 +6789,83 @@
         "url": "https://people.com/pregnant-savannah-chrisley-shares-photos-from-wedding-to-jason-galanis-in-cayman-islands-12391284"
       }
     ]
+  },
+  {
+    "image": "/images/blog/openai-gpt-live-1-2-wedding-workflows-1600x900.jpg",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "imageAlt": "An original non-branded illustration of a phone showing an empty wedding reception room beside a tablet floor plan, checklist, measuring tape and fabric swatches.",
+    "imageCredit": "Weddings.io original editorial illustration generated with OpenAI ImageGen. Non-branded illustration.",
+    "slug": "openai-gpt-live-1-2-wedding-workflows",
+    "title": "GPT‑Live‑1.2 Adds Live Video for Wedding Walkthroughs and Setup Checks",
+    "seoTitle": "GPT-Live-1.2 Live Video: Uses for Wedding Teams",
+    "category": "Wedding Technology",
+    "date": "2026-12-20",
+    "dateLabel": "December 20, 2026",
+    "publishedAt": "2026-12-21T03:07:51.961Z",
+    "readTime": "4 min read",
+    "subtitle": "OpenAI released live camera and screen input on December 18; wedding teams can test it for remote walkthroughs, but measurements, permissions and final decisions still need human checks.",
+    "excerpt": "OpenAI’s GPT‑Live‑1.2 can respond while a caller shares live video. Here is where the new capability may help wedding teams—and where it should not be trusted.",
+    "metaDescription": "OpenAI released GPT-Live-1.2 with live video on December 18. Practical uses, availability and privacy limits for wedding planners, venues and suppliers.",
+    "ogImage": "/images/blog/openai-gpt-live-1-2-wedding-workflows-1600x900.jpg",
+    "focusKeywords": [
+      "GPT-Live-1.2 wedding planning",
+      "AI venue walkthrough",
+      "live video wedding planning",
+      "wedding technology news"
+    ],
+    "body": [
+      "OpenAI released GPT‑Live‑1.2 on December 18 with live video input during a voice conversation. The model can continue listening and responding while a caller shows a changing camera view or shares a phone screen. For wedding work, that creates a new kind of remote walkthrough: a planner, venue or supplier can talk through what the camera sees instead of sending a sequence of still photographs.",
+      "This is available technology, not only a product announcement. OpenAI says live camera and screen sharing are rolling out in eligible ChatGPT experiences on iOS and Android, while developers can use GPT‑Live‑1.2 with video through the OpenAI API. Access still depends on plan, workspace settings, region and app version.",
+      "## What changed on December 18",
+      "Earlier voice tools could discuss uploaded images or wait for a speaker to finish. GPT‑Live‑1.2 adds continuous video input to the conversation, so the visible scene can change while the discussion continues. OpenAI’s API changelog says callers can turn the camera on or off without restarting a live session.",
+      "The model can also hand more complex work to a separate backend model. That distinction matters for suppliers building support tools: the voice-and-video layer handles the conversation, while an application’s own systems remain responsible for bookings, records and actions.",
+      "## A remote venue walkthrough with a written record",
+      "A couple who cannot visit a venue could point a phone at the ceremony route, reception room or weather backup space while asking questions. A planner could use the conversation to produce a follow-up checklist: confirm the accessible entrance, request a power map, photograph the loading route and ask the venue for exact room dimensions.",
+      "The camera view is not a survey. Perspective can distort distance, small obstacles may be missed and a model can misunderstand what it sees. Capacity, measurements, accessibility, fire rules and structural decisions still need venue documents and qualified people. The useful output is a list of questions to verify, not an AI declaration that a space is compliant.",
+      "## Setup checks for planners and suppliers",
+      "During installation, a team could show an empty room and compare visible progress with a written setup list: table zones, signage positions, lighting areas or items still in cases. A florist or rental company might use a private support call to explain how an unbranded component fits together while seeing the caller’s current step.",
+      "Keep the task narrow. Ask the system to identify possible differences and then have the responsible lead approve the room. Do not let a live-video assistant authorize rigging, electrical work, food-safety decisions or emergency access.",
+      "## Screen sharing for planning documents",
+      "Eligible mobile users can share a phone screen during a voice conversation. That may help a couple talk through a seating-chart draft, vendor comparison or schedule while keeping the discussion hands-free. It can also help a supplier explain where to find a setting in its own app.",
+      "Before sharing, close messages, payment apps and unrelated client records. Use redacted documents for demonstrations. A guest list contains personal information; a contract may contain addresses, signatures and financial terms. The convenience of live discussion does not remove the need for consent and data minimization.",
+      "## Accessibility and language are promising, not guaranteed",
+      "OpenAI presents live video as potentially useful for visual assistance and has expanded the available voices and languages. Wedding teams may find it helpful for describing a room or discussing visible text. It is not a replacement for an accessibility coordinator, interpreter, venue evacuation plan or person who understands a guest’s stated needs.",
+      "Test any workflow before the event, document the fallback and make it possible to complete the task without the AI service. Network coverage, usage limits and rollout differences can all affect availability.",
+      "## The practical rule for wedding teams",
+      "Use live video to ask better questions and create a verification list. Get permission before showing people or private spaces, stop the camera when it is no longer needed, and keep a human responsible for every consequential decision. GPT‑Live‑1.2 can make remote collaboration more immediate; it does not turn a phone camera into an authoritative venue record."
+    ],
+    "sources": [
+      {
+        "label": "Introducing GPT‑Live‑1.2 with full-duplex video",
+        "publisher": "OpenAI",
+        "date": "2026-12-18",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2/"
+      },
+      {
+        "label": "ChatGPT release notes — Live 1.2, video and screen sharing",
+        "publisher": "OpenAI Help Center",
+        "date": "2026-12-18",
+        "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+      },
+      {
+        "label": "ChatGPT Voice — availability, limits and verification guidance",
+        "publisher": "OpenAI Help Center",
+        "date": "2026-12-20",
+        "url": "https://help.openai.com/en/articles/20001274-chatgpt-voice"
+      },
+      {
+        "label": "OpenAI API changelog — GPT‑Live‑1.2",
+        "publisher": "OpenAI Developers",
+        "date": "2026-12-18",
+        "url": "https://developers.openai.com/api/docs/changelog"
+      },
+      {
+        "label": "GPT‑Live‑1.2 system card",
+        "publisher": "OpenAI Deployment Safety Hub",
+        "date": "2026-12-18",
+        "url": "https://deploymentsafety.openai.com/gpt-live-1-2"
+      }
+    ]
   }
 ]
