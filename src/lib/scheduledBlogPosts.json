@@ -6928,5 +6928,70 @@
         "url": "https://apnews.com/article/4827f600ec3445534a5dba169edecfbd"
       }
     ]
+  },
+  {
+    "image": "/images/blog/weddingpro-ai-draft-assistant-vendor-leads-1600x900.jpg",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "imageAlt": "An original non-branded illustration of a wedding supplier’s phone displaying an unsent message draft beside a venue calendar, camera, checklist and fabric swatches.",
+    "imageCredit": "Weddings.io original editorial illustration generated with OpenAI ImageGen. Non-branded illustration.",
+    "slug": "weddingpro-ai-draft-assistant-vendor-leads",
+    "title": "WeddingPro Explains Its AI Draft Assistant for Vendor Leads",
+    "seoTitle": "WeddingPro AI Draft Assistant: What Vendors Must Verify",
+    "category": "Wedding Technology",
+    "date": "2026-12-21",
+    "dateLabel": "December 21, 2026",
+    "publishedAt": "2026-12-22T03:00:34.783Z",
+    "readTime": "4 min read",
+    "subtitle": "WeddingPro’s December 18 explainer documents an available iOS drafting tool for The Knot and WeddingWire inquiries; every price, date and promise still needs a human check.",
+    "excerpt": "WeddingPro has detailed how its iOS Draft Assistant prepares lead replies. Here is what wedding suppliers should verify before any draft is sent.",
+    "metaDescription": "WeddingPro detailed its iOS AI Draft Assistant on December 18. A practical verification workflow for wedding vendors answering new leads.",
+    "ogImage": "/images/blog/weddingpro-ai-draft-assistant-vendor-leads-1600x900.jpg",
+    "focusKeywords": [
+      "WeddingPro Draft Assistant",
+      "AI wedding vendor leads",
+      "WeddingPro iOS app",
+      "wedding supplier messaging"
+    ],
+    "body": [
+      "WeddingPro published a detailed explainer on December 18 for the Draft Assistant in its iOS app, showing how the AI feature prepares replies to inquiries from The Knot and WeddingWire. The explainer is new documentation, not a December 18 launch: WeddingPro had already introduced the tool in a November 12 product update.",
+      "The assistant is available inside the app’s message composer. WeddingPro says it uses a vendor’s Storefront details, saved templates, the active lead thread and the couple’s wedding details to produce a tailored starting draft. It does not send the message automatically; the vendor must review and choose whether to send it.",
+      "## What the December 18 explainer confirms",
+      "WeddingPro’s mobile inbox combines conversations from The Knot and WeddingWire and can switch between multiple Storefronts. The app shows details such as the couple’s date, location, guest count and budget in the message thread. Quick Replies remain available for reusable language, while Draft Assistant uses the available context to prepare a response for one lead.",
+      "WeddingPro states that Draft Assistant does not invent information the vendor has not supplied and does not use vendor or couple data to train public AI models. Those are the company’s descriptions of the product. They do not remove the supplier’s responsibility to check the resulting text or to follow its own privacy, recordkeeping and contractual obligations.",
+      "## The safest vendor workflow is draft, verify, then send",
+      "Before generating a reply, update the Storefront and saved templates. An old minimum spend, travel radius or package description can become an old answer delivered more efficiently. Treat those fields as source material that needs the same version control as a price sheet.",
+      "After a draft appears, verify the wedding date, venue or location, service requested and the couple’s stated budget against the original thread. Then check any availability statement against the live calendar. Confirm every number—including price ranges, deposits, taxes, travel fees, overtime and guest-count limits—against the current rate card.",
+      "Review promises separately. A draft should not guarantee a date hold, delivery time, permit, weather outcome, staffing level or included item unless the business can make that commitment. Remove language that implies a booking exists before the required contract and payment steps are complete.",
+      "Finally, edit for the supplier’s own voice and answer the couple’s actual question. A fast reply that ignores a requested accessibility detail, cultural requirement or venue restriction is not a useful reply. The human sender remains the named business representative.",
+      "## Protect the couple’s information",
+      "The lead thread may contain personal planning details. Keep collection to what is needed for the inquiry, use the platform’s approved access controls and avoid adding unrelated sensitive information to a prompt. Payment-card details, identity documents, private medical information and confidential guest data do not belong in a routine sales draft.",
+      "If staff share an account or hand off leads, define who may generate, edit and send responses. Retain the final business communication according to the company’s normal records policy rather than treating the generated version as authoritative. A draft can change before it is sent; the delivered message and signed contract are the records that matter.",
+      "## What couples should confirm",
+      "Couples may receive a polished response that began as an AI draft, but it is still a message from the vendor who sends it. Ask for the exact package, availability window, fees, cancellation terms and deliverables in writing. Do not rely on a friendly first reply as a substitute for the final proposal and contract.",
+      "A useful response should make the next step clear: consultation, venue check, formal quote or contract. If a later document conflicts with the initial message, pause and ask the vendor to reconcile the difference before paying.",
+      "## The practical takeaway",
+      "WeddingPro’s December 18 explainer makes the operating model clear: the iOS tool prepares a context-aware draft, and the vendor controls the send. Used carefully, it can reduce blank-page work between weddings and appointments. The durable workflow is still human: maintain accurate source details, verify every consequential claim, edit the reply and send only when the business can stand behind it."
+    ],
+    "sources": [
+      {
+        "label": "How the WeddingPro App Helps Vendors Manage Leads on the Go",
+        "publisher": "WeddingPro",
+        "date": "2026-12-18",
+        "url": "https://pros.weddingpro.com/blog/news-and-events/weddingpro-app/"
+      },
+      {
+        "label": "Community Update: What’s New at WeddingPro Fall 2026",
+        "publisher": "WeddingPro",
+        "date": "2026-11-12",
+        "url": "https://pros.weddingpro.com/blog/fall-product-update/"
+      },
+      {
+        "label": "WeddingPro for Vendors — current iPhone listing",
+        "publisher": "Apple App Store",
+        "date": "2026-12-21",
+        "url": "https://apps.apple.com/us/app/weddingpro-for-vendors/id1480717898"
+      }
+    ]
   }
 ]
