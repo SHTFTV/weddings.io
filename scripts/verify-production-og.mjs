@@ -18,6 +18,7 @@
  *   BASE_URL=https://weddings.io node scripts/verify-production-og.mjs <slug>
  */
 import { blogPosts } from "../src/lib/blogPosts.ts";
+import { withImageVersion } from "../src/lib/blogImageVersion.ts";
 
 const BASE = (process.env.BASE_URL || "https://weddings.io").replace(/\/$/, "");
 const slug = process.argv[2];
@@ -62,8 +63,8 @@ const expectedDescWithKw = post.metaDescription
       ? `${primaryKeyword}: ${expectedDescRaw}` : expectedDescRaw);
 const expectedDesc = expectedDescWithKw.length > 160
   ? `${expectedDescWithKw.slice(0, 159)}…` : expectedDescWithKw;
-const expectedImage = post.image?.startsWith("http")
-  ? post.image : `${BASE}${post.image ?? "/opengraph.jpg"}`;
+const image = withImageVersion(post.image ?? "/opengraph.jpg");
+const expectedImage = image.startsWith("http") ? image : `${BASE}${image}`;
 
 const errors = [];
 const check = (label, actual, expected) => {
@@ -85,9 +86,13 @@ let ldOk = false;
 for (const m of ldMatch) {
   try {
     const obj = JSON.parse(m[1].trim());
-    const t = Array.isArray(obj["@type"]) ? obj["@type"][0] : obj["@type"];
-    if ((t === "BlogPosting" || t === "Article") && obj.headline === post.title) {
-      console.log(`  ✓ JSON-LD ${t} headline = ${obj.headline}`);
+    const nodes = Array.isArray(obj?.["@graph"]) ? [obj, ...obj["@graph"]] : [obj];
+    const article = nodes.find(node =>
+      node?.headline === post.title &&
+      [node["@type"]].flat().some(type => type === "BlogPosting" || type === "Article")
+    );
+    if (article) {
+      console.log(`  ✓ JSON-LD ${article["@type"]} headline = ${article.headline}`);
       ldOk = true; break;
     }
   } catch {}
