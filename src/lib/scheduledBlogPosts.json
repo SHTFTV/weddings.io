@@ -7055,5 +7055,68 @@
         "url": "https://bachelornation.com/2026/12/21/daisy-kent-marries-thor-herbst-in-stunning-wedding-see-the-photos/"
       }
     ]
+  },
+  {
+    "image": "/images/blog/shootproof-gallery-email-activity-wedding-photographers-1600x900.jpg",
+    "imageWidth": 1600,
+    "imageHeight": 900,
+    "imageAlt": "An original non-branded illustration of a photographer’s laptop showing a generic wedding gallery beside an abstract email activity panel, camera and delivery checklist.",
+    "imageCredit": "Weddings.io original editorial illustration generated with OpenAI ImageGen. Non-branded illustration.",
+    "slug": "shootproof-gallery-email-activity-wedding-photographers",
+    "title": "ShootProof Adds Gallery-Level Email Activity for Photographers",
+    "seoTitle": "ShootProof Adds Gallery Email Activity",
+    "category": "Wedding Technology",
+    "date": "2026-12-22",
+    "dateLabel": "December 22, 2026",
+    "publishedAt": "2026-12-23T03:05:55.935Z",
+    "readTime": "4 min read",
+    "subtitle": "The December 21 release puts message history, delivery status, related orders and invoices, search and filters inside each eligible gallery’s Activity view.",
+    "excerpt": "ShootProof now shows email activity inside eligible client galleries. Here is how wedding photographers can use the record without confusing tracking data with client intent.",
+    "metaDescription": "ShootProof added gallery-level email activity on December 21. Practical delivery, follow-up and privacy guidance for wedding photographers.",
+    "ogImage": "/images/blog/shootproof-gallery-email-activity-wedding-photographers-1600x900.jpg",
+    "focusKeywords": [
+      "ShootProof Email Activity",
+      "wedding photography gallery delivery",
+      "client gallery email tracking",
+      "wedding photographer software"
+    ],
+    "body": [
+      "ShootProof added an Email Activity section to eligible client galleries on December 21. The new view sits inside a gallery’s Activity menu and brings the gallery’s outgoing email record into the same workspace photographers already use to review visits, orders and client activity.",
+      "This is described as an available release, not a future announcement. ShootProof says the section is visible for galleries that require visitors to enter an email address.",
+      "## What the December 21 release includes",
+      "The official release notes say photographers can see every email sent for a gallery, including the recipient, subject, latest status and any related order or invoice. Opening a row reveals the message history and a preview. The list can be searched by recipient or subject and filtered by the most recent status, including delivered, opened or link clicked.",
+      "The feature extends ShootProof’s Gallery Activity view, which the company released earlier in December. That broader view already groups gallery visitors, album activity, carts, orders and screenshot attempts. Email Activity adds the communication trail rather than replacing those records.",
+      "## Use the status as a troubleshooting signal",
+      "For a wedding photographer, the immediate use is delivery support. If a couple says a gallery message never arrived, the photographer can confirm which address was used and whether the platform reports delivery before sending another copy. A failed or undelivered status can prompt an address check; a delivered status can prompt a careful spam-folder or inbox search.",
+      "An opened or clicked status is not proof that the couple understood the message, approved a product or accepted a deadline. Email privacy features, shared inboxes and automated scanning can affect tracking. Treat the status as one operational clue, then ask the client directly when a consequential decision depends on the answer.",
+      "## Separate gallery delivery from contractual delivery",
+      "Studios should keep the contract’s delivery method and deadline clear. If the contract requires a gallery link, an email record can help document when the message was sent. It does not automatically prove that every contracted file was present, that access worked for the agreed period or that a client accepted an album design.",
+      "For important milestones, record three things separately: when the gallery was published, when the delivery message was sent and when the client confirmed access. If a message includes an invoice or order, keep payment status in the accounting record rather than treating an email click as payment.",
+      "## Build a restrained follow-up workflow",
+      "A useful sequence is simple. First, verify the recipient and delivery status. Second, wait for the response window stated in the studio’s client guide. Third, send one concise follow-up through the agreed channel. Escalate to a call or alternate address only when the couple has provided permission for that contact method.",
+      "Avoid turning open or click data into repeated sales pressure. A couple may open a gallery at work, share the link with a partner or return later to choose prints. The activity record should help the studio resolve support problems and time promised reminders, not create assumptions about private intent.",
+      "## Review privacy and staff access",
+      "The gallery view can connect contact details with message activity, orders and invoices. Studios should limit access to staff who need it, use individual accounts where available and remove access when a contractor’s work ends. Do not copy client activity into unrelated notes or marketing lists without an appropriate basis and the client’s choices.",
+      "If the studio requires email entry before gallery access, explain that requirement in the delivery instructions and privacy notice. Couples should know which address will receive gallery messages and who to contact if it changes.",
+      "## What couples can ask for",
+      "Couples can request a clear delivery summary containing the gallery link, access instructions, expiration date, download permissions and the photographer’s support contact. If an invoice or product order is linked, confirm the amount and due date in the formal invoice.",
+      "A message status does not change the contract. If access failed or the wrong address was used, document the correction and ask the studio to confirm the new delivery record.",
+      "## The takeaway",
+      "ShootProof’s December 21 update puts gallery-specific email history closer to the photographer’s delivery workflow. The practical benefit is fewer disconnected records when a couple needs support. The safe use is equally clear: verify addresses, distinguish sending from access, keep payment and approval records separate, and treat opens and clicks as signals—not consent or certainty."
+    ],
+    "sources": [
+      {
+        "label": "ShootProof Release Notes — Email Activity",
+        "publisher": "ShootProof",
+        "date": "2026-12-21",
+        "url": "https://www.shootproof.com/new-at-shootproof/"
+      },
+      {
+        "label": "Gallery Activity: Track Visitors, Sales and Screenshots",
+        "publisher": "ShootProof",
+        "date": "2026-12-01",
+        "url": "https://www.shootproof.com/blog/shootproof-gallery-activity/"
+      }
+    ]
   }
 ]
