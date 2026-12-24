@@ -2,7 +2,7 @@ name: Hero Image Monitor
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # every 30 min
+    - cron: "41 * * * *"   # hourly
   workflow_dispatch:
   push:
     branches: [main]
